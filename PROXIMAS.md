@@ -1,26 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 78 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 77 piezas agendadas.
 
 
 ## Sábado 28/11
-
-**12:00 — Carrusel** · verticales · `2026-11-28-02-carrusel`
-
-<img src="piezas/2026-11-28/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-11-28/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-11-28/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-11-28/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-11-28/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-11-28/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-11-28/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-11-28/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Lo que más se vende no siempre es lo que más deja.
-
-Desliza y mira 4 ejemplos: en la tienda, el pan deja 45 % y las bebidas 15 %; en el salón, el corte 70 % y el tinte 35 %; en el restaurante, jugos 60 % y almuerzo 28 %; y el freelancer que gana más por hora en el mantenimiento. Al final, la cuenta para hacerlo con lo tuyo.
-
-Black November: con Invita y gana, cada dueño que invites y pague te da 1 mes sin costo.
-Guárdalo y haz tu cuenta. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-
-#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #Pymes
-
-</details>
 
 **18:00 — Post** · precio · `2026-11-28-05-post`
 
@@ -815,9 +798,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- sábado 28/11 · 12:00 · Carrusel `2026-11-28-02-carrusel` · IG ✓ · FB ✓
 - sábado 28/11 · 10:00 · Post `2026-11-28-04-post` · IG ✓ · FB ✓
 - sábado 28/11 · 08:00 · Historia `2026-11-28-01-historia` · IG ✓ · FB ✓
 - viernes 27/11 · 19:00 · Historia `2026-11-27-03-historia` · IG ✓ · FB ✓
 - viernes 27/11 · 18:00 · Post `2026-11-27-05-post` · IG ✓ · FB ✓
 - viernes 27/11 · 12:00 · Carrusel `2026-11-27-02-carrusel` · IG ✓ · FB ✓
-- viernes 27/11 · 10:00 · Post `2026-11-27-04-post` · IG ✓ · FB ✓
