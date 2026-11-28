@@ -1,26 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 79 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 78 piezas agendadas.
 
 
 ## Sábado 28/11
-
-**10:00 — Post** · educación · `2026-11-28-04-post`
-
-<img src="piezas/2026-11-28/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Este mes, págate antes de repartir lo que sobre.
-
-El meme lo dice: un sueldo fijo el día 30, apartado primero, y el resto para el negocio. Si te llevas «lo que quede», casi nunca sabes cuánto ganas tú.
-
-Black November: con Invita y gana, cada dueño que invites y pague te da 1 mes sin costo.
-Aparta tu sueldo con números claros. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · verticales · `2026-11-28-02-carrusel`
 
@@ -832,9 +815,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- sábado 28/11 · 10:00 · Post `2026-11-28-04-post` · IG ✓ · FB ✓
 - sábado 28/11 · 08:00 · Historia `2026-11-28-01-historia` · IG ✓ · FB ✓
 - viernes 27/11 · 19:00 · Historia `2026-11-27-03-historia` · IG ✓ · FB ✓
 - viernes 27/11 · 18:00 · Post `2026-11-27-05-post` · IG ✓ · FB ✓
 - viernes 27/11 · 12:00 · Carrusel `2026-11-27-02-carrusel` · IG ✓ · FB ✓
 - viernes 27/11 · 10:00 · Post `2026-11-27-04-post` · IG ✓ · FB ✓
-- viernes 27/11 · 08:00 · Historia `2026-11-27-01-historia` · IG ✓ · FB ✓

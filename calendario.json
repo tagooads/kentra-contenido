@@ -9309,7 +9309,13 @@
       },
       "carpeta": "2026-11-28",
       "archivo": "04-post",
-      "qa_ticket": "389c8063-2910-46c9-bd1d-ae0dea113db2"
+      "qa_ticket": "389c8063-2910-46c9-bd1d-ae0dea113db2",
+      "media_id": "17929739301461559",
+      "publicado_ig": true,
+      "fb_post_id": "956335110897891_122148834783213382",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2026-11-28T15:02:42.320Z"
     },
     {
       "id": "2026-11-28-02-carrusel",
