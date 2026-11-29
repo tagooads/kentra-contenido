@@ -1,25 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 73 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 72 piezas agendadas.
 
 
 ## Domingo 29/11
-
-**12:00 — Carrusel** · precio · `2026-11-29-02-carrusel`
-
-<img src="piezas/2026-11-29/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-11-29/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-11-29/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-11-29/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-11-29/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-11-29/02-carrusel-6.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Antes del lunes, guarda esto.
-
-Black November en 6 cifras: 40 % menos en el plan mensual los 2 primeros meses, anual a US$79, US$119 o US$159, 1 mes sin costo por cada referido que pague, y el 30, último día. Con el anual, Kentra Priority de regalo el primer año.
-
-Elige el tuyo antes del lunes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-
-#Kentra #FinanzasParaNegocios #Emprendedores #BlackNovember
-
-</details>
 
 **18:00 — Post** · verticales · `2026-11-29-05-post`
 
@@ -754,9 +738,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- domingo 29/11 · 12:00 · Carrusel `2026-11-29-02-carrusel` · IG ✓ · FB ✓
 - domingo 29/11 · 10:00 · Post `2026-11-29-04-post` · IG ✓ · FB ✓
 - domingo 29/11 · 08:00 · Historia `2026-11-29-01-historia` · IG ✓ · FB ✓
 - sábado 28/11 · 19:00 · Historia `2026-11-28-03-historia` · IG ✓ · FB ✓
 - sábado 28/11 · 18:00 · Post `2026-11-28-05-post` · IG ✓ · FB ✓
 - sábado 28/11 · 12:00 · Carrusel `2026-11-28-02-carrusel` · IG ✓ · FB ✓
-- sábado 28/11 · 10:00 · Post `2026-11-28-04-post` · IG ✓ · FB ✓
