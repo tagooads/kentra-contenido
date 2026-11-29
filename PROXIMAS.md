@@ -1,26 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 72 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 71 piezas agendadas.
 
 
 ## Domingo 29/11
-
-**18:00 — Post** · verticales · `2026-11-29-05-post`
-
-<img src="piezas/2026-11-29/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Freelancer: no todo lo que cobras es tuyo.
-
-Cobraste $5.400.000 este mes. Comisiones y herramientas se llevan $900.000 y te quedan $4.500.000: págate $3.000.000 de sueldo y deja $1.500.000 en el negocio para los meses flojos.
-
-Black November termina mañana, lunes 30.
-Ordena lo que cobras. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-
-#Kentra #FinanzasParaNegocios #Emprendedores #Freelancer
-
-</details>
 
 **19:00 — Historia** · funcionalidades · `2026-11-29-03-historia`
 
@@ -738,9 +721,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- domingo 29/11 · 18:00 · Post `2026-11-29-05-post` · IG ✓ · FB ✓
 - domingo 29/11 · 12:00 · Carrusel `2026-11-29-02-carrusel` · IG ✓ · FB ✓
 - domingo 29/11 · 10:00 · Post `2026-11-29-04-post` · IG ✓ · FB ✓
 - domingo 29/11 · 08:00 · Historia `2026-11-29-01-historia` · IG ✓ · FB ✓
 - sábado 28/11 · 19:00 · Historia `2026-11-28-03-historia` · IG ✓ · FB ✓
 - sábado 28/11 · 18:00 · Post `2026-11-28-05-post` · IG ✓ · FB ✓
-- sábado 28/11 · 12:00 · Carrusel `2026-11-28-02-carrusel` · IG ✓ · FB ✓
