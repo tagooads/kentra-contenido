@@ -1,26 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 74 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 73 piezas agendadas.
 
 
 ## Domingo 29/11
-
-**10:00 — Post** · ganancia-real · `2026-11-29-04-post`
-
-<img src="piezas/2026-11-29/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-¿Cuál fue tu mejor semana de noviembre?
-
-Cuéntanos en los comentarios: ¿la primera, la del Black Friday u otra? Y una pista: si la elegiste por lo que vendiste y no por lo que te quedó, puede que la respuesta cambie.
-
-Black November termina mañana, lunes 30.
-Mira tus semanas con números claros. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **12:00 — Carrusel** · precio · `2026-11-29-02-carrusel`
 
@@ -771,9 +754,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- domingo 29/11 · 10:00 · Post `2026-11-29-04-post` · IG ✓ · FB ✓
 - domingo 29/11 · 08:00 · Historia `2026-11-29-01-historia` · IG ✓ · FB ✓
 - sábado 28/11 · 19:00 · Historia `2026-11-28-03-historia` · IG ✓ · FB ✓
 - sábado 28/11 · 18:00 · Post `2026-11-28-05-post` · IG ✓ · FB ✓
 - sábado 28/11 · 12:00 · Carrusel `2026-11-28-02-carrusel` · IG ✓ · FB ✓
 - sábado 28/11 · 10:00 · Post `2026-11-28-04-post` · IG ✓ · FB ✓
-- sábado 28/11 · 08:00 · Historia `2026-11-28-01-historia` · IG ✓ · FB ✓
