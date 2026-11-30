@@ -1,25 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 69 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
 
 
 ## Lunes 30/11
-
-**10:00 — Post** · educacion · `2026-11-30-04-post`
-
-<img src="piezas/2026-11-30/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Subirle 35 % al costo no es ganar 35 %.
-Si algo te cuesta $100.000 y lo vendes en $135.000, ganas $35.000: eso es el 26 % de lo que cobras, no el 35 %.
-Para que te quede el 35 % del precio, tendrías que venderlo en unos $154.000.
-¿Tú calculas sobre el costo o sobre el precio?
-Hoy es el último día de Black November: por cada dueño que invites y pague, sumas 1 mes sin costo.
-Revisa tus márgenes reales. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · ganancia-real · `2026-11-30-02-carrusel`
 
@@ -710,9 +694,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- lunes 30/11 · 10:00 · Post `2026-11-30-04-post` · IG ✓ · FB ✓
 - lunes 30/11 · 08:00 · Historia `2026-11-30-01-historia` · IG ✓ · FB ✓
 - domingo 29/11 · 19:00 · Historia `2026-11-29-03-historia` · IG ✓ · FB ✓
 - domingo 29/11 · 18:00 · Post `2026-11-29-05-post` · IG ✓ · FB ✓
 - domingo 29/11 · 12:00 · Carrusel `2026-11-29-02-carrusel` · IG ✓ · FB ✓
 - domingo 29/11 · 10:00 · Post `2026-11-29-04-post` · IG ✓ · FB ✓
-- domingo 29/11 · 08:00 · Historia `2026-11-29-01-historia` · IG ✓ · FB ✓
