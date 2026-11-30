@@ -1,23 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 66 piezas agendadas.
 
 
 ## Lunes 30/11
-
-**18:00 — Post** · precio · `2026-11-30-05-post`
-
-<img src="piezas/2026-11-30/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Última llamada de Black November.
-Hasta hoy a las 11:59 p. m., Kentra Pro va con 40 % menos los 2 primeros meses: US$12 al mes, luego US$20.
-Diciembre es el mes con más ventas: empieza sabiendo cuánto te queda de cada una.
-Actívalo hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #BlackNovember
-
-</details>
 
 **19:00 — Historia** · educacion · `2026-11-30-03-historia`
 
@@ -679,9 +665,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- lunes 30/11 · 18:00 · Post `2026-11-30-05-post` · IG ✓ · FB ✓
 - lunes 30/11 · 12:00 · Carrusel `2026-11-30-02-carrusel` · IG ✓ · FB ✓
 - lunes 30/11 · 10:00 · Post `2026-11-30-04-post` · IG ✓ · FB ✓
 - lunes 30/11 · 08:00 · Historia `2026-11-30-01-historia` · IG ✓ · FB ✓
 - domingo 29/11 · 19:00 · Historia `2026-11-29-03-historia` · IG ✓ · FB ✓
 - domingo 29/11 · 18:00 · Post `2026-11-29-05-post` · IG ✓ · FB ✓
-- domingo 29/11 · 12:00 · Carrusel `2026-11-29-02-carrusel` · IG ✓ · FB ✓
