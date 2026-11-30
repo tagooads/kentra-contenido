@@ -1,24 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
 
 
 ## Lunes 30/11
-
-**12:00 — Carrusel** · ganancia-real · `2026-11-30-02-carrusel`
-
-<img src="piezas/2026-11-30/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-11-30/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-11-30/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-11-30/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-11-30/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-11-30/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-11-30/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Vender $10.000.000 y quedarte con $800.000 es más común de lo que parece.
-Desliza: margen bruto (lo que deja el producto), operativo (después de abrir cada día) y neto (lo que de verdad es tuyo), con el mismo ejemplo.
-Guárdalo para tu cierre de noviembre.
-Hoy es el último día de Black November: por cada dueño que invites y pague, sumas 1 mes sin costo.
-Mira tus 3 márgenes en una pantalla. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **18:00 — Post** · precio · `2026-11-30-05-post`
 
@@ -694,9 +679,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- lunes 30/11 · 12:00 · Carrusel `2026-11-30-02-carrusel` · IG ✓ · FB ✓
 - lunes 30/11 · 10:00 · Post `2026-11-30-04-post` · IG ✓ · FB ✓
 - lunes 30/11 · 08:00 · Historia `2026-11-30-01-historia` · IG ✓ · FB ✓
 - domingo 29/11 · 19:00 · Historia `2026-11-29-03-historia` · IG ✓ · FB ✓
 - domingo 29/11 · 18:00 · Post `2026-11-29-05-post` · IG ✓ · FB ✓
 - domingo 29/11 · 12:00 · Carrusel `2026-11-29-02-carrusel` · IG ✓ · FB ✓
-- domingo 29/11 · 10:00 · Post `2026-11-29-04-post` · IG ✓ · FB ✓
