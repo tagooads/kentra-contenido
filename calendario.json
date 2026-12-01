@@ -9852,7 +9852,13 @@
         "url": "https://www.instagram.com/reel/DfvVp92jcAX",
         "que_tomo": "un error de dinero en la primera línea y la cuenta concreta que lo corrige"
       },
-      "qa_ticket": "1f7c256b-5af2-4ad4-b877-0213c4f1b171"
+      "qa_ticket": "1f7c256b-5af2-4ad4-b877-0213c4f1b171",
+      "media_id": "18174470815465922",
+      "publicado_ig": true,
+      "fb_post_id": "956335110897891_122149179063213382",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2026-12-01T15:00:54.503Z"
     },
     {
       "id": "2026-12-01-02-carrusel",

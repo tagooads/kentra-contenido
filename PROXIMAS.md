@@ -1,23 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 64 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 63 piezas agendadas.
 
 
 ## Martes 1/12
-
-**10:00 — Post** · verticales · `2026-12-01-04-post`
-
-<img src="piezas/2026-12-01/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Diciembre trae más pedidos y, con ellos, más envíos que pagas tú.
-Un pedido de $40.000 que te deja $12.000 queda en $5.000 si regalas el envío de $7.000.
-Con envío sin costo solo desde $80.000, el pedido pequeño conserva sus $12.000 y el grande cubre el envío solo.
-¿Desde qué monto regalas el envío? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-01-02-carrusel`
 
@@ -654,9 +640,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- martes 1/12 · 10:00 · Post `2026-12-01-04-post` · IG ✓ · FB ✓
 - martes 1/12 · 08:00 · Historia `2026-12-01-01-historia` · IG ✓ · FB ✓
 - lunes 30/11 · 19:00 · Historia `2026-11-30-03-historia` · IG ✓ · FB ✓
 - lunes 30/11 · 18:00 · Post `2026-11-30-05-post` · IG ✓ · FB ✓
 - lunes 30/11 · 12:00 · Carrusel `2026-11-30-02-carrusel` · IG ✓ · FB ✓
 - lunes 30/11 · 10:00 · Post `2026-11-30-04-post` · IG ✓ · FB ✓
-- lunes 30/11 · 08:00 · Historia `2026-11-30-01-historia` · IG ✓ · FB ✓
