@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 62 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 61 piezas agendadas.
 
 
 ## Martes 1/12
-
-**18:00 — Post** · ganancia-real · `2026-12-01-05-post`
-
-<img src="piezas/2026-12-01/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Una feria de diciembre puede dejarte dinero o costarte el puesto.
-Si el puesto y el transporte suman $180.000 y cada venta te deja $6.000, necesitas 30 ventas solo para quedar en cero. De la 31 en adelante empieza tu ganancia.
-Haz esta cuenta antes de pagar, no al volver a casa. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Ferias
-
-</details>
 
 **19:00 — Historia** · funcionalidades · `2026-12-01-03-historia`
 
@@ -627,9 +614,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- martes 1/12 · 18:00 · Post `2026-12-01-05-post` · IG ✓ · FB ✓
 - martes 1/12 · 12:00 · Carrusel `2026-12-01-02-carrusel` · IG ✓ · FB ✓
 - martes 1/12 · 10:00 · Post `2026-12-01-04-post` · IG ✓ · FB ✓
 - martes 1/12 · 08:00 · Historia `2026-12-01-01-historia` · IG ✓ · FB ✓
 - lunes 30/11 · 19:00 · Historia `2026-11-30-03-historia` · IG ✓ · FB ✓
 - lunes 30/11 · 18:00 · Post `2026-11-30-05-post` · IG ✓ · FB ✓
-- lunes 30/11 · 12:00 · Carrusel `2026-11-30-02-carrusel` · IG ✓ · FB ✓
