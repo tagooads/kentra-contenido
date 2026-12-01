@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 63 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 62 piezas agendadas.
 
 
 ## Martes 1/12
-
-**12:00 — Carrusel** · educacion · `2026-12-01-02-carrusel`
-
-<img src="piezas/2026-12-01/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-01/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-01/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-01/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-01/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-01/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-01/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Prima en Colombia, aguinaldo en México: en diciembre cada empleado suma al menos medio mes de sueldo.
-Desliza: cuánto es con 3 empleados ($2.400.000), cuánto tienes libre de verdad, cómo tapar lo que falta apartando $20.000 al día y por qué no sacarlo del inventario de enero.
-Planea diciembre con tus números. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-01-05-post`
 
@@ -640,9 +627,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- martes 1/12 · 12:00 · Carrusel `2026-12-01-02-carrusel` · IG ✓ · FB ✓
 - martes 1/12 · 10:00 · Post `2026-12-01-04-post` · IG ✓ · FB ✓
 - martes 1/12 · 08:00 · Historia `2026-12-01-01-historia` · IG ✓ · FB ✓
 - lunes 30/11 · 19:00 · Historia `2026-11-30-03-historia` · IG ✓ · FB ✓
 - lunes 30/11 · 18:00 · Post `2026-11-30-05-post` · IG ✓ · FB ✓
 - lunes 30/11 · 12:00 · Carrusel `2026-11-30-02-carrusel` · IG ✓ · FB ✓
-- lunes 30/11 · 10:00 · Post `2026-11-30-04-post` · IG ✓ · FB ✓
