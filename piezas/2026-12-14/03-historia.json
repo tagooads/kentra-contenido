@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Reto",
+ "titulo": "Haces 2x1 en algo que te deja 30 %. ¿Ganas o pierdes?",
+ "opciones": [
+  {
+   "texto": "Pierdo",
+   "ok": true
+  },
+  {
+   "texto": "Gano menos"
+  },
+  {
+   "texto": "Gano igual"
+  }
+ ],
+ "nota": "Cobras $100.000 y entregas $140.000 en mercancía: pierdes $40.000.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

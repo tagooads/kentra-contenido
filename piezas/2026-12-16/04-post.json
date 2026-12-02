@@ -1,0 +1,30 @@
+{
+ "layout": "dato",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Pastelería",
+ "titulo": "40 tortas, $4.800.000. **¿Cuánto quedó?**",
+ "filas": [
+  {
+   "label": "Insumos",
+   "valor": "−$2.640.000",
+   "color": "rojo"
+  },
+  {
+   "label": "Ayudante",
+   "valor": "−$720.000",
+   "color": "rojo"
+  },
+  {
+   "label": "Te quedó",
+   "valor": "$1.440.000",
+   "color": "verde",
+   "grande": true
+  }
+ ],
+ "cierre": "El 30 % de lo vendido: $36.000 por torta.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

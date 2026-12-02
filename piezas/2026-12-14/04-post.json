@@ -1,0 +1,31 @@
+{
+ "layout": "pizarra",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Juguetería",
+ "titulo": "¿Lo vendes en $65.000 y **ganas $23.000**?",
+ "lineas": [
+  [
+   "Lo vendes en",
+   "$65.000"
+  ],
+  [
+   "Te costó",
+   "−$42.000"
+  ],
+  [
+   "Empaque y cobro",
+   "−$4.450"
+  ],
+  [
+   "Ganas",
+   "$18.550",
+   "res"
+  ]
+ ],
+ "nota": "El papel de regalo y el datáfono\ntambién salen de tu margen.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

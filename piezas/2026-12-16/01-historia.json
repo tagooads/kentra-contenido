@@ -1,0 +1,30 @@
+{
+ "layout": "chat",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Descuento",
+ "titulo": "Un 10 % de descuento **no es poquito**",
+ "nombre": "Cliente",
+ "chat": [
+  [
+   "cliente",
+   "Si te llevo 3, ¿me dejas 10 % menos?",
+   "9:14"
+  ],
+  [
+   "yo",
+   "Con 10 % menos tendría que vender 50 % más para ganar lo mismo.",
+   "9:15"
+  ],
+  [
+   "yo",
+   "Te dejo el domicilio sin costo, ¿te sirve?",
+   "9:16"
+  ]
+ ],
+ "cierre": "Si tu margen es 30 %, un 10 % de descuento se lleva un tercio de tu ganancia.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

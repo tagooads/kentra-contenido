@@ -1,0 +1,17 @@
+{
+ "layout": "tip",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Al cerrar",
+ "titulo": "3 cosas que anotar hoy **antes de cerrar**",
+ "items": [
+  "Lo que vendiste en efectivo",
+  "Lo que sacaste para la casa",
+  "Lo que te quedaron debiendo"
+ ],
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ },
+ "tam": "grande"
+}

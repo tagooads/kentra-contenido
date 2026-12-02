@@ -1,0 +1,26 @@
+{
+ "layout": "versus",
+ "formato": "post",
+ "tema": "navy",
+ "titulo": "Deja la hoja de cálculo **en 2026**",
+ "izq": {
+  "titulo": "Excel",
+  "items": [
+   "Fórmulas rotas",
+   "Archivo viejo",
+   "Cifras de ayer"
+  ]
+ },
+ "der": {
+  "titulo": "Kentra",
+  "items": [
+   "Cuentas solas",
+   "En el celular",
+   "Cifras de hoy"
+  ]
+ },
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

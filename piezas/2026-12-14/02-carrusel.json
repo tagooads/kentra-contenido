@@ -1,0 +1,114 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "navy",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "navy",
+   "kicker": "Diciembre",
+   "titulo": "Según tus ventas, vas bien. **Según tu caja, no tanto.**",
+   "sub": "Una tienda vendió $9.800.000 y en caja tiene $1.300.000. Aquí está el resto.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Lo que te deben",
+   "texto": "Vendiste, pero todavía no te han pagado.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Vendiste",
+      "$9.800.000"
+     ],
+     [
+      "Por cobrar",
+      "−$2.100.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "La mercancía en el estante",
+   "texto": "Lo que compraste para la semana de Navidad todavía no es dinero.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Sin vender",
+      "−$3.400.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "El surtido de enero",
+   "texto": "Le adelantaste al proveedor para asegurar la mercancía de enero.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Anticipo",
+      "−$1.500.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Lo que salió para la casa",
+   "texto": "Si no lo anotas como retiro, parece que el negocio no ganó.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Retiros",
+      "−$1.500.000",
+      "rojo"
+     ],
+     [
+      "Queda en caja",
+      "$1.300.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "noche",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Lo que quedó **en noviembre**",
+   "sub": "Ingresos, gastos y ganancia del mes.",
+   "captura": "movil-resultados-nov.png",
+   "recorte": "382px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Lo vendido no es\nlo que tienes.",
+   "items": [
+    "Anota lo que te deben",
+    "Separa la mercancía",
+    "Anota cada retiro"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

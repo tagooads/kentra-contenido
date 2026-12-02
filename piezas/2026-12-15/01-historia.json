@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Movimientos",
+ "titulo": "Cada venta del día, **sin sumar a mano**",
+ "sub": "Efectivo y datáfono, con su fecha y el total del día.",
+ "captura": "movil-movimientos-dic.png",
+ "recorte": "1001px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

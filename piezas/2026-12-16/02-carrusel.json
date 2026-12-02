@@ -1,0 +1,100 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Diciembre",
+   "titulo": "¿Te conviene contratar ayuda **para diciembre**?",
+   "sub": "Saca esta cuenta antes de decir que sí.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que cuesta de verdad",
+   "texto": "No es solo el pago del día.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Pago del día",
+      "$70.000"
+     ],
+     [
+      "Comida y pasajes",
+      "$25.000"
+     ],
+     [
+      "12 días",
+      "$1.140.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Cuánto tienes que vender de más",
+   "texto": "Si cada venta te deja 30 %, para cubrir esa ayuda necesitas:",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas extra",
+      "$3.800.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Lo que no sale en la cuenta",
+   "texto": "Menos filas y menos clientes que se van sin comprar. Y tú tienes tiempo para cobrar y surtir.",
+   "bullets": [
+    "Clientes que no se van",
+    "Tiempo para cobrar"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "La regla",
+   "texto": "Si en esos 12 días vas a vender $3.800.000 más de lo normal, contrata. Si no, organiza turnos."
+  },
+  {
+   "layout": "captura",
+   "tema": "noche",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Cada venta, **anotada en segundos**",
+   "sub": "Categoría, cuenta y monto: así ves si las ventas extra llegaron.",
+   "captura": "movil-registrar-venta-sin-fecha.png",
+   "recorte": "420px",
+   "anchoCel": 520
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Primero la cuenta.\nDespués el sí.",
+   "items": [
+    "Costo real por día",
+    "Ventas extra necesarias",
+    "Cada venta anotada"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

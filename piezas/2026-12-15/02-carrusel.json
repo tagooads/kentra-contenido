@@ -1,0 +1,116 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "verde",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verde",
+   "kicker": "Antes del 24",
+   "titulo": "Lo que te deben, **cóbralo antes del 24**",
+   "sub": "4 pasos, con una tienda que tiene $1.850.000 por cobrar.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Haz la lista con monto y fecha",
+   "texto": "Quién, cuánto y desde cuándo. Sin lista, cobras al que te acuerdas.",
+   "ejemplo": {
+    "filas": [
+     [
+      "4 clientes",
+      "$1.850.000"
+     ],
+     [
+      "La más vieja",
+      "38 días",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Empieza por la más grande",
+   "texto": "Un cobro de $640.000 pesa más que tres de $90.000.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Cliente 1",
+      "$640.000",
+      "verde"
+     ],
+     [
+      "Cliente 2",
+      "$520.000"
+     ],
+     [
+      "Clientes 3 y 4",
+      "$690.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Ofrece abonos con fecha",
+   "texto": "Si no puede pagar todo, que pague en partes y con día fijo.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Abono 18 dic",
+      "$320.000"
+     ],
+     [
+      "Abono 23 dic",
+      "$320.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Un mensaje corto, con el monto",
+   "texto": "Saludo, lo que debe, el día para pagar y cómo hacerlo. Sin rodeos.",
+   "bullets": [
+    "Monto exacto",
+    "Día para pagar",
+    "Cómo transferir"
+   ]
+  },
+  {
+   "layout": "captura",
+   "tema": "noche",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Lo que te deben, **con su fecha**",
+   "sub": "Y lo que debes tú: abonado, pendiente y vencimiento.",
+   "captura": "movil-cuentas-lista-dic.png",
+   "recorte": "120px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cobra antes\nde celebrar.",
+   "items": [
+    "Lista con monto y fecha",
+    "Abonos con día fijo",
+    "Mensaje corto y claro"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

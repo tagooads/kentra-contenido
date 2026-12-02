@@ -1,0 +1,27 @@
+{
+ "layout": "lista",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Diciembre",
+ "titulo": "Lo que se come tu diciembre **sin que lo veas**",
+ "items": [
+  {
+   "texto": "Papel y moños de regalo",
+   "tipo": "x"
+  },
+  {
+   "texto": "Envíos que regalaste",
+   "tipo": "x"
+  },
+  {
+   "texto": "Lo que te llevas para la casa",
+   "tipo": "x"
+  }
+ ],
+ "cierre": "Poquito cada día. Mucho al final del mes.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ },
+ "tam": "grande"
+}
