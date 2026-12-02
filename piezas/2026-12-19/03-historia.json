@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Registrar venta",
+ "titulo": "Anota la venta **antes de entregar el pedido**",
+ "sub": "Categoría, cuenta y monto. Y sigues atendiendo.",
+ "captura": "movil-registrar-venta-sin-fecha.png",
+ "recorte": "600px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

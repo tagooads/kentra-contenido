@@ -1,0 +1,20 @@
+{
+ "layout": "precio",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Kentra Business",
+ "titulo": "¿Tienes **más de un negocio**?",
+ "plan": "Business",
+ "precio": "US$30",
+ "periodo": "/mes",
+ "nota": "Cada negocio con sus cuentas y su moneda.",
+ "items": [
+  "Negocios ilimitados",
+  "Cada uno con su moneda",
+  "Trabaja con tu equipo"
+ ],
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

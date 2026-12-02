@@ -1,0 +1,35 @@
+{
+ "layout": "pizarra",
+ "formato": "post",
+ "tema": "noche",
+ "kicker": "Puesto de feria",
+ "titulo": "Un sábado de feria: **vendí $1.800.000**",
+ "lineas": [
+  [
+   "Vendiste",
+   "$1.800.000"
+  ],
+  [
+   "Mercancía",
+   "−$950.000"
+  ],
+  [
+   "Arriendo del puesto",
+   "−$180.000"
+  ],
+  [
+   "Transporte y ayudante",
+   "−$140.000"
+  ],
+  [
+   "Te queda",
+   "$530.000",
+   "res"
+  ]
+ ],
+ "nota": "Lo vendido es el número grande.\nLo tuyo es el de abajo.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

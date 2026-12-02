@@ -1,0 +1,12 @@
+{
+ "layout": "cita",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Diagnóstico",
+ "titulo": "No es falta de ventas. **Es no saber a dónde se van.**",
+ "sub": "Cuando cada gasto queda anotado, ves en qué se va el dinero y qué puedes cortar.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

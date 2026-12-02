@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "blanco",
+ "kicker": "Encuesta",
+ "titulo": "¿Qué vas a hacer **distinto en enero**?",
+ "opciones": [
+  "Anotar cada venta y gasto",
+  "Saber mi ganancia cada semana",
+  "Dejar la hoja de cálculo"
+ ],
+ "nota": "Empieza hoy con el diagnóstico de 2 minutos.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

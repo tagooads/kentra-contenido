@@ -1,0 +1,132 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "verde",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verde",
+   "kicker": "Paso a paso",
+   "titulo": "Tu primer día en Kentra, **en 5 pasos**",
+   "sub": "Desde el celular o el computador, sin saber de contabilidad.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Crea tu cuenta",
+   "texto": "Eliges tu plan y entras de una vez.",
+   "bullets": [
+    "Acceso inmediato",
+    "Sin permanencia",
+    "Cancela cuando quieras"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Nombre, moneda y categorías",
+   "texto": "Pon el nombre del negocio, tu moneda y las categorías que usas.",
+   "bullets": [
+    "Ventas",
+    "Arriendo",
+    "Proveedores"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Registra la venta de hoy",
+   "texto": "Cada venta con su categoría, su cuenta y su monto.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Venta mostrador",
+      "$85.000",
+      "verde"
+     ],
+     [
+      "Cuenta",
+      "Efectivo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Anota tus gastos fijos",
+   "texto": "Lo que pagas todos los meses, aunque no vendas.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Arriendo",
+      "$1.200.000",
+      "rojo"
+     ],
+     [
+      "Servicios",
+      "$280.000",
+      "rojo"
+     ],
+     [
+      "Internet",
+      "$90.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Lo que te deben y lo que debes",
+   "texto": "Carga los fiados y las facturas pendientes, con su fecha.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Te deben",
+      "$1.126.000",
+      "verde"
+     ],
+     [
+      "Debes",
+      "$1.051.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "noche",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Por cobrar y por pagar, **en una pantalla**",
+   "sub": "Al marcar una cuenta como cobrada, se registra sola en tus movimientos.",
+   "captura": "movil-cuentas.png",
+   "recorte": "560px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Mañana ya sabes\ncuánto te quedó.",
+   "items": [
+    "Cuenta creada",
+    "Ventas y gastos",
+    "Lo que te deben"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

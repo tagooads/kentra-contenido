@@ -1,0 +1,140 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Tienda de ropa",
+   "titulo": "Una prenda de $89.000: **lo que de verdad te queda**",
+   "sub": "5 costos que salen de cada venta aunque no los veas.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que te costó la prenda",
+   "texto": "El precio al que la compraste, con el envío del proveedor incluido.",
+   "ejemplo": {
+    "filas": [
+     [
+      "La vendes en",
+      "$89.000"
+     ],
+     [
+      "Te costó",
+      "−$41.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "El datáfono y la bolsa",
+   "texto": "Cada pago con tarjeta deja una comisión. La bolsa y la etiqueta también cuentan.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Comisión 3 %",
+      "−$2.670",
+      "rojo"
+     ],
+     [
+      "Bolsa y etiqueta",
+      "−$1.800",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Los cambios también cuestan",
+   "texto": "De cada 20 prendas, una vuelve o se cambia. Separa un 5 % por prenda.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Reserva por cambios",
+      "−$4.450",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "La publicidad, por prenda",
+   "texto": "Si inviertes $650.000 al mes y vendes 100 prendas, cada una carga $6.500.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Publicidad por prenda",
+      "−$6.500",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "Lo que de verdad te queda",
+   "texto": "Suma todo y réstalo del precio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Vendes",
+      "$89.000"
+     ],
+     [
+      "Costos totales",
+      "−$56.420",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "$32.580",
+      "verde"
+     ]
+    ]
+   },
+   "cierre": "No son $48.000: son **$32.580**"
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu margen real **del mes**",
+   "sub": "Ingresos, gastos y margen: sabes si cada prenda te deja lo que crees.",
+   "captura": "movil-resultados-nov.png",
+   "recorte": "382px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cada prenda,\ncon su cuenta.",
+   "items": [
+    "Costo y comisión",
+    "Cambios y publicidad",
+    "Margen del mes"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}
