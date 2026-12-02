@@ -1,0 +1,27 @@
+{
+ "layout": "antes",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Viernes antes de Navidad",
+ "titulo": "Cierra la caja **antes de irte**",
+ "antes": {
+  "titulo": "Sin anotar",
+  "items": [
+   "Cuentas el efectivo a ojo",
+   "No sabes cuánto entró por datáfono",
+   "Mañana ya no te acuerdas"
+  ]
+ },
+ "despues": {
+  "titulo": "Con Kentra",
+  "items": [
+   "Cada venta con su cuenta",
+   "Efectivo y datáfono separados",
+   "El total del día en el celular"
+  ]
+ },
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

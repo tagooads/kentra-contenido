@@ -1,0 +1,114 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "marfil",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "marfil",
+   "kicker": "Inventario",
+   "titulo": "Lo que no vendiste en Navidad **también cuesta**",
+   "sub": "Mercancía quieta es dinero quieto. Así sabes cuánto.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Cuenta lo que sobró",
+   "texto": "Multiplica lo que quedó en bodega por lo que te costó, no por el precio de venta.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Adornos",
+      "$1.100.000"
+     ],
+     [
+      "Luces",
+      "$800.000"
+     ],
+     [
+      "Papel y cajas",
+      "$500.000"
+     ]
+    ]
+   },
+   "cierre": "Total quieto: **$2.400.000**"
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Lo que te cuesta tenerlo ahí",
+   "texto": "Si en enero necesitas ese dinero para arriendo o proveedores, lo vas a pedir prestado.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Préstamo de $2.400.000",
+      "2 % mensual"
+     ],
+     [
+      "Intereses en 3 meses",
+      "$144.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Sepáralo en tres grupos",
+   "texto": "No todo lo que sobró se maneja igual.",
+   "bullets": [
+    "Sale en enero: a la vitrina",
+    "Sale el otro diciembre: a guardar",
+    "No sale: liquídalo ya"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Liquidar no es perder",
+   "texto": "Vender a costo lo que no va a salir te devuelve dinero para lo que sí se vende.",
+   "ejemplo": {
+    "filas": [
+     [
+      "200 adornos a $3.000",
+      "+$600.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "noche",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Las facturas llegan **aunque no vendas**",
+   "sub": "La mercancía quieta no paga al proveedor: mira cuándo vence cada cuenta.",
+   "captura": "movil-cuentas-pagar-dic.png",
+   "recorte": "215px",
+   "anchoCel": 680
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cuenta lo que sobró.\nDecide qué hacer.",
+   "items": [
+    "Cuánto dinero está quieto",
+    "Qué sale y qué no",
+    "Qué facturas vienen"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

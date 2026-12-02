@@ -1,0 +1,115 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "noche",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "noche",
+   "kicker": "Último minuto",
+   "titulo": "Pedido de última hora: **así le pones precio**",
+   "sub": "4 cosas que tienes que sumar antes de decir cuánto.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Lo que cuesta hacerlo",
+   "texto": "Materiales y empaque al precio de hoy, no al de hace un mes.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Materiales",
+      "$60.000"
+     ],
+     [
+      "Empaque",
+      "$8.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Tu hora extra",
+   "texto": "Si lo haces de noche o dejando otro pedido, esa hora se cobra.",
+   "ejemplo": {
+    "filas": [
+     [
+      "3 horas a $12.000",
+      "$36.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "El domicilio urgente",
+   "texto": "El envío del mismo día cuesta más. Súmalo o cóbralo aparte.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Domicilio urgente",
+      "$15.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Tu margen y el recargo",
+   "texto": "Suma los costos y agrega tu margen más un recargo por urgencia.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Costo total",
+      "$119.000"
+     ],
+     [
+      "Margen 35 %",
+      "$41.650"
+     ],
+     [
+      "Recargo 10 %",
+      "$11.900"
+     ]
+    ]
+   },
+   "cierre": "Precio del pedido: **$173.000**"
+  },
+  {
+   "layout": "captura",
+   "tema": "claro",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu margen del mes, **sin calculadora**",
+   "sub": "Ingresos, gastos y margen: sabes si los pedidos urgentes te dejaron algo.",
+   "captura": "movil-resultados.png",
+   "recorte": "380px",
+   "anchoCel": 520
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Precio con cuenta,\nno a ojo.",
+   "items": [
+    "Costo de hoy",
+    "Tu hora y el envío",
+    "Margen y recargo"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

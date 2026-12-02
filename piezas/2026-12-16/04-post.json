@@ -1,28 +1,19 @@
 {
- "layout": "dato",
+ "layout": "reto",
  "formato": "post",
- "tema": "navy",
+ "tema": "verdeoscuro",
  "kicker": "Pastelería",
- "titulo": "40 tortas, $4.800.000. **¿Cuánto quedó?**",
- "filas": [
+ "titulo": "Dos pedidos de Navidad. **¿Cuál te deja más?**",
+ "opciones": [
   {
-   "label": "Insumos",
-   "valor": "−$2.640.000",
-   "color": "rojo"
+   "texto": "40 tortas a $120.000. Vendes $4.800.000 y te queda el 30 %"
   },
   {
-   "label": "Ayudante",
-   "valor": "−$720.000",
-   "color": "rojo"
-  },
-  {
-   "label": "Te quedó",
-   "valor": "$1.440.000",
-   "color": "verde",
-   "grande": true
+   "texto": "15 tortas por encargo a $180.000. Vendes $2.700.000 y te queda el 55 %",
+   "ok": true
   }
  ],
- "cierre": "El 30 % de lo vendido: $36.000 por torta.",
+ "nota": "B: $1.485.000 contra $1.440.000, con 25 tortas menos.",
  "cta": {
   "texto": "kentra.pro",
   "boton": false

@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Encuesta",
+ "titulo": "¿Anotas las ventas **en efectivo**?",
+ "opciones": [
+  "Sí, todas",
+  "Algunas, cuando me acuerdo",
+  "No, solo cuento la caja"
+ ],
+ "nota": "Si dudaste, haz el diagnóstico en 2 minutos.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

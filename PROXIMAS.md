@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 57 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 69 piezas agendadas.
 
 
 ## Miércoles 2/12
@@ -572,6 +572,126 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 **19:00 — Historia** · ganancia-real · `2026-12-13-03-historia`
 
 <img src="piezas/2026-12-13/03-historia.jpg" width="160">
+
+
+## Lunes 14/12
+
+**08:00 — Historia** · ganancia-real · `2026-12-14-01-historia`
+
+<img src="piezas/2026-12-14/01-historia.jpg" width="160">
+
+**10:00 — Post** · verticales · `2026-12-14-04-post`
+
+<img src="piezas/2026-12-14/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Lo compraste en $42.000 y lo vendes en $65.000. ¿Ganas $23.000?
+No: el papel de regalo y el cobro con datáfono suman $4.450. Te quedan $18.550 por juguete.
+En diciembre cada empaque cuenta. Saca la cuenta de tus productos. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Navidad
+
+</details>
+
+**12:00 — Carrusel** · ganancia-real · `2026-12-14-02-carrusel`
+
+<img src="piezas/2026-12-14/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Vendiste $9.800.000 y en caja tienes $1.300.000. ¿Dónde está el resto?
+Desliza: lo que te deben, la mercancía que sigue en el estante, el anticipo al proveedor de enero y lo que salió para la casa.
+Cuando cada cosa está anotada, la caja deja de ser un misterio. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal #Pymes
+
+</details>
+
+**18:00 — Post** · educacion · `2026-12-14-05-post`
+
+<img src="piezas/2026-12-14/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Cuando la familia te pide precio de costo 😅
+El costo no es solo lo que pagaste por el producto: también el empaque y la hora que te tomó armarlo.
+Si no sabes tu costo real, terminas regalando tu trabajo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
+**19:00 — Historia** · ganancia-real · `2026-12-14-03-historia`
+
+<img src="piezas/2026-12-14/03-historia.jpg" width="160">
+
+
+## Martes 15/12
+
+**10:00 — Post** · kentra-vs-excel · `2026-12-15-04-post`
+
+<img src="piezas/2026-12-15/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Que la hoja de cálculo se quede en 2026.
+Fórmulas que se rompen, archivos viejos y cifras de ayer, contra cuentas que se hacen solas, en el celular y al día.
+Empieza enero con tus números claros. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #AdiósExcel
+
+</details>
+
+**12:00 — Carrusel** · educacion · `2026-12-15-02-carrusel`
+
+<img src="piezas/2026-12-15/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Antes del 24, cobra lo que te deben.
+Una tienda con 4 clientes y $1.850.000 por cobrar: lista con monto y fecha, empezar por la más grande, abonos con día fijo y un mensaje corto con el monto.
+Guárdalo para esta semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Cobros #Pymes
+
+</details>
+
+**19:00 — Historia** · educacion · `2026-12-15-03-historia`
+
+<img src="piezas/2026-12-15/03-historia.jpg" width="160">
+
+
+## Miércoles 16/12
+
+**08:00 — Historia** · educacion · `2026-12-16-01-historia`
+
+<img src="piezas/2026-12-16/01-historia.jpg" width="160">
+
+**12:00 — Carrusel** · educacion · `2026-12-16-02-carrusel`
+
+<img src="piezas/2026-12-16/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Contratar ayuda en diciembre: saca la cuenta primero.
+$95.000 al día por 12 días son $1.140.000. Si cada venta te deja 30 %, necesitas vender $3.800.000 de más para cubrirla.
+Desliza para ver la regla para decidir. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes
+
+</details>
+
+**18:00 — Post** · objeciones · `2026-12-16-05-post`
+
+<img src="piezas/2026-12-16/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+«Yo me acuerdo de todo.» En diciembre, no.
+Más ventas, más pedidos y más gastos al mismo tiempo: la memoria no alcanza y lo que no se anota se pierde.
+Anotar una venta toma lo que tarda un mensaje. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Emprender
+
+</details>
+
+**19:00 — Historia** · precio · `2026-12-16-03-historia`
+
+<img src="piezas/2026-12-16/03-historia.jpg" width="160">
 
 
 ## Últimas publicadas

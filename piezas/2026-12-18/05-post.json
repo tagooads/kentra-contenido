@@ -1,0 +1,18 @@
+{
+ "layout": "lista",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "En segundo plano",
+ "titulo": "4 cosas que Kentra hace **mientras atiendes**",
+ "items": [
+  "Te avisa las deudas por vencer",
+  "Te recuerda las cuotas del crédito",
+  "Registra sola la cuenta que cobras",
+  "Responde tus dudas con KentrAI"
+ ],
+ "cierre": "Tú vendes. Kentra lleva la cuenta.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

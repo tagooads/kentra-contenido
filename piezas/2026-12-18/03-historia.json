@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Reto",
+ "titulo": "Vendiste $2.000.000 al 35 % y gastaste $500.000. **¿Ganaste?**",
+ "opciones": [
+  {
+   "texto": "Sí, $1.500.000"
+  },
+  {
+   "texto": "Sí, $200.000",
+   "ok": true
+  },
+  {
+   "texto": "No, perdiste"
+  }
+ ],
+ "nota": "El 35 % de $2.000.000 son $700.000. Menos $500.000: $200.000.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

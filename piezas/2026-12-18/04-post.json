@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Mito o realidad",
+ "mito": "«Kentra es para negocios grandes.»",
+ "realidad": "Si tu negocio mueve dinero cada mes, Kentra es para ti. Desde la tienda de barrio.",
+ "nota": "Empiezas en minutos: nombre, moneda y categorías.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

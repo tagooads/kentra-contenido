@@ -1,0 +1,13 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Pregunta del día",
+ "titulo": "¿Cuánto de lo que vendiste hoy **es tuyo**?",
+ "sub": "Lo vendido no es lo ganado. Míralo en 2 minutos.",
+ "mascota": "app",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

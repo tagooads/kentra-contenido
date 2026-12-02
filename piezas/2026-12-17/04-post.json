@@ -1,0 +1,35 @@
+{
+ "layout": "reparto",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Ferretería",
+ "titulo": "Lo que te dejan **las luces de Navidad**",
+ "total": "$3.600.000",
+ "partes": [
+  [
+   "Te queda",
+   "$1.012.000",
+   28
+  ],
+  [
+   "Mercancía",
+   "$2.232.000",
+   62
+  ],
+  [
+   "Flete y bolsas",
+   "$216.000",
+   6
+  ],
+  [
+   "Datáfono",
+   "$140.000",
+   4
+  ]
+ ],
+ "cierre": "De cada $100.000 en luces, te quedan $28.000.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}
