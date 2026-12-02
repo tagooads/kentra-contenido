@@ -9967,7 +9967,10 @@
       "fb_post_id": "1460535542892428",
       "publicado_fb": true,
       "intentos": 1,
-      "error": "IG: 17841480064403784/media_publish: The requested resource does not exist"
+      "media_id": "18136206820794949",
+      "publicado_ig": true,
+      "publicado": true,
+      "publicado_en": "2026-12-02T00:04:14.470Z"
     },
     {
       "id": "2026-12-02-01-historia",
