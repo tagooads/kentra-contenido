@@ -9963,7 +9963,11 @@
         "url": "https://www.facebook.com/ads/library/?id=1142608908560980",
         "que_tomo": "la promesa de profesionalizar el negocio mostrada con la pantalla real"
       },
-      "qa_ticket": "15d15928-b003-457e-bfd1-57904a5c6eaa"
+      "qa_ticket": "15d15928-b003-457e-bfd1-57904a5c6eaa",
+      "fb_post_id": "1460535542892428",
+      "publicado_fb": true,
+      "intentos": 1,
+      "error": "IG: 17841480064403784/media_publish: The requested resource does not exist"
     },
     {
       "id": "2026-12-02-01-historia",
