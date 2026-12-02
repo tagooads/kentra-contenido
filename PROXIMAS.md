@@ -1,23 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 58 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 57 piezas agendadas.
 
 
 ## Miércoles 2/12
-
-**12:00 — Carrusel** · ganancia-real · `2026-12-02-02-carrusel`
-
-<img src="piezas/2026-12-02/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-02/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-02/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-02/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-02/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-02/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-02/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Mucho bulto no siempre es más dinero.
-Desliza: 100 ventas que dejan $3.000 contra 60 que dejan $7.000, y lo que no se ve en la primera opción (empaques, envíos y tus horas).
-¿Tú cuál eliges? Cuéntanos A o B.
-Decide con tus números. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **18:00 — Post** · educacion · `2026-12-02-05-post`
 
@@ -590,9 +576,9 @@ Lo que vendiste se celebra; lo que quedó es lo que tienes para arrancar enero. 
 
 ## Últimas publicadas
 
+- miércoles 2/12 · 12:00 · Carrusel `2026-12-02-02-carrusel` · IG ✓ · FB ✓
 - miércoles 2/12 · 10:00 · Post `2026-12-02-04-post` · IG ✓ · FB ✓
 - miércoles 2/12 · 08:00 · Historia `2026-12-02-01-historia` · IG ✓ · FB ✓
 - martes 1/12 · 19:00 · Historia `2026-12-01-03-historia` · IG ✓ · FB ✓
 - martes 1/12 · 18:00 · Post `2026-12-01-05-post` · IG ✓ · FB ✓
 - martes 1/12 · 12:00 · Carrusel `2026-12-01-02-carrusel` · IG ✓ · FB ✓
-- martes 1/12 · 10:00 · Post `2026-12-01-04-post` · IG ✓ · FB ✓
