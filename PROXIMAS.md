@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 69 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
 
 
 ## Miércoles 2/12
-
-**18:00 — Post** · educacion · `2026-12-02-05-post`
-
-<img src="piezas/2026-12-02/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-El dinero de diciembre casi nunca se roba ni se pierde: se retira de a poquito.
-Regalos $180.000, la cena del equipo $240.000, taxis de compras $60.000. Sin anotar, en enero son $480.000 que no sabes dónde fueron.
-Anota cada retiro el mismo día, aunque sea pequeño. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **19:00 — Historia** · educacion · `2026-12-02-03-historia`
 
@@ -696,9 +683,9 @@ Anotar una venta toma lo que tarda un mensaje. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- miércoles 2/12 · 18:00 · Post `2026-12-02-05-post` · IG ✓ · FB ✓
 - miércoles 2/12 · 12:00 · Carrusel `2026-12-02-02-carrusel` · IG ✓ · FB ✓
 - miércoles 2/12 · 10:00 · Post `2026-12-02-04-post` · IG ✓ · FB ✓
 - miércoles 2/12 · 08:00 · Historia `2026-12-02-01-historia` · IG ✓ · FB ✓
 - martes 1/12 · 19:00 · Historia `2026-12-01-03-historia` · IG ✓ · FB ✓
 - martes 1/12 · 18:00 · Post `2026-12-01-05-post` · IG ✓ · FB ✓
-- martes 1/12 · 12:00 · Carrusel `2026-12-01-02-carrusel` · IG ✓ · FB ✓
