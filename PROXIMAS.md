@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 85 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 87 piezas agendadas.
 
 
 ## Jueves 3/12
@@ -820,8 +820,16 @@ US$30/mes, sin permanencia. 👉 [link de la bio en Instagram / link con UTM en 
 
 </details>
 
+**19:00 — Historia** · funcionalidades · `2026-12-19-03-historia`
+
+<img src="piezas/2026-12-19/03-historia.jpg" width="160">
+
 
 ## Domingo 20/12
+
+**08:00 — Historia** · ganancia-real · `2026-12-20-01-historia`
+
+<img src="piezas/2026-12-20/01-historia.jpg" width="160">
 
 **10:00 — Post** · objeciones · `2026-12-20-04-post`
 

@@ -375,64 +375,6 @@
       "qa_ticket": "dcacbdf9-1dab-463c-a6fe-0e6338760a01",
       "origen_fecha": "2026-10-26T08:00:00-05:00",
       "reserva": true
-    },
-    {
-      "id": "2026-12-19-03-historia",
-      "fecha": "2026-12-19T19:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-12-19/03-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "funcionalidades",
-      "layout": "captura",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-19",
-      "archivo": "03-historia",
-      "version": 3,
-      "formato": "captura real: Movimientos (resumen del día)",
-      "gancho": "Tu sábado en una línea: entró, salió, quedó",
-      "primera_linea": "Tu sábado en una línea: entró, salió, quedó",
-      "estilo": "captura real de Movimientos, navy (historia)",
-      "modela": {
-        "referencia": "Treinta, registro de ventas desde el celular",
-        "url": "https://www.facebook.com/ads/library/?id=2649638308841502",
-        "que_tomo": "todo el día visto desde el celular, en una sola pantalla"
-      },
-      "qa_ticket": "685879ce-7260-46fb-802c-b3ada7eb0101"
-    },
-    {
-      "id": "2026-12-20-01-historia",
-      "fecha": "2026-12-20T08:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-12-20/01-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "ganancia-real",
-      "layout": "pregunta",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-20",
-      "archivo": "01-historia",
-      "version": 3,
-      "formato": "pregunta de cuenta regresiva",
-      "gancho": "Faltan 5 días para Navidad. ¿Qué pagos te esperan en enero?",
-      "primera_linea": "Faltan 5 días para Navidad. ¿Qué pagos te esperan en enero?",
-      "estilo": "pregunta, menta, titular grande centrado (historia)",
-      "modela": {
-        "referencia": "#cierredeañoconéxito (TikTok)",
-        "url": "https://www.tiktok.com/tag/cierredea%C3%B1ocon%C3%A9xito",
-        "que_tomo": "la cuenta regresiva de fin de año, mirando a enero"
-      },
-      "qa_ticket": "970dbb72-c20e-4672-9c89-8e9bf45a871e"
     }
   ]
 }
