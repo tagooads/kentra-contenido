@@ -1,23 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 87 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 86 piezas agendadas.
 
 
 ## Jueves 3/12
-
-**18:00 — Post** · educacion · `2026-12-03-05-post`
-
-<img src="piezas/2026-12-03/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Hay días en cero, y en diciembre también pasan.
-Ese día el arriendo, la luz y los sueldos cuestan igual: en este ejemplo, $90.000. Lo pagan los días buenos.
-Por eso un día bueno no se gasta completo: una parte cubre los días en que no entra nada.
-¿Sabes cuánto te cuesta abrir un día? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **19:00 — Historia** · educacion · `2026-12-03-03-historia`
 
@@ -876,9 +862,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- jueves 3/12 · 18:00 · Post `2026-12-03-05-post` · IG ✓ · FB ✓
 - jueves 3/12 · 12:00 · Carrusel `2026-12-03-02-carrusel` · IG ✓ · FB ✓
 - jueves 3/12 · 10:00 · Post `2026-12-03-04-post` · IG ✓ · FB ✓
 - jueves 3/12 · 08:00 · Historia `2026-12-03-01-historia` · IG ✓ · FB ✓
 - miércoles 2/12 · 19:00 · Historia `2026-12-02-03-historia` · IG ✓ · FB ✓
 - miércoles 2/12 · 18:00 · Post `2026-12-02-05-post` · IG ✓ · FB ✓
-- miércoles 2/12 · 12:00 · Carrusel `2026-12-02-02-carrusel` · IG ✓ · FB ✓
