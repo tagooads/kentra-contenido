@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 81 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 80 piezas agendadas.
 
 
 ## Jueves 3/12
-
-**12:00 — Carrusel** · verticales · `2026-12-03-02-carrusel`
-
-<img src="piezas/2026-12-03/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-03/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-03/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-03/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-03/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-03/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-03/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-03/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Diciembre es temporada alta en una barbería. Esto haría con ese dinero.
-Desliza: contar servicios y no solo la caja ($8.100.000 del mes), apartar el 50 % de comisión el mismo día, dejar pagado lo fijo de enero, pagarme una cifra fija con $700.000 de colchón y revisar precios en enero.
-¿Tienes barbería? Guárdalo para el cierre del mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Barberias
-
-</details>
 
 **18:00 — Post** · educacion · `2026-12-03-05-post`
 
@@ -826,9 +813,9 @@ Haz esta cuenta con tu prenda más vendida. 👉 [link de la bio en Instagram / 
 
 ## Últimas publicadas
 
+- jueves 3/12 · 12:00 · Carrusel `2026-12-03-02-carrusel` · IG ✓ · FB ✓
 - jueves 3/12 · 10:00 · Post `2026-12-03-04-post` · IG ✓ · FB ✓
 - jueves 3/12 · 08:00 · Historia `2026-12-03-01-historia` · IG ✓ · FB ✓
 - miércoles 2/12 · 19:00 · Historia `2026-12-02-03-historia` · IG ✓ · FB ✓
 - miércoles 2/12 · 18:00 · Post `2026-12-02-05-post` · IG ✓ · FB ✓
 - miércoles 2/12 · 12:00 · Carrusel `2026-12-02-02-carrusel` · IG ✓ · FB ✓
-- miércoles 2/12 · 10:00 · Post `2026-12-02-04-post` · IG ✓ · FB ✓
