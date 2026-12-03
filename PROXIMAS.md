@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 82 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 81 piezas agendadas.
 
 
 ## Jueves 3/12
-
-**10:00 — Post** · ganancia-real · `2026-12-03-04-post`
-
-<img src="piezas/2026-12-03/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Tu producto no tiene un solo precio: tiene tantos como formas de presentarlo.
-La misma vela se vende suelta en $18.000, con caja y lazo en $35.000 y en un kit de regalo con 2 más en $60.000. Lo que sumas por caja y lazo es poco; lo que cambia es lo que te deja cada venta.
-En diciembre, arma la versión de regalo de lo que ya vendes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · verticales · `2026-12-03-02-carrusel`
 
@@ -839,9 +826,9 @@ Haz esta cuenta con tu prenda más vendida. 👉 [link de la bio en Instagram / 
 
 ## Últimas publicadas
 
+- jueves 3/12 · 10:00 · Post `2026-12-03-04-post` · IG ✓ · FB ✓
 - jueves 3/12 · 08:00 · Historia `2026-12-03-01-historia` · IG ✓ · FB ✓
 - miércoles 2/12 · 19:00 · Historia `2026-12-02-03-historia` · IG ✓ · FB ✓
 - miércoles 2/12 · 18:00 · Post `2026-12-02-05-post` · IG ✓ · FB ✓
 - miércoles 2/12 · 12:00 · Carrusel `2026-12-02-02-carrusel` · IG ✓ · FB ✓
 - miércoles 2/12 · 10:00 · Post `2026-12-02-04-post` · IG ✓ · FB ✓
-- miércoles 2/12 · 08:00 · Historia `2026-12-02-01-historia` · IG ✓ · FB ✓
