@@ -3674,6 +3674,41 @@
       "publicado_en": "2026-10-31T23:02:13.266Z"
     },
     {
+      "id": "2026-10-31-03-historia",
+      "fecha": "2026-10-31T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-10-31/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "educacion",
+      "layout": "frase",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "version": 4,
+      "formato": "frase de postura (precio exacto)",
+      "gancho": "Piden un precio «más o menos»",
+      "primera_linea": "Dame una hora y te paso el precio exacto.",
+      "estilo": "frase, claro, tarjeta blanca con comilla verde, sin mascota",
+      "modela": {
+        "referencia": "@sebaslopezinnova, reel frase lista cuando piden descuento (1,3M plays)",
+        "url": "https://www.instagram.com/reel/DeCjDepiN6S/",
+        "que_tomo": "la frase lista ante una petición de precio, en tarjeta blanca con comilla verde"
+      },
+      "carpeta": "2026-10-31",
+      "archivo": "03-historia",
+      "qa_ticket": "d49a8b3e-5a86-4344-9ecd-bb5f65807803",
+      "media_id": "18449284300126848",
+      "publicado_ig": true,
+      "fb_post_id": "1669636641181905",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2026-11-01T00:02:24.728Z"
+    },
+    {
       "id": "reserva-2026-11-02-02-historia",
       "tipo": "historia",
       "imagenes": [
@@ -3708,41 +3743,6 @@
       "publicado_fb": true,
       "publicado": true,
       "publicado_en": "2026-11-01T00:02:11.910Z"
-    },
-    {
-      "id": "2026-10-31-03-historia",
-      "fecha": "2026-10-31T19:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-10-31/03-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "educacion",
-      "layout": "frase",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "aprobado",
-      "version": 4,
-      "formato": "frase de postura (precio exacto)",
-      "gancho": "Piden un precio «más o menos»",
-      "primera_linea": "Dame una hora y te paso el precio exacto.",
-      "estilo": "frase, claro, tarjeta blanca con comilla verde, sin mascota",
-      "modela": {
-        "referencia": "@sebaslopezinnova, reel frase lista cuando piden descuento (1,3M plays)",
-        "url": "https://www.instagram.com/reel/DeCjDepiN6S/",
-        "que_tomo": "la frase lista ante una petición de precio, en tarjeta blanca con comilla verde"
-      },
-      "carpeta": "2026-10-31",
-      "archivo": "03-historia",
-      "qa_ticket": "d49a8b3e-5a86-4344-9ecd-bb5f65807803",
-      "media_id": "18449284300126848",
-      "publicado_ig": true,
-      "fb_post_id": "1669636641181905",
-      "publicado_fb": true,
-      "publicado": true,
-      "publicado_en": "2026-11-01T00:02:24.728Z"
     },
     {
       "id": "2026-11-01-01-historia",
@@ -11996,6 +11996,35 @@
       "qa_ticket": "fadd13ba-c132-4db2-adcf-f9daa0ca70c6"
     },
     {
+      "id": "2026-12-15-01-historia",
+      "fecha": "2026-12-15T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-15/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "captura",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-15",
+      "archivo": "01-historia",
+      "version": 3,
+      "formato": "captura real: Análisis (proyección de flujo)",
+      "gancho": "Lo que vas a tener, visto desde hoy",
+      "primera_linea": "Lo que vas a tener, visto desde hoy",
+      "estilo": "captura real de Análisis (cuenta demo de $4.800.000, sin gráfica), claro (historia)",
+      "modela": {
+        "referencia": "VeinteGeras, «Tu tienda cabe en tu celular»",
+        "url": "https://www.facebook.com/ads/library/?id=1513684067380488",
+        "que_tomo": "la promesa del celular con una pantalla real de la herramienta"
+      },
+      "qa_ticket": "8a90605e-c0f9-4a5b-b1f0-de0805ffc0f2"
+    },
+    {
       "id": "2026-12-15-04-post",
       "fecha": "2026-12-15T10:00:00-05:00",
       "tipo": "post",
@@ -12327,6 +12356,70 @@
       "qa_ticket": "742959fe-b705-4880-a988-140f29da9332"
     },
     {
+      "id": "2026-12-17-02-carrusel",
+      "fecha": "2026-12-17T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-17/02-carrusel-1.jpg",
+        "piezas/2026-12-17/02-carrusel-2.jpg",
+        "piezas/2026-12-17/02-carrusel-3.jpg",
+        "piezas/2026-12-17/02-carrusel-4.jpg",
+        "piezas/2026-12-17/02-carrusel-5.jpg",
+        "piezas/2026-12-17/02-carrusel-6.jpg",
+        "piezas/2026-12-17/02-carrusel-7.jpg"
+      ],
+      "caption": "Lo que sobró en bodega también es dinero.\nEn el ejemplo: $2.400.000 en adornos, luces y cajas quietos. Si en enero pides prestado al 2 % mensual para cubrir ese hueco, en 3 meses pagas $144.000 de intereses.\nDesliza: cómo contarlo, separarlo en tres grupos y cuándo liquidar. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Inventario #NegocioPropio",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-17",
+      "archivo": "02-carrusel",
+      "version": 2,
+      "formato": "mercancía quieta después de Navidad (7 slides)",
+      "gancho": "Lo que no vendiste en Navidad también cuesta",
+      "primera_linea": "Lo que sobró en bodega también es dinero.",
+      "estilo": "portada marfil + valor navy/claro + tarjeta noche de facturas de enero + mascota verde",
+      "modela": {
+        "referencia": "Bind México, «Mide tu inventario en 2 min»",
+        "url": "https://www.facebook.com/ads/library/?id=1862701621430698",
+        "que_tomo": "poner a la vista el dinero quieto en inventario con un paso corto"
+      },
+      "qa_ticket": "9be6489d-6e5d-4314-8be7-db2e66c602ff"
+    },
+    {
+      "id": "2026-12-17-05-post",
+      "fecha": "2026-12-17T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-17/05-post.jpg"
+      ],
+      "caption": "Lo que cobraste de impuesto en diciembre ya tiene dueño.\nSi vendiste $8.000.000 con IVA del 19 %, $1.277.000 no son ganancia: hay que pagarlos. Sepáralos hoy en una cuenta aparte y que enero no te encuentre sin ellos.\nCon Kentra ves lo que entra, lo que sale y lo que de verdad es tuyo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "ganancia-real",
+      "layout": "tweet",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-17",
+      "archivo": "05-post",
+      "version": 2,
+      "formato": "postura corta",
+      "gancho": "El IVA que cobraste en diciembre no es tuyo",
+      "primera_linea": "Lo que cobraste de impuesto en diciembre ya tiene dueño.",
+      "estilo": "tweet, verde, tarjeta blanca centrada con pie (post)",
+      "modela": {
+        "referencia": "Latina Creativa, «Vender mucho no es ganar bien»",
+        "url": "https://www.facebook.com/ads/library/?id=1653390576533944",
+        "que_tomo": "la postura de una línea con un dato que incomoda"
+      },
+      "qa_ticket": "4de96717-48c4-4d50-86de-d5db0dcaec23"
+    },
+    {
       "id": "2026-12-17-03-historia",
       "fecha": "2026-12-17T19:00:00-05:00",
       "tipo": "historia",
@@ -12601,6 +12694,35 @@
       "qa_ticket": "493b8726-6620-4fe6-b93b-74459f3d9b99"
     },
     {
+      "id": "2026-12-19-05-post",
+      "fecha": "2026-12-19T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-19/05-post.jpg"
+      ],
+      "caption": "Dos negocios, dos cajas y una sola cabeza para llevar las cuentas.\nCon Kentra Business manejas hasta 3 negocios, cada uno con sus propias cuentas y su moneda, y trabajas con hasta 3 personas de tu equipo.\nUS$30/mes, sin permanencia. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes #NegocioPropio",
+      "pilar": "precio",
+      "layout": "precio",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-19",
+      "archivo": "05-post",
+      "version": 2,
+      "formato": "plan para varios negocios",
+      "gancho": "¿Tienes más de un negocio?",
+      "primera_linea": "Dos negocios, dos cajas y una sola cabeza para llevar las cuentas.",
+      "estilo": "precio, blanco, precio grande con lista de 3 (post)",
+      "modela": {
+        "referencia": "Bind, «Controla tus dos almacenes»",
+        "url": "https://www.facebook.com/ads/library/?id=2268383474112627",
+        "que_tomo": "hablarle a quien tiene más de un local"
+      },
+      "qa_ticket": "3789f8e9-965e-4a8d-984c-67993e355715"
+    },
+    {
       "id": "2026-12-20-04-post",
       "fecha": "2026-12-20T10:00:00-05:00",
       "tipo": "post",
@@ -12664,6 +12786,35 @@
         "que_tomo": "el mismo objeto con cada costo en cifras a la vista"
       },
       "qa_ticket": "e724da36-7670-4f16-ad4a-182eebfb4d8e"
+    },
+    {
+      "id": "2026-12-20-05-post",
+      "fecha": "2026-12-20T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-20/05-post.jpg"
+      ],
+      "caption": "Lo que aparece en el delantal después de Navidad: bolsas, un domicilio, la tinta y un papelito que ya nadie sabe qué era.\nSon $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos el mismo día y en enero no hay sorpresas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Emprender",
+      "pilar": "ganancia-real",
+      "layout": "meme",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-20",
+      "archivo": "05-post",
+      "version": 2,
+      "formato": "meme con tiquete",
+      "gancho": "Yo vaciando los bolsillos el 26 de diciembre",
+      "primera_linea": "Lo que aparece en el delantal después de Navidad:",
+      "estilo": "recibo, navy, tiquete dentado centrado (post)",
+      "modela": {
+        "referencia": "@fungifarm.uy",
+        "url": "https://www.instagram.com/reel/Dfc4F3Iud7V",
+        "que_tomo": "el humor de identificación del emprendedor, con el tiquete de lo que nadie anotó"
+      },
+      "qa_ticket": "7c041b4a-2f62-40ee-9f45-c88f2abe5f19"
     },
     {
       "id": "2026-12-20-03-historia",

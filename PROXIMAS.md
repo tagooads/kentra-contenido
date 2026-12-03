@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 80 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 85 piezas agendadas.
 
 
 ## Jueves 3/12
@@ -576,6 +576,10 @@ Si no sabes tu costo real, terminas regalando tu trabajo. 👉 [link de la bio e
 
 ## Martes 15/12
 
+**08:00 — Historia** · funcionalidades · `2026-12-15-01-historia`
+
+<img src="piezas/2026-12-15/01-historia.jpg" width="160">
+
 **10:00 — Post** · kentra-vs-excel · `2026-12-15-04-post`
 
 <img src="piezas/2026-12-15/04-post.jpg" width="220">
@@ -690,6 +694,32 @@ De cada $100.000 en luces, $28.000 son tuyos. Saber ese número te dice cuánto 
 
 </details>
 
+**12:00 — Carrusel** · educacion · `2026-12-17-02-carrusel`
+
+<img src="piezas/2026-12-17/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Lo que sobró en bodega también es dinero.
+En el ejemplo: $2.400.000 en adornos, luces y cajas quietos. Si en enero pides prestado al 2 % mensual para cubrir ese hueco, en 3 meses pagas $144.000 de intereses.
+Desliza: cómo contarlo, separarlo en tres grupos y cuándo liquidar. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Inventario #NegocioPropio
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2026-12-17-05-post`
+
+<img src="piezas/2026-12-17/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Lo que cobraste de impuesto en diciembre ya tiene dueño.
+Si vendiste $8.000.000 con IVA del 19 %, $1.277.000 no son ganancia: hay que pagarlos. Sepáralos hoy en una cuenta aparte y que enero no te encuentre sin ellos.
+Con Kentra ves lo que entra, lo que sale y lo que de verdad es tuyo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
 **19:00 — Historia** · funcionalidades · `2026-12-17-03-historia`
 
 <img src="piezas/2026-12-17/03-historia.jpg" width="160">
@@ -777,6 +807,19 @@ Guárdalo para cuando empieces. 👉 [link de la bio en Instagram / link con UTM
 
 </details>
 
+**18:00 — Post** · precio · `2026-12-19-05-post`
+
+<img src="piezas/2026-12-19/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Dos negocios, dos cajas y una sola cabeza para llevar las cuentas.
+Con Kentra Business manejas hasta 3 negocios, cada uno con sus propias cuentas y su moneda, y trabajas con hasta 3 personas de tu equipo.
+US$30/mes, sin permanencia. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes #NegocioPropio
+
+</details>
+
 
 ## Domingo 20/12
 
@@ -803,6 +846,18 @@ Vendes una prenda en $89.000 y crees que te quedan $48.000. Desliza.
 En el ejemplo: costo $41.000, comisión del datáfono $2.670, bolsa y etiqueta $1.800, reserva por cambios $4.450 y publicidad $6.500 por prenda. Costos totales: $56.420. Te quedan $32.580.
 Haz esta cuenta con tu prenda más vendida. 👉 [link de la bio en Instagram / link con UTM en Facebook]
 #Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline #NegocioPropio
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2026-12-20-05-post`
+
+<img src="piezas/2026-12-20/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Lo que aparece en el delantal después de Navidad: bolsas, un domicilio, la tinta y un papelito que ya nadie sabe qué era.
+Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos el mismo día y en enero no hay sorpresas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Emprender
 
 </details>
 
