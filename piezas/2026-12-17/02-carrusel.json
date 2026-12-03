@@ -85,14 +85,31 @@
    }
   },
   {
-   "layout": "captura",
+   "layout": "valor",
    "tema": "noche",
    "kicker": "Así lo ves en Kentra",
    "titulo": "Las facturas llegan **aunque no vendas**",
-   "sub": "La mercancía quieta no paga al proveedor: mira cuándo vence cada cuenta.",
-   "captura": "movil-cuentas-pagar-dic.png",
-   "recorte": "215px",
-   "anchoCel": 680
+   "ejemplo": {
+    "titulo": "Por pagar en enero",
+    "filas": [
+     [
+      "Adornos · 8 ene",
+      "$650.000",
+      "rojo"
+     ],
+     [
+      "Luces · 15 ene",
+      "$480.000",
+      "rojo"
+     ],
+     [
+      "Cajas · 22 ene",
+      "$270.000",
+      "rojo"
+     ]
+    ]
+   },
+   "cierre": "Kentra te avisa antes de cada vencimiento."
   },
   {
    "layout": "mascota",

@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 83 piezas agendadas.
 
 
 ## Jueves 3/12
@@ -632,6 +632,19 @@ Guárdalo para esta semana. 👉 [link de la bio en Instagram / link con UTM en 
 
 </details>
 
+**18:00 — Post** · ganancia-real · `2026-12-15-05-post`
+
+<img src="piezas/2026-12-15/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+El día de más ventas del año termina igual para muchos: la caja llena y ninguna idea de cuánto quedó.
+Vender mucho no dice cuánto ganaste. Para saberlo necesitas lo que entró, lo que salió y lo que te queda, anotado el mismo día.
+Termina diciembre sabiendo tu número. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
 **19:00 — Historia** · educacion · `2026-12-15-03-historia`
 
 <img src="piezas/2026-12-15/03-historia.jpg" width="160">
@@ -642,6 +655,20 @@ Guárdalo para esta semana. 👉 [link de la bio en Instagram / link con UTM en 
 **08:00 — Historia** · educacion · `2026-12-16-01-historia`
 
 <img src="piezas/2026-12-16/01-historia.jpg" width="160">
+
+**10:00 — Post** · verticales · `2026-12-16-04-post`
+
+<img src="piezas/2026-12-16/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Dos pedidos de Navidad para la misma pastelería. ¿Cuál escogerías?
+A: 40 tortas a $120.000, te queda el 30 %: $1.440.000.
+B: 15 tortas por encargo a $180.000, te queda el 55 %: $1.485.000.
+El B deja más y con 25 tortas menos. Mirar cuánto te queda por pedido cambia lo que aceptas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pastelería #NegocioPropio
+
+</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-16-02-carrusel`
 
@@ -672,6 +699,146 @@ Anotar una venta toma lo que tarda un mensaje. 👉 [link de la bio en Instagram
 **19:00 — Historia** · precio · `2026-12-16-03-historia`
 
 <img src="piezas/2026-12-16/03-historia.jpg" width="160">
+
+
+## Jueves 17/12
+
+**08:00 — Historia** · ganancia-real · `2026-12-17-01-historia`
+
+<img src="piezas/2026-12-17/01-historia.jpg" width="160">
+
+**10:00 — Post** · verticales · `2026-12-17-04-post`
+
+<img src="piezas/2026-12-17/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Ferretería en diciembre: vendiste $3.600.000 en luces.
+De ahí salen la mercancía ($2.232.000), el flete y las bolsas ($216.000) y el datáfono ($140.000). Te quedan $1.012.000: el 28 %.
+De cada $100.000 en luces, $28.000 son tuyos. Saber ese número te dice cuánto surtir para enero. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Ferretería #Pymes
+
+</details>
+
+**19:00 — Historia** · funcionalidades · `2026-12-17-03-historia`
+
+<img src="piezas/2026-12-17/03-historia.jpg" width="160">
+
+
+## Viernes 18/12
+
+**08:00 — Historia** · funcionalidades · `2026-12-18-01-historia`
+
+<img src="piezas/2026-12-18/01-historia.jpg" width="160">
+
+**10:00 — Post** · objeciones · `2026-12-18-04-post`
+
+<img src="piezas/2026-12-18/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+¿Muy pequeño para llevar las cuentas en orden? No existe ese tamaño.
+Si tu negocio mueve dinero cada mes, ya necesitas saber cuánto entra, cuánto sale y cuánto te queda. Desde una tienda de barrio hasta un emprendimiento desde casa.
+Empiezas en minutos: nombre del negocio, moneda y categorías. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
+**12:00 — Carrusel** · ganancia-real · `2026-12-18-02-carrusel`
+
+<img src="piezas/2026-12-18/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Te piden algo para mañana. ¿Cuánto cobras?
+En el ejemplo: materiales y empaque $68.000, 3 horas extra $36.000 y domicilio urgente $15.000. Costo: $119.000. Con 35 % de margen y 10 % de recargo por urgencia, el precio es $173.000.
+Desliza y guárdalo para el próximo pedido urgente. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Emprender
+
+</details>
+
+**18:00 — Post** · funcionalidades · `2026-12-18-05-post`
+
+<img src="piezas/2026-12-18/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Mientras atiendes, Kentra sigue trabajando.
+Te avisa las deudas por vencer y las cuotas del crédito, registra sola en movimientos la cuenta que marcas como cobrada y responde tus dudas de números con KentrAI.
+Tú vendes; la cuenta se lleva sola. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
+**19:00 — Historia** · ganancia-real · `2026-12-18-03-historia`
+
+<img src="piezas/2026-12-18/03-historia.jpg" width="160">
+
+
+## Sábado 19/12
+
+**08:00 — Historia** · ganancia-real · `2026-12-19-01-historia`
+
+<img src="piezas/2026-12-19/01-historia.jpg" width="160">
+
+**10:00 — Post** · verticales · `2026-12-19-04-post`
+
+<img src="piezas/2026-12-19/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Un sábado de feria puede ser el mejor del año… y aun así dejarte menos de lo que crees.
+En el ejemplo: vendiste $1.800.000. Mercancía $950.000, arriendo del puesto $180.000, transporte y ayudante $140.000. Te quedan $530.000.
+Anota lo que sale el mismo día y sabrás cuánto es tuyo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes
+
+</details>
+
+**12:00 — Carrusel** · funcionalidades · `2026-12-19-02-carrusel`
+
+<img src="piezas/2026-12-19/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+¿Te da pereza empezar porque crees que toma mucho tiempo? Son 5 pasos.
+Crea tu cuenta, pon el nombre del negocio, la moneda y tus categorías, registra la venta de hoy, anota tus gastos fijos y carga lo que te deben y lo que debes. Al final ves por cobrar y por pagar en una sola pantalla.
+Guárdalo para cuando empieces. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
+
+## Domingo 20/12
+
+**10:00 — Post** · objeciones · `2026-12-20-04-post`
+
+<img src="piezas/2026-12-20/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Muchos negocios no tienen un problema de ventas. Tienen un problema de no ver.
+Cuando cada gasto queda anotado, ves en qué se va el dinero cada semana y qué puedes cortar antes de que se acabe el mes.
+Empieza por anotar los gastos de hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
+**12:00 — Carrusel** · verticales · `2026-12-20-02-carrusel`
+
+<img src="piezas/2026-12-20/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Vendes una prenda en $89.000 y crees que te quedan $48.000. Desliza.
+En el ejemplo: costo $41.000, comisión del datáfono $2.670, bolsa y etiqueta $1.800, reserva por cambios $4.450 y publicidad $6.500 por prenda. Costos totales: $56.420. Te quedan $32.580.
+Haz esta cuenta con tu prenda más vendida. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline #NegocioPropio
+
+</details>
+
+**19:00 — Historia** · ganancia-real · `2026-12-20-03-historia`
+
+<img src="piezas/2026-12-20/03-historia.jpg" width="160">
 
 
 ## Últimas publicadas

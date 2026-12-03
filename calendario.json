@@ -12042,6 +12042,35 @@
       "qa_ticket": "e310d721-da81-4645-baab-368a03a722b8"
     },
     {
+      "id": "2026-12-15-05-post",
+      "fecha": "2026-12-15T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-15/05-post.jpg"
+      ],
+      "caption": "El día de más ventas del año termina igual para muchos: la caja llena y ninguna idea de cuánto quedó.\nVender mucho no dice cuánto ganaste. Para saberlo necesitas lo que entró, lo que salió y lo que te queda, anotado el mismo día.\nTermina diciembre sabiendo tu número. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "pilar": "ganancia-real",
+      "layout": "meme",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-15",
+      "archivo": "05-post",
+      "version": 2,
+      "formato": "POV del día de más ventas",
+      "gancho": "POV: cierras el día de más ventas del año",
+      "primera_linea": "POV: cierras el día de más ventas del año.",
+      "estilo": "meme, noche, escena de las 10 p. m. con la mascota y el celular, sin la hoja de cálculo (post)",
+      "modela": {
+        "referencia": "@ropitasnoopy, POV del emprendedor",
+        "url": "https://www.instagram.com/reel/DfgbheNjDWm",
+        "que_tomo": "el POV de identificación al cierre del día"
+      },
+      "qa_ticket": "17705a6d-79cd-436f-b16a-3d9bb5c24cdb"
+    },
+    {
       "id": "2026-12-15-03-historia",
       "fecha": "2026-12-15T19:00:00-05:00",
       "tipo": "historia",
@@ -12098,6 +12127,35 @@
         "que_tomo": "el descuento traducido en ventas extra necesarias"
       },
       "qa_ticket": "09b97fd8-097c-4784-88c3-972992ae4d79"
+    },
+    {
+      "id": "2026-12-16-04-post",
+      "fecha": "2026-12-16T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-16/04-post.jpg"
+      ],
+      "caption": "Dos pedidos de Navidad para la misma pastelería. ¿Cuál escogerías?\nA: 40 tortas a $120.000, te queda el 30 %: $1.440.000.\nB: 15 tortas por encargo a $180.000, te queda el 55 %: $1.485.000.\nEl B deja más y con 25 tortas menos. Mirar cuánto te queda por pedido cambia lo que aceptas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pastelería #NegocioPropio",
+      "pilar": "verticales",
+      "layout": "reto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-16",
+      "archivo": "04-post",
+      "version": 2,
+      "formato": "comparativa de dos pedidos (cuál deja más)",
+      "gancho": "Dos pedidos de Navidad. ¿Cuál te deja más?",
+      "primera_linea": "Dos pedidos de Navidad. ¿Cuál te deja más?",
+      "estilo": "reto, verdeoscuro, dos opciones A/B con la respuesta marcada (post)",
+      "modela": {
+        "referencia": "Sublima Con Exito, «¿Cuánto ganás por cada trabajo?»",
+        "url": "https://www.facebook.com/ads/library/?id=29643999571887325",
+        "que_tomo": "la pregunta de ganancia por trabajo, ahora como dilema entre dos pedidos"
+      },
+      "qa_ticket": "ab09731b-f896-4c85-802c-dde9821e0cc3"
     },
     {
       "id": "2026-12-16-02-carrusel",
@@ -12191,6 +12249,432 @@
         "que_tomo": "el precio a la vista frente a lo que cuesta no ordenarse"
       },
       "qa_ticket": "5699cf29-d431-4957-9d27-8732768cdd87"
+    },
+    {
+      "id": "2026-12-17-01-historia",
+      "fecha": "2026-12-17T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-17/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-17",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "pregunta del dolor",
+      "gancho": "¿Cuánto de lo que vendiste hoy es tuyo?",
+      "primera_linea": "¿Cuánto de lo que vendiste hoy es tuyo?",
+      "estilo": "pregunta, menta, titular enorme con mascota y celular (historia)",
+      "modela": {
+        "referencia": "Kame ERP, «¿Vendes y no ves la plata?»",
+        "url": "https://www.facebook.com/ads/library/?id=2188149522096261",
+        "que_tomo": "la pregunta del dolor en la primera línea"
+      },
+      "qa_ticket": "715ebf6b-c474-4082-901d-7479d125de1b"
+    },
+    {
+      "id": "2026-12-17-04-post",
+      "fecha": "2026-12-17T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-17/04-post.jpg"
+      ],
+      "caption": "Ferretería en diciembre: vendiste $3.600.000 en luces.\nDe ahí salen la mercancía ($2.232.000), el flete y las bolsas ($216.000) y el datáfono ($140.000). Te quedan $1.012.000: el 28 %.\nDe cada $100.000 en luces, $28.000 son tuyos. Saber ese número te dice cuánto surtir para enero. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Ferretería #Pymes",
+      "pilar": "verticales",
+      "layout": "reparto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-17",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "reparto de lo vendido por oficio (ferretería)",
+      "gancho": "Lo que te dejan las luces de Navidad",
+      "primera_linea": "Ferretería en diciembre: vendiste $3.600.000 en luces.",
+      "estilo": "reparto, navy, cifra total + barra apilada + 4 filas (post)",
+      "modela": {
+        "referencia": "Bind México, «Tu ferretería ya no cabe en Excel»",
+        "url": "https://www.facebook.com/ads/library/?id=2406857603416548",
+        "que_tomo": "el titular por oficio (ferretería) con la cuenta de lo que queda"
+      },
+      "qa_ticket": "742959fe-b705-4880-a988-140f29da9332"
+    },
+    {
+      "id": "2026-12-17-03-historia",
+      "fecha": "2026-12-17T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-17/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "encuesta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-17",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "encuesta de hábito",
+      "gancho": "¿Anotas las ventas en efectivo?",
+      "primera_linea": "¿Anotas las ventas en efectivo?",
+      "estilo": "encuesta, noche, tres opciones en píldora + nota (historia)",
+      "modela": {
+        "referencia": "Bind México, test corto de control",
+        "url": "https://www.facebook.com/ads/library/?id=1862701621430698",
+        "que_tomo": "el diagnóstico corto como llamado a la acción"
+      },
+      "qa_ticket": "8432b088-9d74-45ea-93e8-9720a598a843"
+    },
+    {
+      "id": "2026-12-18-01-historia",
+      "fecha": "2026-12-18T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-18/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "antes",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-18",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "antes / después del cierre de caja",
+      "gancho": "Cierra la caja antes de irte",
+      "primera_linea": "Viernes antes de Navidad: cierra la caja antes de irte",
+      "estilo": "antes, verde, bloque gris arriba y verde abajo (historia)",
+      "modela": {
+        "referencia": "VeinteGeras, «Tu tienda cabe en tu celular»",
+        "url": "https://www.facebook.com/ads/library/?id=1513684067380488",
+        "que_tomo": "el control del día desde el celular (2.º uso de la semana)"
+      },
+      "qa_ticket": "fa6f35e0-8488-4293-ac98-31ca01334fc2"
+    },
+    {
+      "id": "2026-12-18-04-post",
+      "fecha": "2026-12-18T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-18/04-post.jpg"
+      ],
+      "caption": "¿Muy pequeño para llevar las cuentas en orden? No existe ese tamaño.\nSi tu negocio mueve dinero cada mes, ya necesitas saber cuánto entra, cuánto sale y cuánto te queda. Desde una tienda de barrio hasta un emprendimiento desde casa.\nEmpiezas en minutos: nombre del negocio, moneda y categorías. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "pilar": "objeciones",
+      "layout": "mito",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-18",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "mito vs realidad",
+      "gancho": "«Kentra es para negocios grandes»",
+      "primera_linea": "¿Muy pequeño para llevar las cuentas en orden?",
+      "estilo": "mito, blanco, cajas mito (rojo) y realidad (verde) (post)",
+      "modela": {
+        "referencia": "Treinta Latam, «Tu negocio pro con Treinta»",
+        "url": "https://www.facebook.com/ads/library/?id=2649638308841502",
+        "que_tomo": "la promesa de profesionalizar un negocio pequeño"
+      },
+      "qa_ticket": "a7f3ab60-7d9c-4692-ae15-84edfa01840d"
+    },
+    {
+      "id": "2026-12-18-02-carrusel",
+      "fecha": "2026-12-18T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-18/02-carrusel-1.jpg",
+        "piezas/2026-12-18/02-carrusel-2.jpg",
+        "piezas/2026-12-18/02-carrusel-3.jpg",
+        "piezas/2026-12-18/02-carrusel-4.jpg",
+        "piezas/2026-12-18/02-carrusel-5.jpg",
+        "piezas/2026-12-18/02-carrusel-6.jpg",
+        "piezas/2026-12-18/02-carrusel-7.jpg"
+      ],
+      "caption": "Te piden algo para mañana. ¿Cuánto cobras?\nEn el ejemplo: materiales y empaque $68.000, 3 horas extra $36.000 y domicilio urgente $15.000. Costo: $119.000. Con 35 % de margen y 10 % de recargo por urgencia, el precio es $173.000.\nDesliza y guárdalo para el próximo pedido urgente. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Emprender",
+      "pilar": "ganancia-real",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-18",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "precio de un pedido de última hora (7 slides)",
+      "gancho": "Pedido de última hora: así le pones precio",
+      "primera_linea": "Te piden algo para mañana. ¿Cuánto cobras?",
+      "estilo": "portada noche + valor claro/navy + captura Resultados + mascota verde",
+      "modela": {
+        "referencia": "Sepayali, «El precio justo existe — te lo calculamos»",
+        "url": "https://www.facebook.com/ads/library/?id=1655982532551646",
+        "que_tomo": "el precio armado paso a paso con cada costo a la vista"
+      },
+      "qa_ticket": "3621d132-1a57-4c53-a6a0-c457dbe83bb4"
+    },
+    {
+      "id": "2026-12-18-05-post",
+      "fecha": "2026-12-18T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-18/05-post.jpg"
+      ],
+      "caption": "Mientras atiendes, Kentra sigue trabajando.\nTe avisa las deudas por vencer y las cuotas del crédito, registra sola en movimientos la cuenta que marcas como cobrada y responde tus dudas de números con KentrAI.\nTú vendes; la cuenta se lleva sola. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "funcionalidades",
+      "layout": "lista",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-18",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "lista de funciones en segundo plano",
+      "gancho": "4 cosas que Kentra hace mientras atiendes",
+      "primera_linea": "Mientras atiendes, Kentra sigue trabajando.",
+      "estilo": "lista, claro, 4 checks en tarjeta + cierre (post)",
+      "modela": {
+        "referencia": "Kame ERP, «Tu analista financiero 24/7»",
+        "url": "https://www.facebook.com/ads/library/?id=1152132214067903",
+        "que_tomo": "la idea de algo que trabaja por ti todo el tiempo, con funciones concretas"
+      },
+      "qa_ticket": "7a3cd87f-25a1-42fb-99c1-b4176a25d045"
+    },
+    {
+      "id": "2026-12-18-03-historia",
+      "fecha": "2026-12-18T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-18/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "reto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-18",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "reto de ganancia del día",
+      "gancho": "Vendiste $2.000.000 al 35 % y gastaste $500.000. ¿Ganaste?",
+      "primera_linea": "Vendiste $2.000.000 al 35 % y gastaste $500.000.",
+      "estilo": "reto, noche, tres opciones con la correcta marcada (historia)",
+      "modela": {
+        "referencia": "Dairo Perpiñán, «Un 10 % de descuento le exige vender 50 % más»",
+        "url": "https://dairoperpinan.substack.com/p/un-10-de-descuento-le-exige-vender",
+        "que_tomo": "la cuenta del margen hecha a la vista (2.º uso de la semana)"
+      },
+      "qa_ticket": "9d4a53eb-abb5-4329-aca2-407568c5364f"
+    },
+    {
+      "id": "2026-12-19-01-historia",
+      "fecha": "2026-12-19T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-19/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "frase",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-19",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "frase de propósito",
+      "gancho": "Este diciembre sí voy a saber cuánto me quedó",
+      "primera_linea": "Este diciembre sí voy a saber cuánto me quedó.",
+      "estilo": "frase, verde oscuro, tarjeta blanca con comillas (historia)",
+      "modela": {
+        "referencia": "Chipax, «Parte enero con todo al día»",
+        "url": "https://www.facebook.com/ads/library/?id=2215083225744086",
+        "que_tomo": "el propósito de cerrar el año con las cuentas al día"
+      },
+      "qa_ticket": "fe80b9bd-d090-4195-8ba5-27f4de3c9a13"
+    },
+    {
+      "id": "2026-12-19-04-post",
+      "fecha": "2026-12-19T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-19/04-post.jpg"
+      ],
+      "caption": "Un sábado de feria puede ser el mejor del año… y aun así dejarte menos de lo que crees.\nEn el ejemplo: vendiste $1.800.000. Mercancía $950.000, arriendo del puesto $180.000, transporte y ayudante $140.000. Te quedan $530.000.\nAnota lo que sale el mismo día y sabrás cuánto es tuyo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes",
+      "pilar": "verticales",
+      "layout": "pizarra",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-19",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "cuenta de un día en un puesto de feria",
+      "gancho": "Un sábado de feria: vendí $1.800.000",
+      "primera_linea": "Un sábado de feria puede ser el mejor del año…",
+      "estilo": "pizarra, noche, cuenta en tarjeta blanca con resultado en círculo (post)",
+      "modela": {
+        "referencia": "@foodiemprende",
+        "url": "https://www.instagram.com/reel/DflJw_yKeE7",
+        "que_tomo": "el desglose ingreso, gasto y utilidad de un negocio chico"
+      },
+      "qa_ticket": "3f2c1f53-3679-4094-bf8e-527f37bfb9f9"
+    },
+    {
+      "id": "2026-12-19-02-carrusel",
+      "fecha": "2026-12-19T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-19/02-carrusel-1.jpg",
+        "piezas/2026-12-19/02-carrusel-2.jpg",
+        "piezas/2026-12-19/02-carrusel-3.jpg",
+        "piezas/2026-12-19/02-carrusel-4.jpg",
+        "piezas/2026-12-19/02-carrusel-5.jpg",
+        "piezas/2026-12-19/02-carrusel-6.jpg",
+        "piezas/2026-12-19/02-carrusel-7.jpg",
+        "piezas/2026-12-19/02-carrusel-8.jpg"
+      ],
+      "caption": "¿Te da pereza empezar porque crees que toma mucho tiempo? Son 5 pasos.\nCrea tu cuenta, pon el nombre del negocio, la moneda y tus categorías, registra la venta de hoy, anota tus gastos fijos y carga lo que te deben y lo que debes. Al final ves por cobrar y por pagar en una sola pantalla.\nGuárdalo para cuando empieces. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "pilar": "funcionalidades",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-19",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "100 % Kentra: tu primer día en 5 pasos (8 slides)",
+      "gancho": "Tu primer día en Kentra, en 5 pasos",
+      "primera_linea": "¿Te da pereza empezar porque crees que toma mucho tiempo?",
+      "estilo": "portada verde + valor claro/navy + captura Cuentas por cobrar/pagar + mascota verde",
+      "modela": {
+        "referencia": "Bind, tutorial de primeros pasos",
+        "url": "https://www.facebook.com/ads/library/?id=1186896883902313",
+        "que_tomo": "quitar la objeción de tiempo con pasos numerados"
+      },
+      "qa_ticket": "493b8726-6620-4fe6-b93b-74459f3d9b99"
+    },
+    {
+      "id": "2026-12-20-04-post",
+      "fecha": "2026-12-20T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-20/04-post.jpg"
+      ],
+      "caption": "Muchos negocios no tienen un problema de ventas. Tienen un problema de no ver.\nCuando cada gasto queda anotado, ves en qué se va el dinero cada semana y qué puedes cortar antes de que se acabe el mes.\nEmpieza por anotar los gastos de hoy. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "objeciones",
+      "layout": "cita",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-20",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "cita de diagnóstico",
+      "gancho": "No es falta de ventas. Es no saber a dónde se van",
+      "primera_linea": "Muchos negocios no tienen un problema de ventas.",
+      "estilo": "cita, marfil, frase grande con barra verde (post)",
+      "modela": {
+        "referencia": "Kame, «¿Vendes y no ves la plata?»",
+        "url": "https://www.facebook.com/ads/library/?id=2188149522096261",
+        "que_tomo": "el diagnóstico: el problema no es vender, es no ver"
+      },
+      "qa_ticket": "c5c3072f-3f18-44a5-8a21-bd86e641e7f3"
+    },
+    {
+      "id": "2026-12-20-02-carrusel",
+      "fecha": "2026-12-20T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-20/02-carrusel-1.jpg",
+        "piezas/2026-12-20/02-carrusel-2.jpg",
+        "piezas/2026-12-20/02-carrusel-3.jpg",
+        "piezas/2026-12-20/02-carrusel-4.jpg",
+        "piezas/2026-12-20/02-carrusel-5.jpg",
+        "piezas/2026-12-20/02-carrusel-6.jpg",
+        "piezas/2026-12-20/02-carrusel-7.jpg",
+        "piezas/2026-12-20/02-carrusel-8.jpg"
+      ],
+      "caption": "Vendes una prenda en $89.000 y crees que te quedan $48.000. Desliza.\nEn el ejemplo: costo $41.000, comisión del datáfono $2.670, bolsa y etiqueta $1.800, reserva por cambios $4.450 y publicidad $6.500 por prenda. Costos totales: $56.420. Te quedan $32.580.\nHaz esta cuenta con tu prenda más vendida. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline #NegocioPropio",
+      "pilar": "verticales",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-20",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "tienda de ropa: lo que deja una prenda (8 slides)",
+      "gancho": "Una prenda de $89.000: lo que de verdad te queda",
+      "primera_linea": "Vendes una prenda en $89.000 y crees que te quedan $48.000.",
+      "estilo": "portada claro + valor navy/claro + captura Resultados + mascota verde",
+      "modela": {
+        "referencia": "@levelads_",
+        "url": "https://www.instagram.com/reel/DfulawOC-Ds",
+        "que_tomo": "el mismo objeto con cada costo en cifras a la vista"
+      },
+      "qa_ticket": "e724da36-7670-4f16-ad4a-182eebfb4d8e"
+    },
+    {
+      "id": "2026-12-20-03-historia",
+      "fecha": "2026-12-20T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-20/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "encuesta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-20",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "encuesta de propósito",
+      "gancho": "¿Qué vas a hacer distinto en enero?",
+      "primera_linea": "¿Qué vas a hacer distinto en enero?",
+      "estilo": "encuesta, blanco, 3 opciones con círculo (historia)",
+      "modela": {
+        "referencia": "Chipax, «Deja el Excel en el 2027»",
+        "url": "https://www.facebook.com/ads/library/?id=1168988545663901",
+        "que_tomo": "el propósito de año nuevo como pregunta"
+      },
+      "qa_ticket": "65c7ba13-aa29-4e72-9270-d5334ec37eb6"
     }
   ]
 }

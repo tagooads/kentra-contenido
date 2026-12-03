@@ -1,12 +1,32 @@
 {
- "layout": "meme",
+ "layout": "recibo",
  "formato": "post",
- "tema": "verdeoscuro",
- "kicker": "26 de diciembre",
- "arriba": "Yo el 26 de diciembre, mirando cuánto me quedó.",
- "abajo": "Vendí como nunca. Anoté como siempre: nada.",
- "figura": "app",
- "globo": "¿Y dónde está todo?",
+ "tema": "navy",
+ "kicker": "26 de diciembre",
+ "titulo": "Yo vaciando los bolsillos **el 26 de diciembre**:",
+ "negocio": "Mi delantal",
+ "items": [
+  [
+   "Bolsas de regalo",
+   "$38.000"
+  ],
+  [
+   "Domicilio del 23",
+   "$15.000"
+  ],
+  [
+   "Tinta",
+   "$62.000"
+  ],
+  [
+   "¿Y esto qué era?",
+   "$120.000"
+  ]
+ ],
+ "total": [
+  "Sin anotar",
+  "−$235.000"
+ ],
  "cta": {
   "texto": "kentra.pro",
   "boton": false
