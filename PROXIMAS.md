@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 84 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 83 piezas agendadas.
 
 
 ## Viernes 4/12
-
-**10:00 — Post** · ganancia-real · `2026-12-04-04-post`
-
-<img src="piezas/2026-12-04/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Mismas ventas, misma ciudad, distinta ganancia.
-Las dos panaderías venden $9.000.000. A hornea de todo y bota el 12 % del pan ($1.080.000); B hornea por pedido y bota el 2 % ($180.000). Esos $900.000 de diferencia hacen que A gane $900.000 y B $1.800.000.
-¿Cuánto botas tú al mes? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Panaderias
-
-</details>
 
 **12:00 — Carrusel** · ganancia-real · `2026-12-04-02-carrusel`
 
@@ -851,9 +838,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- viernes 4/12 · 10:00 · Post `2026-12-04-04-post` · IG ✓ · FB ✓
 - viernes 4/12 · 08:00 · Historia `2026-12-04-01-historia` · IG ✓ · FB ✓
 - jueves 3/12 · 19:00 · Historia `2026-12-03-03-historia` · IG ✓ · FB ✓
 - jueves 3/12 · 18:00 · Post `2026-12-03-05-post` · IG ✓ · FB ✓
 - jueves 3/12 · 12:00 · Carrusel `2026-12-03-02-carrusel` · IG ✓ · FB ✓
 - jueves 3/12 · 10:00 · Post `2026-12-03-04-post` · IG ✓ · FB ✓
-- jueves 3/12 · 08:00 · Historia `2026-12-03-01-historia` · IG ✓ · FB ✓
