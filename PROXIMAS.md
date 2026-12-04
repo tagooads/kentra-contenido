@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 83 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 82 piezas agendadas.
 
 
 ## Viernes 4/12
-
-**12:00 — Carrusel** · ganancia-real · `2026-12-04-02-carrusel`
-
-<img src="piezas/2026-12-04/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-04/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-04/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-04/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-04/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-04/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-04/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-04/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Antes de hacer planes para 2027, saca este número.
-Desliza: con el ejemplo de Tienda La Esquina, de $96.000.000 cobrados quedan $48.000.000 tras la mercancía, $30.000.000 tras los gastos fijos y $12.000.000 de ganancia tras tu sueldo de $1.500.000 al mes: $1.000.000 al mes.
-Guárdalo y hazlo con tus números esta semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **18:00 — Post** · funcionalidades · `2026-12-04-05-post`
 
@@ -838,9 +825,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- viernes 4/12 · 12:00 · Carrusel `2026-12-04-02-carrusel` · IG ✓ · FB ✓
 - viernes 4/12 · 10:00 · Post `2026-12-04-04-post` · IG ✓ · FB ✓
 - viernes 4/12 · 08:00 · Historia `2026-12-04-01-historia` · IG ✓ · FB ✓
 - jueves 3/12 · 19:00 · Historia `2026-12-03-03-historia` · IG ✓ · FB ✓
 - jueves 3/12 · 18:00 · Post `2026-12-03-05-post` · IG ✓ · FB ✓
 - jueves 3/12 · 12:00 · Carrusel `2026-12-03-02-carrusel` · IG ✓ · FB ✓
-- jueves 3/12 · 10:00 · Post `2026-12-03-04-post` · IG ✓ · FB ✓
