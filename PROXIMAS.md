@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 79 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 78 piezas agendadas.
 
 
 ## Sábado 5/12
-
-**10:00 — Post** · educacion · `2026-12-05-04-post`
-
-<img src="piezas/2026-12-05/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Diciembre es el mes con más billetes en la caja, y el más fácil para que se pierdan.
-4 hábitos: contar la caja al cerrar cada día, depositar el efectivo cada 2 días, anotar cada venta en efectivo al momento y no pagar nada personal con la caja.
-¿Cuál te falta? Guárdalo para tu cierre de hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes
-
-</details>
 
 **12:00 — Carrusel** · funcionalidades · `2026-12-05-02-carrusel`
 
@@ -801,9 +788,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- sábado 5/12 · 10:00 · Post `2026-12-05-04-post` · IG ✓ · FB ✓
 - sábado 5/12 · 08:00 · Historia `2026-12-05-01-historia` · IG ✓ · FB ✓
 - viernes 4/12 · 19:00 · Historia `2026-12-04-03-historia` · IG ✓ · FB ✓
 - viernes 4/12 · 18:00 · Post `2026-12-04-05-post` · IG ✓ · FB ✓
 - viernes 4/12 · 12:00 · Carrusel `2026-12-04-02-carrusel` · IG ✓ · FB ✓
 - viernes 4/12 · 10:00 · Post `2026-12-04-04-post` · IG ✓ · FB ✓
-- viernes 4/12 · 08:00 · Historia `2026-12-04-01-historia` · IG ✓ · FB ✓
