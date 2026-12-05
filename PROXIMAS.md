@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 78 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 77 piezas agendadas.
 
 
 ## Sábado 5/12
-
-**12:00 — Carrusel** · funcionalidades · `2026-12-05-02-carrusel`
-
-<img src="piezas/2026-12-05/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-05/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-05/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-05/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-05/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-05/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-05/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-05/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Una tarde de diciembre bien usada te ordena enero.
-Desliza: configuras tu negocio y tu moneda, tus categorías, lo que te deben y lo que debes (al marcarlo como pagado se registra solo), recordatorios con fecha y tu primer cierre con lo que entró, salió y quedó.
-Empieza esta semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **18:00 — Post** · educacion · `2026-12-05-05-post`
 
@@ -788,9 +775,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- sábado 5/12 · 12:00 · Carrusel `2026-12-05-02-carrusel` · IG ✓ · FB ✓
 - sábado 5/12 · 10:00 · Post `2026-12-05-04-post` · IG ✓ · FB ✓
 - sábado 5/12 · 08:00 · Historia `2026-12-05-01-historia` · IG ✓ · FB ✓
 - viernes 4/12 · 19:00 · Historia `2026-12-04-03-historia` · IG ✓ · FB ✓
 - viernes 4/12 · 18:00 · Post `2026-12-04-05-post` · IG ✓ · FB ✓
 - viernes 4/12 · 12:00 · Carrusel `2026-12-04-02-carrusel` · IG ✓ · FB ✓
-- viernes 4/12 · 10:00 · Post `2026-12-04-04-post` · IG ✓ · FB ✓
