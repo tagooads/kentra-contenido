@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 72 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 71 piezas agendadas.
 
 
 ## Domingo 6/12
-
-**18:00 — Post** · objeciones · `2026-12-06-05-post`
-
-<img src="piezas/2026-12-06/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Nadie te dijo que emprender incluía sacar cuentas a medianoche.
-Vendes, atiendes, compras y a las 11 de la noche todavía falta acordarse de la venta de las 3 de la tarde. Con Kentra anotas cada venta desde el celular en el momento, y en la noche la cuenta del día ya está hecha.
-¿A qué hora haces tus cuentas? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **19:00 — Historia** · ganancia-real · `2026-12-06-03-historia`
 
@@ -725,9 +712,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- domingo 6/12 · 18:00 · Post `2026-12-06-05-post` · IG ✓ · FB ✓
 - domingo 6/12 · 12:00 · Carrusel `2026-12-06-02-carrusel` · IG ✓ · FB ✓
 - domingo 6/12 · 10:00 · Post `2026-12-06-04-post` · IG ✓ · FB ✓
 - domingo 6/12 · 08:00 · Historia `2026-12-06-01-historia` · IG ✓ · FB ✓
 - sábado 5/12 · 19:00 · Historia `2026-12-05-03-historia` · IG ✓ · FB ✓
 - sábado 5/12 · 18:00 · Post `2026-12-05-05-post` · IG ✓ · FB ✓
-- sábado 5/12 · 12:00 · Carrusel `2026-12-05-02-carrusel` · IG ✓ · FB ✓
