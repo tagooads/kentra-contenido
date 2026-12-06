@@ -10765,7 +10765,13 @@
         "url": "https://www.instagram.com/reel/DfmrW0LB4Ib",
         "que_tomo": "la orden en negativo sobre el precio"
       },
-      "qa_ticket": "ff4529dd-d597-4734-99fd-34fd12c0d36a"
+      "qa_ticket": "ff4529dd-d597-4734-99fd-34fd12c0d36a",
+      "media_id": "18117200240462298",
+      "publicado_ig": true,
+      "fb_post_id": "956335110897891_122149712517213382",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2026-12-06T15:03:58.196Z"
     },
     {
       "id": "2026-12-06-02-carrusel",

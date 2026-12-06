@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 74 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 73 piezas agendadas.
 
 
 ## Domingo 6/12
-
-**10:00 — Post** · objeciones · `2026-12-06-04-post`
-
-<img src="piezas/2026-12-06/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Rebajarle al que ya iba a comprar sale caro.
-Si vendes a $100.000 y te cuesta $75.000, te quedan $25.000. Con 10 % menos vendes a $90.000 y te quedan $15.000: pierdes el 40 % de lo que ganabas en esa venta.
-Sostén el precio y explica qué incluye. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-06-02-carrusel`
 
@@ -751,9 +738,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- domingo 6/12 · 10:00 · Post `2026-12-06-04-post` · IG ✓ · FB ✓
 - domingo 6/12 · 08:00 · Historia `2026-12-06-01-historia` · IG ✓ · FB ✓
 - sábado 5/12 · 19:00 · Historia `2026-12-05-03-historia` · IG ✓ · FB ✓
 - sábado 5/12 · 18:00 · Post `2026-12-05-05-post` · IG ✓ · FB ✓
 - sábado 5/12 · 12:00 · Carrusel `2026-12-05-02-carrusel` · IG ✓ · FB ✓
 - sábado 5/12 · 10:00 · Post `2026-12-05-04-post` · IG ✓ · FB ✓
-- sábado 5/12 · 08:00 · Historia `2026-12-05-01-historia` · IG ✓ · FB ✓
