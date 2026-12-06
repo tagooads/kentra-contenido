@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 73 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 72 piezas agendadas.
 
 
 ## Domingo 6/12
-
-**12:00 — Carrusel** · educacion · `2026-12-06-02-carrusel`
-
-<img src="piezas/2026-12-06/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-06/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-06/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-06/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-06/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-06/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-06/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Fiar en diciembre sin reglas es regalar enero.
-Desliza: un tope por cliente ($200.000), fecha de pago escrita, no fiar sobre lo fiado y saber cuánto tienes en la calle: de $9.500.000 vendidos, $1.900.000 siguen fiados.
-¿Cuánto tienes fiado hoy? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **18:00 — Post** · objeciones · `2026-12-06-05-post`
 
@@ -738,9 +725,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- domingo 6/12 · 12:00 · Carrusel `2026-12-06-02-carrusel` · IG ✓ · FB ✓
 - domingo 6/12 · 10:00 · Post `2026-12-06-04-post` · IG ✓ · FB ✓
 - domingo 6/12 · 08:00 · Historia `2026-12-06-01-historia` · IG ✓ · FB ✓
 - sábado 5/12 · 19:00 · Historia `2026-12-05-03-historia` · IG ✓ · FB ✓
 - sábado 5/12 · 18:00 · Post `2026-12-05-05-post` · IG ✓ · FB ✓
 - sábado 5/12 · 12:00 · Carrusel `2026-12-05-02-carrusel` · IG ✓ · FB ✓
-- sábado 5/12 · 10:00 · Post `2026-12-05-04-post` · IG ✓ · FB ✓
