@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
 
 
 ## Lunes 7/12
-
-**12:00 — Carrusel** · educacion · `2026-12-07-02-carrusel`
-
-<img src="piezas/2026-12-07/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-07/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-07/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-07/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-07/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-07/02-carrusel-6.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-En diciembre el que gana no es el que vende más regalos: es el que vende margen.
-Desliza: kits en vez de piezas sueltas (la misma taza deja $7.000 sola y $32.000 en un kit), precio cerrado por kit y la caja de cada día separada para reponer en enero.
-¿Cuál de las 3 ya haces? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline
-
-</details>
 
 **18:00 — Post** · objeciones · `2026-12-07-05-post`
 
@@ -688,9 +675,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- lunes 7/12 · 12:00 · Carrusel `2026-12-07-02-carrusel` · IG ✓ · FB ✓
 - lunes 7/12 · 10:00 · Post `2026-12-07-04-post` · IG ✓ · FB ✓
 - lunes 7/12 · 08:00 · Historia `2026-12-07-01-historia` · IG ✓ · FB ✓
 - domingo 6/12 · 19:00 · Historia `2026-12-06-03-historia` · IG ✓ · FB ✓
 - domingo 6/12 · 18:00 · Post `2026-12-06-05-post` · IG ✓ · FB ✓
 - domingo 6/12 · 12:00 · Carrusel `2026-12-06-02-carrusel` · IG ✓ · FB ✓
-- domingo 6/12 · 10:00 · Post `2026-12-06-04-post` · IG ✓ · FB ✓
