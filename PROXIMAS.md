@@ -1,13 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 71 piezas agendadas.
-
-
-## Domingo 6/12
-
-**19:00 — Historia** · ganancia-real · `2026-12-06-03-historia`
-
-<img src="piezas/2026-12-06/03-historia.jpg" width="160">
+Se actualiza sola cada hora. Hora de Bogotá. 70 piezas agendadas.
 
 
 ## Lunes 7/12
@@ -712,9 +705,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- domingo 6/12 · 19:00 · Historia `2026-12-06-03-historia` · IG ✓ · FB ✓
 - domingo 6/12 · 18:00 · Post `2026-12-06-05-post` · IG ✓ · FB ✓
 - domingo 6/12 · 12:00 · Carrusel `2026-12-06-02-carrusel` · IG ✓ · FB ✓
 - domingo 6/12 · 10:00 · Post `2026-12-06-04-post` · IG ✓ · FB ✓
 - domingo 6/12 · 08:00 · Historia `2026-12-06-01-historia` · IG ✓ · FB ✓
 - sábado 5/12 · 19:00 · Historia `2026-12-05-03-historia` · IG ✓ · FB ✓
-- sábado 5/12 · 18:00 · Post `2026-12-05-05-post` · IG ✓ · FB ✓
