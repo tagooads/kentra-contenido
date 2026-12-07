@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 69 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
 
 
 ## Lunes 7/12
-
-**10:00 — Post** · verticales · `2026-12-07-04-post`
-
-<img src="piezas/2026-12-07/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Una ancheta de $150.000 no son $150.000 para ti.
-Productos $69.000, canasta y empaque $21.000, ayudante $15.000 y domicilio $12.000: te quedan $33.000, el 22 %.
-¿Ya sabes cuánto te deja cada ancheta que vendes? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-07-02-carrusel`
 
@@ -701,9 +688,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- lunes 7/12 · 10:00 · Post `2026-12-07-04-post` · IG ✓ · FB ✓
 - lunes 7/12 · 08:00 · Historia `2026-12-07-01-historia` · IG ✓ · FB ✓
 - domingo 6/12 · 19:00 · Historia `2026-12-06-03-historia` · IG ✓ · FB ✓
 - domingo 6/12 · 18:00 · Post `2026-12-06-05-post` · IG ✓ · FB ✓
 - domingo 6/12 · 12:00 · Carrusel `2026-12-06-02-carrusel` · IG ✓ · FB ✓
 - domingo 6/12 · 10:00 · Post `2026-12-06-04-post` · IG ✓ · FB ✓
-- domingo 6/12 · 08:00 · Historia `2026-12-06-01-historia` · IG ✓ · FB ✓
