@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 62 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 61 piezas agendadas.
 
 
 ## Martes 8/12
-
-**18:00 — Post** · ganancia-real · `2026-12-08-05-post`
-
-<img src="piezas/2026-12-08/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Los gastos que más cuestan son los que no anotas.
-El empaque de regalo que no cobras, el envío de cortesía y el precio que no actualizaste: cada uno parece poco, juntos se llevan una semana de ganancia.
-Anótalos como gasto y míralos juntos. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **19:00 — Historia** · educacion · `2026-12-08-03-historia`
 
@@ -625,9 +612,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- martes 8/12 · 18:00 · Post `2026-12-08-05-post` · IG ✓ · FB ✓
 - martes 8/12 · 12:00 · Carrusel `2026-12-08-02-carrusel` · IG ✓ · FB ✓
 - martes 8/12 · 10:00 · Post `2026-12-08-04-post` · IG ✓ · FB ✓
 - martes 8/12 · 08:00 · Historia `2026-12-08-01-historia` · IG ✓ · FB ✓
 - lunes 7/12 · 19:00 · Historia `2026-12-07-03-historia` · IG ✓ · FB ✓
 - lunes 7/12 · 18:00 · Post `2026-12-07-05-post` · IG ✓ · FB ✓
-- lunes 7/12 · 12:00 · Carrusel `2026-12-07-02-carrusel` · IG ✓ · FB ✓
