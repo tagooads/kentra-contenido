@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 63 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 62 piezas agendadas.
 
 
 ## Martes 8/12
-
-**12:00 — Carrusel** · ganancia-real · `2026-12-08-02-carrusel`
-
-<img src="piezas/2026-12-08/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-08/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-08/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-08/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-08/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-08/02-carrusel-6.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Cobrar $400.000 por un trabajo no es ganar $400.000.
-Desliza: restas materiales, transporte y datáfono, luego la parte de tus fijos ($100.000 por trabajo) y divides por las 14 horas reales. Te quedan $168.000: $12.000 por hora.
-¿Cuánto ganas tú por hora? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Freelancer
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-08-05-post`
 
@@ -638,9 +625,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- martes 8/12 · 12:00 · Carrusel `2026-12-08-02-carrusel` · IG ✓ · FB ✓
 - martes 8/12 · 10:00 · Post `2026-12-08-04-post` · IG ✓ · FB ✓
 - martes 8/12 · 08:00 · Historia `2026-12-08-01-historia` · IG ✓ · FB ✓
 - lunes 7/12 · 19:00 · Historia `2026-12-07-03-historia` · IG ✓ · FB ✓
 - lunes 7/12 · 18:00 · Post `2026-12-07-05-post` · IG ✓ · FB ✓
 - lunes 7/12 · 12:00 · Carrusel `2026-12-07-02-carrusel` · IG ✓ · FB ✓
-- lunes 7/12 · 10:00 · Post `2026-12-07-04-post` · IG ✓ · FB ✓
