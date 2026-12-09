@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Reto",
+ "titulo": "Vendes $10.000.000 al 30 %. **¿Qué te deja más?**",
+ "opciones": [
+  {
+   "texto": "Subir el precio 5 %",
+   "ok": true
+  },
+  {
+   "texto": "Vender 5 % más"
+  },
+  {
+   "texto": "Lo mismo"
+  }
+ ],
+ "nota": "Precio +5 %: ganas $500.000 más. Volumen +5 %: $150.000.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

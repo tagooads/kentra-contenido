@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Resultados",
+ "titulo": "Diciembre casi cerrado: **¿ganando o perdiendo?**",
+ "sub": "Ingresos, gastos y margen del mes, en una pantalla.",
+ "captura": "movil-resultados-dic.png",
+ "recorte": "600px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

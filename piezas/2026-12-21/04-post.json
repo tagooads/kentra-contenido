@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "post",
+ "tema": "verde",
+ "kicker": "Inventario",
+ "titulo": "¿El mismo producto, **anotado con 3 nombres**?",
+ "sub": "«Filtro», «filtro aceite» y «FA-12» son lo mismo. Si tu inventario no lo sabe, nunca sabes cuántos te quedan.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

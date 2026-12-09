@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Mito o realidad",
+ "mito": "«Las cuentas son solo para pagar impuestos.»",
+ "realidad": "Sirven para saber qué producto te deja más, qué gasto cortar y cuánto puedes sacar para ti.",
+ "nota": "Los impuestos son una vez al año. Las decisiones, todos los días.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

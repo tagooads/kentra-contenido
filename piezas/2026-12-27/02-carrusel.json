@@ -1,0 +1,129 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "verdeoscuro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verdeoscuro",
+   "kicker": "Gastos hormiga",
+   "titulo": "5 gastos hormiga que **se comen tu ganancia**",
+   "sub": "Pequeños cada día. Grandes al final del mes.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Los domicilios que pagas tú",
+   "texto": "El envío de $5.000 que absorbes para no perder la venta.",
+   "ejemplo": {
+    "filas": [
+     [
+      "2 al día, 30 días",
+      "$300.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "verdeoscuro",
+   "num": 2,
+   "titulo": "Las bolsas y empaques",
+   "texto": "$1.200 por venta en bolsa, cinta y caja que no están en tu precio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "150 ventas al mes",
+      "$180.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Las recargas y datos",
+   "texto": "El plan del celular con el que atiendes pedidos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Al mes",
+      "$60.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "verdeoscuro",
+   "num": 4,
+   "titulo": "El café y el almuerzo del día",
+   "texto": "$12.000 al día. Si sale de la caja, es un gasto del negocio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "26 días al mes",
+      "$312.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Las suscripciones olvidadas",
+   "texto": "Apps y programas que ya no usas y se cobran solos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "2 apps, al mes",
+      "$48.000",
+      "rojo"
+     ],
+     [
+      "Las 5, al mes",
+      "$900.000",
+      "rojo"
+     ]
+    ]
+   },
+   "cierre": "**$900.000** al mes, sin una sola compra grande."
+  },
+  {
+   "layout": "lista",
+   "tema": "verdeoscuro",
+   "kicker": "Así lo llevas en Kentra",
+   "titulo": "Lo pequeño, **a la vista**",
+   "items": [
+    "Cada gasto con su categoría",
+    "Cuánto suma cada categoría al mes",
+    "Reglas que clasifican solas"
+   ]
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Que nada se\nvaya sin verse.",
+   "items": [
+    "Gastos por categoría",
+    "Total del mes",
+    "Lo que queda"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

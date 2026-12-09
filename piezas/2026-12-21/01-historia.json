@@ -1,0 +1,27 @@
+{
+ "layout": "antes",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Limpia el lente",
+ "titulo": "Tu diciembre, **de borroso a nítido**",
+ "antes": {
+  "titulo": "A ojo",
+  "items": [
+   "«Creo que vendí unos $10 millones»",
+   "Los gastos, más o menos",
+   "¿Ganancia? Ni idea"
+  ]
+ },
+ "despues": {
+  "titulo": "Anotado",
+  "items": [
+   "Vendiste $10.400.000",
+   "Gastaste $7.150.000",
+   "Te quedan $3.250.000"
+  ]
+ },
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

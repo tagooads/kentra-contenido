@@ -1,0 +1,11 @@
+{
+ "layout": "tweet",
+ "formato": "post",
+ "tema": "blanco",
+ "texto": "Un negocio sin números **es un pasatiempo caro**.",
+ "pie": "Si no sabes cuánto te queda cada mes, no sabes si trabajas para ti o para tus gastos.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

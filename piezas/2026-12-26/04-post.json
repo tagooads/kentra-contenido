@@ -1,0 +1,31 @@
+{
+ "layout": "pizarra",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Meta de enero",
+ "titulo": "¿Quieres que te queden **$2.000.000 en enero**?",
+ "lineas": [
+  [
+   "Lo que quieres ganar",
+   "$2.000.000"
+  ],
+  [
+   "Gastos fijos del mes",
+   "+$1.200.000"
+  ],
+  [
+   "Entre tu margen",
+   "÷ 40 %"
+  ],
+  [
+   "Lo que debes vender",
+   "$8.000.000",
+   "res"
+  ]
+ ],
+ "nota": "La meta no es vender más.\nEs saber cuánto vender.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

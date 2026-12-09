@@ -1,0 +1,27 @@
+{
+ "layout": "antes",
+ "formato": "post",
+ "tema": "menta",
+ "kicker": "Revisar el mes",
+ "titulo": "Revisar el mes: **de 3 horas a 3 minutos**",
+ "antes": {
+  "titulo": "Con libreta",
+  "items": [
+   "Sumas tres cuadernos",
+   "Faltan recibos",
+   "El total no cuadra"
+  ]
+ },
+ "despues": {
+  "titulo": "Con Kentra",
+  "items": [
+   "El resultado al abrir la app",
+   "Cada gasto en su categoría",
+   "Lo que quedó, en grande"
+  ]
+ },
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

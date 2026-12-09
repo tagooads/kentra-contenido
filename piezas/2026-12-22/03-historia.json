@@ -1,0 +1,20 @@
+{
+ "layout": "precio",
+ "formato": "historia",
+ "tema": "verdeoscuro",
+ "kicker": "Kentra Pro",
+ "titulo": "El regalo para tu negocio: **saber cuánto gana**",
+ "plan": "Pro",
+ "precio": "US$20",
+ "periodo": "/mes",
+ "nota": "Sin permanencia. Acceso inmediato.",
+ "items": [
+  "Hasta 2 negocios",
+  "Importación con IA",
+  "Inventario"
+ ],
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

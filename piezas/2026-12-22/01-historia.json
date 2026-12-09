@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Registrar venta",
+ "titulo": "Una venta anotada: **monto, cuenta y listo**",
+ "sub": "Sin cuaderno ni suma al final del día.",
+ "captura": "movil-registrar-venta-sin-fecha.png",
+ "recorte": "560px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

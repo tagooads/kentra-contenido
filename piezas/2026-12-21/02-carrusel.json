@@ -1,0 +1,145 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "navy",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "navy",
+   "kicker": "Una historia con cifras",
+   "titulo": "Vendió $38.000.000 en el año **y terminó debiendo**",
+   "sub": "Un negocio de comidas, mes a mes. Desliza y mira dónde se fue el dinero.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Las ventas iban bien",
+   "texto": "Vendía en promedio $3.170.000 al mes. Cada mes un poco más.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas del año",
+      "$38.000.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "El margen era del 35 %",
+   "texto": "De cada $100.000 vendidos, $65.000 se iban en ingredientes y empaques.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "$38.000.000"
+     ],
+     [
+      "Ingredientes y empaques",
+      "−$24.700.000",
+      "rojo"
+     ],
+     [
+      "Margen",
+      "$13.300.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Los fijos no descansan",
+   "texto": "Arriendo, servicios y un ayudante: $950.000 cada mes, vendiera o no.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Fijos del año",
+      "−$11.400.000",
+      "rojo"
+     ],
+     [
+      "Quedaban",
+      "$1.900.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Y sacaba para la casa",
+   "texto": "$250.000 al mes, sin anotarlos. Parecía poco.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Retiros del año",
+      "−$3.000.000",
+      "rojo"
+     ],
+     [
+      "Resultado",
+      "−$1.100.000",
+      "rojo"
+     ]
+    ]
+   },
+   "cierre": "Faltaban **$1.100.000**: los cubrió con un crédito."
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Lo que debió mirar cada mes",
+   "texto": "No las ventas: lo que quedaba después de fijos y retiros.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Quedaba al mes",
+      "$158.000"
+     ],
+     [
+      "Sacaba al mes",
+      "−$250.000",
+      "rojo"
+     ]
+    ]
+   },
+   "cierre": "Con ese dato en marzo, cambiaba en marzo."
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "El resultado del mes, **a la vista**",
+   "sub": "Lo que te quedó en diciembre, en grande.",
+   "captura": "movil-resultados-dic.png",
+   "recorte": "90px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Lo que queda,\ncada mes.",
+   "items": [
+    "Ventas y gastos",
+    "Retiros anotados",
+    "Resultado del mes"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

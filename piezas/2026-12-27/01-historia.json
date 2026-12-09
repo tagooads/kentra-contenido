@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Mito o realidad",
+ "titulo": "Pequeño también cuenta",
+ "mito": "«Mi negocio es muy pequeño para llevar cuentas.»",
+ "realidad": "Entre más pequeño, menos margen para errores. Si mueve dinero cada mes, necesita su cuenta.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

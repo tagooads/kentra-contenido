@@ -1,0 +1,35 @@
+{
+ "layout": "reparto",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Cocina por encargo",
+ "titulo": "Cena de Navidad para 8: **lo que te deja**",
+ "total": "$480.000",
+ "partes": [
+  [
+   "Te queda",
+   "$144.000",
+   30
+  ],
+  [
+   "Ingredientes",
+   "$240.000",
+   50
+  ],
+  [
+   "Empaques y envío",
+   "$48.000",
+   10
+  ],
+  [
+   "Gas y horno",
+   "$48.000",
+   10
+  ]
+ ],
+ "cierre": "De $480.000 cobrados, $144.000 son tuyos.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

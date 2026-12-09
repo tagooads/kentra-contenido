@@ -1,0 +1,132 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "marfil",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "marfil",
+   "kicker": "Sueldo del dueño",
+   "titulo": "Págate un sueldo en 2027: **la cuenta en 5 pasos**",
+   "sub": "Para dejar de sacar «lo que se pueda».",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Saca tu promedio",
+   "texto": "Mira lo que le quedó al negocio cada mes de los últimos 6 meses y promédialo.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Queda en promedio",
+      "$2.400.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "marfil",
+   "num": 2,
+   "titulo": "Separa una reserva",
+   "texto": "El 20 % se queda para los meses flojos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Reserva 20 %",
+      "$480.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Fija tu sueldo",
+   "texto": "El 60 % es tu sueldo. Mismo día, misma cifra, cada mes.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Sueldo 60 %",
+      "$1.440.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "marfil",
+   "num": 4,
+   "titulo": "Lo demás, para el negocio",
+   "texto": "El 20 % restante para crecer: equipo, mercancía, publicidad.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Para crecer 20 %",
+      "$480.000"
+     ],
+     [
+      "Total",
+      "$2.400.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "Si el mes viene flojo",
+   "texto": "La reserva completa tu sueldo. Si dos meses seguidos no alcanza, revisa el promedio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Quedaron",
+      "$1.100.000"
+     ],
+     [
+      "De la reserva",
+      "$340.000"
+     ],
+     [
+      "Tu sueldo",
+      "$1.440.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "lista",
+   "tema": "marfil",
+   "kicker": "Así lo llevas en Kentra",
+   "titulo": "Tu sueldo, **como un gasto más**",
+   "items": [
+    "Tu sueldo anotado como gasto fijo",
+    "Lo que queda después de pagarte",
+    "La reserva en su propia cuenta"
+   ]
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Primero tú,\ncon la cuenta.",
+   "items": [
+    "Promedio de 6 meses",
+    "Sueldo fijo",
+    "Reserva aparte"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

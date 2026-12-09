@@ -1,0 +1,12 @@
+{
+ "layout": "cita",
+ "formato": "post",
+ "tema": "verde",
+ "kicker": "Nochebuena",
+ "titulo": "Hoy la noche es para los tuyos. **Mañana, la cuenta.**",
+ "sub": "Gracias por un año de trabajo. Si anotaste lo de hoy, el 26 empiezas sabiendo cuánto te quedó.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

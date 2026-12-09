@@ -1,0 +1,26 @@
+{
+ "layout": "lista",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Señales",
+ "titulo": "3 señales de que tus cuentas **necesitan orden**",
+ "items": [
+  {
+   "texto": "No sabes qué producto te deja más",
+   "tipo": "x"
+  },
+  {
+   "texto": "Pagas lo de la casa con la caja",
+   "tipo": "x"
+  },
+  {
+   "texto": "Te enteras tarde de lo que vence",
+   "tipo": "x"
+  }
+ ],
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ },
+ "tam": "grande"
+}

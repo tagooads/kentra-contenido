@@ -1,0 +1,20 @@
+{
+ "layout": "precio",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Para empezar 2027",
+ "titulo": "Tu año, **importado por KentrAI**",
+ "plan": "Arranque Inteligente",
+ "precio": "US$29",
+ "periodo": "pago único",
+ "nota": "Incluye la radiografía financiera y un plan de 90 días con 3 acciones.",
+ "items": [
+  "Extractos de cualquier banco",
+  "Facturas en PDF, foto o Excel",
+  "Todo categorizado"
+ ],
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

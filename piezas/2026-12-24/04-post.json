@@ -1,0 +1,26 @@
+{
+ "layout": "versus",
+ "formato": "post",
+ "tema": "claro",
+ "titulo": "Lo que tu hoja de cálculo **no te dice**",
+ "izq": {
+  "titulo": "Excel",
+  "items": [
+   "Solo lo que sumaste",
+   "Fórmulas borradas",
+   "Pagos sin aviso"
+  ]
+ },
+ "der": {
+  "titulo": "Kentra",
+  "items": [
+   "Lo que quedó, al día",
+   "Cuentas solas",
+   "Avisos de pagos"
+  ]
+ },
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

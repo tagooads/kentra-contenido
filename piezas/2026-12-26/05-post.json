@@ -1,0 +1,30 @@
+{
+ "layout": "dato",
+ "formato": "post",
+ "tema": "navy",
+ "titulo": "Enero vende menos. **Tus fijos, no.**",
+ "filas": [
+  {
+   "label": "Diciembre",
+   "valor": "$8.000.000",
+   "color": "gris"
+  },
+  {
+   "label": "Enero (−35 %)",
+   "valor": "$5.200.000",
+   "color": "gris"
+  },
+  {
+   "label": "Fijos",
+   "valor": "$3.200.000",
+   "color": "rojo",
+   "grande": true,
+   "nota": "Arriendo y nómina no bajan en enero"
+  }
+ ],
+ "cierre": "Guarda hoy una parte de diciembre para enero.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

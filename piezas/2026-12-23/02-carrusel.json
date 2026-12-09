@@ -1,0 +1,124 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "noche",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "noche",
+   "kicker": "Flujo de caja",
+   "titulo": "Arma tu flujo de enero **en 4 pasos**",
+   "sub": "Una hoja, cuatro semanas y una sola pregunta: ¿alcanza?",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Empieza por lo que tienes hoy",
+   "texto": "Suma lo que hay en caja y en tus cuentas.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Saldo de hoy",
+      "$4.829.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "noche",
+   "num": 2,
+   "titulo": "Lo que entra cada semana",
+   "texto": "Enero suele vender menos. Usa tus ventas de enero pasado, no las de diciembre.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Semana 1",
+      "$900.000"
+     ],
+     [
+      "Semanas 2 a 4",
+      "$1.300.000 c/u"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Lo que sale cada semana",
+   "texto": "Pon cada pago en su semana: arriendo, proveedores, nómina, cuotas.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Semana 1",
+      "−$3.100.000",
+      "rojo"
+     ],
+     [
+      "Semana 2",
+      "−$1.400.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "noche",
+   "num": 4,
+   "titulo": "Busca la semana roja",
+   "texto": "Resta semana a semana y mira dónde se acerca a cero.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Fin semana 1",
+      "$2.629.000"
+     ],
+     [
+      "Fin semana 2",
+      "$2.529.000",
+      "verde"
+     ]
+    ]
+   },
+   "cierre": "Si una semana queda en rojo, **mueve un pago hoy**, no ese día."
+  },
+  {
+   "layout": "cita",
+   "tema": "claro",
+   "kicker": "La regla",
+   "titulo": "Lo que vendiste en diciembre **también paga enero**.",
+   "sub": "No lo gastes todo antes de que llegue la semana 1."
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu saldo y lo que viene, **en una pantalla**",
+   "sub": "Por cobrar, por pagar y saldo proyectado.",
+   "captura": "movil-analisis-dic.png",
+   "recorte": "560px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Enero, sin\nsorpresas.",
+   "items": [
+    "Saldo de hoy",
+    "Por cobrar y por pagar",
+    "Saldo proyectado"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

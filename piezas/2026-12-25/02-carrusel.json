@@ -1,0 +1,96 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "navy",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "navy",
+   "kicker": "Kentra Pro",
+   "titulo": "Lo que trae Kentra Pro, **en 5 slides**",
+   "sub": "Para quien ya decidió ordenar sus cuentas en 2027.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Importación con IA",
+   "texto": "Subes el extracto del banco o la factura (PDF, foto, Excel) y KentrAI la registra y categoriza.",
+   "bullets": [
+    "Extractos de cualquier banco",
+    "Facturas en PDF o foto"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Reglas automáticas",
+   "texto": "Le dices una vez que «Gas Norte» es servicios y lo clasifica solo cada mes.",
+   "bullets": [
+    "Menos tiempo anotando",
+    "Categorías siempre iguales"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Créditos y cuotas",
+   "texto": "Registras el crédito y ves cuánto debes, cuánto pagaste y cuándo vence la próxima cuota.",
+   "bullets": [
+    "Recordatorio de cuotas",
+    "Saldo pendiente al día"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Inventario",
+   "texto": "Cada producto con su ficha y sus unidades. Sabes qué te queda antes de pedir más.",
+   "bullets": [
+    "Unidades por producto",
+    "Un nombre por producto"
+   ]
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Hasta 2 negocios",
+   "texto": "Cada uno con sus cuentas, sus movimientos y su moneda. Y KentrAI para preguntar lo que quieras.",
+   "bullets": [
+    "Cuentas separadas",
+    "Hasta 2 personas"
+   ]
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Ingresos y gastos **del mes**",
+   "sub": "Con cada movimiento contado.",
+   "captura": "movil-resultados-dic.png",
+   "recorte": "780px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Pro: US$20\nal mes.",
+   "items": [
+    "Importación con IA",
+    "Inventario",
+    "Hasta 2 negocios"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

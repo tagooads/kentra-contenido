@@ -1,0 +1,35 @@
+{
+ "layout": "chat",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "KentrAI",
+ "titulo": "Pregúntale a KentrAI **sobre tu negocio**",
+ "nombre": "KentrAI",
+ "chat": [
+  [
+   "yo",
+   "¿Cuánto gasté en domicilios este mes?",
+   "8:02"
+  ],
+  [
+   "cliente",
+   "$312.000. Es el 9 % de tus gastos de diciembre.",
+   "8:02"
+  ],
+  [
+   "yo",
+   "¿Y en noviembre?",
+   "8:03"
+  ],
+  [
+   "cliente",
+   "$198.000. Subieron $114.000.",
+   "8:03"
+  ]
+ ],
+ "cierre": "Respuestas con tus propios números.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

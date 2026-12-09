@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Reto",
+ "titulo": "Tienes $1.200.000 hasta el 5 de enero y el 2 pagas $600.000 de arriendo. **¿Cuánto gastas al día?**",
+ "opciones": [
+  {
+   "texto": "$80.000"
+  },
+  {
+   "texto": "$40.000",
+   "ok": true
+  },
+  {
+   "texto": "$60.000"
+  }
+ ],
+ "nota": "Quedan $600.000 libres para 15 días: $40.000 al día.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

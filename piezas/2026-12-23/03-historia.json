@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "marfil",
+ "kicker": "Encuesta",
+ "titulo": "¿Cuándo sabes **cuánto ganaste en el mes**?",
+ "opciones": [
+  "El día que cierra el mes",
+  "Una o dos semanas después",
+  "Nunca lo sé con certeza"
+ ],
+ "nota": "Mide en 2 minutos cómo están tus cuentas.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

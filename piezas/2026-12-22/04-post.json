@@ -1,0 +1,30 @@
+{
+ "layout": "skit",
+ "formato": "post",
+ "tema": "marfil",
+ "titulo": "Diciembre **vs. enero**",
+ "a": {
+  "nombre": "Diciembre"
+ },
+ "b": {
+  "nombre": "Enero"
+ },
+ "lineas": [
+  [
+   "a",
+   "Vendí muchísimo, después anoto."
+  ],
+  [
+   "b",
+   "¿Y cuánto quedó para el arriendo?"
+  ],
+  [
+   "a",
+   "…"
+  ]
+ ],
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

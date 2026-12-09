@@ -1,0 +1,121 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "verde",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verde",
+   "kicker": "Decisión de fin de año",
+   "titulo": "¿Abres el 31 o cierras? **La cuenta para decidir**",
+   "sub": "4 números y sabes si vale la pena abrir.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Lo que esperas vender",
+   "texto": "Mira lo que vendiste el último día festivo, no un día normal.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas esperadas",
+      "$1.600.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "verdeoscuro",
+   "num": 2,
+   "titulo": "Lo que te deja esa venta",
+   "texto": "Multiplica por tu margen. Si es del 40 %:",
+   "ejemplo": {
+    "filas": [
+     [
+      "Margen 40 %",
+      "$640.000",
+      "verde"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Lo que cuesta abrir ese día",
+   "texto": "Pago extra al equipo y servicios del día.",
+   "ejemplo": {
+    "filas": [
+     [
+      "2 personas, pago extra",
+      "−$180.000",
+      "rojo"
+     ],
+     [
+      "Luz, gas y transporte",
+      "−$40.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "verdeoscuro",
+   "num": 4,
+   "titulo": "Lo que te queda",
+   "texto": "Si vendes lo esperado, abrir sí paga.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Margen",
+      "$640.000"
+     ],
+     [
+      "Costo de abrir",
+      "−$220.000",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "$420.000",
+      "verde"
+     ]
+    ]
+   },
+   "cierre": "Si vendes $900.000, te quedan **$140.000**."
+  },
+  {
+   "layout": "lista",
+   "tema": "claro",
+   "kicker": "Así lo llevas en Kentra",
+   "titulo": "Tu decisión, **con datos**",
+   "items": [
+    "Ventas de cada día festivo",
+    "Margen del mes",
+    "Gastos de cada día, anotados"
+   ]
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Abre o cierra,\ncon la cuenta.",
+   "items": [
+    "Ventas por día",
+    "Margen real",
+    "Lo que queda"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

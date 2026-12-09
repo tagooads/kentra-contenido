@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "verdeoscuro",
+ "kicker": "Cuentas",
+ "titulo": "Lo que te deben y lo que debes, **en una pantalla**",
+ "sub": "Por cobrar y por pagar, con lo pendiente de cada lado.",
+ "captura": "movil-cuentas.png",
+ "recorte": "780px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

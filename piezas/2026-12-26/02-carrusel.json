@@ -1,0 +1,137 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Salón de uñas",
+   "titulo": "Un servicio de $30.000: **lo que te queda**",
+   "sub": "5 costos que salen de cada cita.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "verdeoscuro",
+   "num": 1,
+   "titulo": "Los materiales",
+   "texto": "Esmalte, base, lima, algodón y removedor, por cita.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Cobras",
+      "$30.000"
+     ],
+     [
+      "Materiales",
+      "−$4.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "La comisión de quien atiende",
+   "texto": "Si trabajas con una manicurista al 40 %, es su parte.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Comisión 40 %",
+      "−$12.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "verdeoscuro",
+   "num": 3,
+   "titulo": "El local, por cita",
+   "texto": "Arriendo y servicios de $1.250.000 entre 250 citas al mes.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Local por cita",
+      "−$5.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Lo que se gasta sin verse",
+   "texto": "Toallas, lavandería y desinfección.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Lavandería y aseo",
+      "−$1.500",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "verdeoscuro",
+   "num": 5,
+   "titulo": "Lo que te queda",
+   "texto": "Suma todo y réstalo del precio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Cobras",
+      "$30.000"
+     ],
+     [
+      "Costos",
+      "−$22.500",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "$7.500",
+      "verde"
+     ]
+    ]
+   },
+   "cierre": "No son $26.000: son **$7.500** por cita."
+  },
+  {
+   "layout": "lista",
+   "tema": "claro",
+   "kicker": "Así lo llevas en Kentra",
+   "titulo": "Cada cita, **con su cuenta**",
+   "items": [
+    "Servicios como ventas",
+    "Comisiones como gasto aparte",
+    "Margen real del mes"
+   ]
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cada cita,\ncon su cuenta.",
+   "items": [
+    "Materiales",
+    "Comisión y local",
+    "Lo que queda"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}
