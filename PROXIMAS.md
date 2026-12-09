@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 59 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 58 piezas agendadas.
 
 
 ## Miércoles 9/12
-
-**10:00 — Post** · educacion · `2026-12-09-04-post`
-
-<img src="piezas/2026-12-09/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Una cuota de $180.000 parece poco hasta que la multiplicas.
-La nevera de $3.000.000 a 24 cuotas termina costando $4.320.000: $1.320.000 más que de contado.
-Antes de firmar, mira la cuota contra lo que te queda cada mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · ganancia-real · `2026-12-09-02-carrusel`
 
@@ -601,9 +588,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- miércoles 9/12 · 10:00 · Post `2026-12-09-04-post` · IG ✓ · FB ✓
 - miércoles 9/12 · 08:00 · Historia `2026-12-09-01-historia` · IG ✓ · FB ✓
 - martes 8/12 · 19:00 · Historia `2026-12-08-03-historia` · IG ✓ · FB ✓
 - martes 8/12 · 18:00 · Post `2026-12-08-05-post` · IG ✓ · FB ✓
 - martes 8/12 · 12:00 · Carrusel `2026-12-08-02-carrusel` · IG ✓ · FB ✓
 - martes 8/12 · 10:00 · Post `2026-12-08-04-post` · IG ✓ · FB ✓
-- martes 8/12 · 08:00 · Historia `2026-12-08-01-historia` · IG ✓ · FB ✓
