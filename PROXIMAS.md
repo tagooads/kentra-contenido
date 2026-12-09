@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 58 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 57 piezas agendadas.
 
 
 ## Miércoles 9/12
-
-**12:00 — Carrusel** · ganancia-real · `2026-12-09-02-carrusel`
-
-<img src="piezas/2026-12-09/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-09/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-09/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-09/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-09/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-09/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-09/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Una gaseosa, el pan y unos huevos al día de tu propia tienda son $450.000 al mes que nadie cobró.
-Desliza: por qué se nota cuando repones, cómo anotarlo como retiro al precio de costo y cómo ponerle un tope al mes.
-¿Cuánto sale de tu tienda sin pasar por la caja? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **18:00 — Post** · kentra-vs-excel · `2026-12-09-05-post`
 
@@ -588,9 +575,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- miércoles 9/12 · 12:00 · Carrusel `2026-12-09-02-carrusel` · IG ✓ · FB ✓
 - miércoles 9/12 · 10:00 · Post `2026-12-09-04-post` · IG ✓ · FB ✓
 - miércoles 9/12 · 08:00 · Historia `2026-12-09-01-historia` · IG ✓ · FB ✓
 - martes 8/12 · 19:00 · Historia `2026-12-08-03-historia` · IG ✓ · FB ✓
 - martes 8/12 · 18:00 · Post `2026-12-08-05-post` · IG ✓ · FB ✓
 - martes 8/12 · 12:00 · Carrusel `2026-12-08-02-carrusel` · IG ✓ · FB ✓
-- martes 8/12 · 10:00 · Post `2026-12-08-04-post` · IG ✓ · FB ✓
