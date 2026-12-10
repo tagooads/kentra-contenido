@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 54 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 53 piezas agendadas.
 
 
 ## Jueves 10/12
-
-**10:00 — Post** · educación · `2026-12-10-04-post`
-
-<img src="piezas/2026-12-10/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-30 tamales y el mismo precio no siempre te dejan lo mismo.
-Si compras los insumos al detal pagas $300.000 y te quedan $150.000. Al por mayor pagas $240.000 y te quedan $210.000: $60.000 más por el mismo trabajo.
-¿Dónde compras los insumos de tus encargos? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Tamales
-
-</details>
 
 **12:00 — Carrusel** · ganancia-real · `2026-12-10-02-carrusel`
 
@@ -551,9 +538,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- jueves 10/12 · 10:00 · Post `2026-12-10-04-post` · IG ✓ · FB ✓
 - jueves 10/12 · 08:00 · Historia `2026-12-10-01-historia` · IG ✓ · FB ✓
 - miércoles 9/12 · 19:00 · Historia `2026-12-09-03-historia` · IG ✓ · FB ✓
 - miércoles 9/12 · 18:00 · Post `2026-12-09-05-post` · IG ✓ · FB ✓
 - miércoles 9/12 · 12:00 · Carrusel `2026-12-09-02-carrusel` · IG ✓ · FB ✓
 - miércoles 9/12 · 10:00 · Post `2026-12-09-04-post` · IG ✓ · FB ✓
-- miércoles 9/12 · 08:00 · Historia `2026-12-09-01-historia` · IG ✓ · FB ✓
