@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 53 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 52 piezas agendadas.
 
 
 ## Jueves 10/12
-
-**12:00 — Carrusel** · ganancia-real · `2026-12-10-02-carrusel`
-
-<img src="piezas/2026-12-10/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-10/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-10/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-10/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-10/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-10/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-10/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-10/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-«Vendo $30.000.000 al año» suena bien hasta que haces la cuenta.
-Desliza: menos $18.000.000 de mercancía y $8.400.000 de fijos quedan $3.600.000, o sea $300.000 al mes: $12 de cada $100 que vende.
-¿Cuántos pesos te quedan a ti de cada $100? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **18:00 — Post** · objeciones · `2026-12-10-05-post`
 
@@ -538,9 +525,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- jueves 10/12 · 12:00 · Carrusel `2026-12-10-02-carrusel` · IG ✓ · FB ✓
 - jueves 10/12 · 10:00 · Post `2026-12-10-04-post` · IG ✓ · FB ✓
 - jueves 10/12 · 08:00 · Historia `2026-12-10-01-historia` · IG ✓ · FB ✓
 - miércoles 9/12 · 19:00 · Historia `2026-12-09-03-historia` · IG ✓ · FB ✓
 - miércoles 9/12 · 18:00 · Post `2026-12-09-05-post` · IG ✓ · FB ✓
 - miércoles 9/12 · 12:00 · Carrusel `2026-12-09-02-carrusel` · IG ✓ · FB ✓
-- miércoles 9/12 · 10:00 · Post `2026-12-09-04-post` · IG ✓ · FB ✓
