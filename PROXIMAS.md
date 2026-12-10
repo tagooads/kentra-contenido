@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 52 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 51 piezas agendadas.
 
 
 ## Jueves 10/12
-
-**18:00 — Post** · objeciones · `2026-12-10-05-post`
-
-<img src="piezas/2026-12-10/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Esta semana no fue buena. Eso también se anota.
-Las semanas flojas te muestran qué día no vendiste, qué gasto creció y qué cambiar. Las que no anotas se repiten.
-¿Qué te enseñó tu última semana floja? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #DueñoDeNegocio
-
-</details>
 
 **19:00 — Historia** · educación · `2026-12-10-03-historia`
 
@@ -525,9 +512,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- jueves 10/12 · 18:00 · Post `2026-12-10-05-post` · IG ✓ · FB ✓
 - jueves 10/12 · 12:00 · Carrusel `2026-12-10-02-carrusel` · IG ✓ · FB ✓
 - jueves 10/12 · 10:00 · Post `2026-12-10-04-post` · IG ✓ · FB ✓
 - jueves 10/12 · 08:00 · Historia `2026-12-10-01-historia` · IG ✓ · FB ✓
 - miércoles 9/12 · 19:00 · Historia `2026-12-09-03-historia` · IG ✓ · FB ✓
 - miércoles 9/12 · 18:00 · Post `2026-12-09-05-post` · IG ✓ · FB ✓
-- miércoles 9/12 · 12:00 · Carrusel `2026-12-09-02-carrusel` · IG ✓ · FB ✓
