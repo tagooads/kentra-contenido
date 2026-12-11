@@ -1,22 +1,13 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 49 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 48 piezas agendadas.
+
+## ⚠️ Con error
+
+- **viernes 11/12 · 10:00** Post `2026-12-11-04-post`: IG: 17841480064403784/media_publish: Media ID is not available
 
 
 ## Viernes 11/12
-
-**10:00 — Post** · verticales · `2026-12-11-04-post`
-
-<img src="piezas/2026-12-11/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Un arreglo de $180.000 no son $180.000 para ti.
-Flores $60.000, base y papel $33.000, domicilio $12.000 y datáfono $5.000: te quedan $70.000.
-¿Ya sabes cuánto te deja cada arreglo de Navidad? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Floristeria
-
-</details>
 
 **12:00 — Carrusel** · funcionalidades · `2026-12-11-02-carrusel`
 

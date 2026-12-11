@@ -11674,7 +11674,11 @@
         "url": "https://www.facebook.com/ads/library/?id=4439596406298072",
         "que_tomo": "el costo real de un arreglo floral, partida por partida"
       },
-      "qa_ticket": "93f2383c-f82b-4c17-ae64-ccabb0d592c8"
+      "qa_ticket": "93f2383c-f82b-4c17-ae64-ccabb0d592c8",
+      "fb_post_id": "956335110897891_122150294061213382",
+      "publicado_fb": true,
+      "intentos": 1,
+      "error": "IG: 17841480064403784/media_publish: Media ID is not available"
     },
     {
       "id": "2026-12-11-02-carrusel",
