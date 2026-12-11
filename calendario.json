@@ -11678,7 +11678,10 @@
       "fb_post_id": "956335110897891_122150294061213382",
       "publicado_fb": true,
       "intentos": 1,
-      "error": "IG: 17841480064403784/media_publish: Media ID is not available"
+      "media_id": "17938630836145674",
+      "publicado_ig": true,
+      "publicado": true,
+      "publicado_en": "2026-12-11T15:39:19.170Z"
     },
     {
       "id": "2026-12-11-02-carrusel",
