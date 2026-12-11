@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 48 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 47 piezas agendadas.
 
 
 ## Viernes 11/12
-
-**12:00 — Carrusel** · funcionalidades · `2026-12-11-02-carrusel`
-
-<img src="piezas/2026-12-11/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-11/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-11/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-11/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-11/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-11/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-11/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-11/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-¿Y si tu negocio te respondiera?
-Desliza: 5 preguntas que le puedes hacer a KentrAI con lo que anotas: cuánto te quedó, en qué se te fue más dinero, quién te debe, cómo vas contra el mes pasado y qué hacer primero en enero.
-¿Cuál le harías primero? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #KentrAI
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-11-05-post`
 
@@ -488,9 +475,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- viernes 11/12 · 12:00 · Carrusel `2026-12-11-02-carrusel` · IG ✓ · FB ✓
 - viernes 11/12 · 10:00 · Post `2026-12-11-04-post` · IG ✓ · FB ✓
 - viernes 11/12 · 08:00 · Historia `2026-12-11-01-historia` · IG ✓ · FB ✓
 - jueves 10/12 · 19:00 · Historia `2026-12-10-03-historia` · IG ✓ · FB ✓
 - jueves 10/12 · 18:00 · Post `2026-12-10-05-post` · IG ✓ · FB ✓
 - jueves 10/12 · 12:00 · Carrusel `2026-12-10-02-carrusel` · IG ✓ · FB ✓
-- jueves 10/12 · 10:00 · Post `2026-12-10-04-post` · IG ✓ · FB ✓
