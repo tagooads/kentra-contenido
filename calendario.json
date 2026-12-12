@@ -11826,7 +11826,10 @@
       "media_id": "18114535007629018",
       "publicado_ig": true,
       "intentos": 1,
-      "error": "FB: 956335110897891/photo_stories: Service temporarily unavailable"
+      "fb_post_id": "1151516587750049",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2026-12-12T15:00:59.888Z"
     },
     {
       "id": "2026-12-12-04-post",
@@ -11855,7 +11858,13 @@
         "url": "https://www.facebook.com/ads/library/?id=1554213876542989",
         "que_tomo": "segmentar por nivel de facturación en el titular"
       },
-      "qa_ticket": "af654670-3ae8-42e3-a006-c5604574b4ea"
+      "qa_ticket": "af654670-3ae8-42e3-a006-c5604574b4ea",
+      "media_id": "18123708976996423",
+      "publicado_ig": true,
+      "fb_post_id": "956335110897891_122150391333213382",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2026-12-12T15:01:21.350Z"
     },
     {
       "id": "2026-12-12-02-carrusel",

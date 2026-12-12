@@ -1,26 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 44 piezas agendadas.
-
-## ⚠️ Con error
-
-- **sábado 12/12 · 08:00** Historia `2026-12-12-01-historia`: FB: 956335110897891/photo_stories: Service temporarily unavailable
+Se actualiza sola cada hora. Hora de Bogotá. 43 piezas agendadas.
 
 
 ## Sábado 12/12
-
-**10:00 — Post** · objeciones · `2026-12-12-04-post`
-
-<img src="piezas/2026-12-12/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Si vendes menos de $5.000.000 al mes, esto es contigo.
-Anotas en un cuaderno o en el chat, la plata de la casa y la del negocio andan juntas y no sabes cuánto te quedó en noviembre.
-Kentra está hecha para ese tamaño de negocio. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegociosPequeños
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-12-02-carrusel`
 
@@ -455,9 +438,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- sábado 12/12 · 10:00 · Post `2026-12-12-04-post` · IG ✓ · FB ✓
+- sábado 12/12 · 08:00 · Historia `2026-12-12-01-historia` · IG ✓ · FB ✓
 - viernes 11/12 · 19:00 · Historia `2026-12-11-03-historia` · IG ✓ · FB ✓
 - viernes 11/12 · 18:00 · Post `2026-12-11-05-post` · IG ✓ · FB ✓
 - viernes 11/12 · 12:00 · Carrusel `2026-12-11-02-carrusel` · IG ✓ · FB ✓
 - viernes 11/12 · 10:00 · Post `2026-12-11-04-post` · IG ✓ · FB ✓
-- viernes 11/12 · 08:00 · Historia `2026-12-11-01-historia` · IG ✓ · FB ✓
-- jueves 10/12 · 19:00 · Historia `2026-12-10-03-historia` · IG ✓ · FB ✓
