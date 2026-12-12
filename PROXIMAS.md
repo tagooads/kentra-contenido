@@ -1,13 +1,13 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 45 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 44 piezas agendadas.
+
+## ⚠️ Con error
+
+- **sábado 12/12 · 08:00** Historia `2026-12-12-01-historia`: FB: 956335110897891/photo_stories: Service temporarily unavailable
 
 
 ## Sábado 12/12
-
-**08:00 — Historia** · educacion · `2026-12-12-01-historia`
-
-<img src="piezas/2026-12-12/01-historia.jpg" width="160">
 
 **10:00 — Post** · objeciones · `2026-12-12-04-post`
 

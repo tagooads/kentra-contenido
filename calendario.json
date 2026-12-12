@@ -11822,7 +11822,11 @@
         "url": "https://www.tiktok.com/@mmpiensaloclips/video/7705627451895958804",
         "que_tomo": "pregunta de decisión de dinero con criterio para responder"
       },
-      "qa_ticket": "af6d7df6-9203-40ab-b8a3-8554fd16d63a"
+      "qa_ticket": "af6d7df6-9203-40ab-b8a3-8554fd16d63a",
+      "media_id": "18114535007629018",
+      "publicado_ig": true,
+      "intentos": 1,
+      "error": "FB: 956335110897891/photo_stories: Service temporarily unavailable"
     },
     {
       "id": "2026-12-12-04-post",
