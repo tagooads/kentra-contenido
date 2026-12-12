@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 42 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 41 piezas agendadas.
 
 
 ## Sábado 12/12
-
-**18:00 — Post** · precio · `2026-12-12-05-post`
-
-<img src="piezas/2026-12-12/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Kentra Pro cuesta US$20 al mes: menos de US$1 al día.
-Incluye la ganancia real de cada mes, la importación con IA de tus extractos y KentrAI para preguntarle a tu negocio. Hasta 2 negocios, con un usuario extra.
-¿Cuánto te cuesta no saber cuánto te queda? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #KentraPro
-
-</details>
 
 **19:00 — Historia** · ganancia-real · `2026-12-12-03-historia`
 
@@ -425,9 +412,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- sábado 12/12 · 18:00 · Post `2026-12-12-05-post` · IG ✓ · FB ✓
 - sábado 12/12 · 12:00 · Carrusel `2026-12-12-02-carrusel` · IG ✓ · FB ✓
 - sábado 12/12 · 10:00 · Post `2026-12-12-04-post` · IG ✓ · FB ✓
 - sábado 12/12 · 08:00 · Historia `2026-12-12-01-historia` · IG ✓ · FB ✓
 - viernes 11/12 · 19:00 · Historia `2026-12-11-03-historia` · IG ✓ · FB ✓
 - viernes 11/12 · 18:00 · Post `2026-12-11-05-post` · IG ✓ · FB ✓
-- viernes 11/12 · 12:00 · Carrusel `2026-12-11-02-carrusel` · IG ✓ · FB ✓
