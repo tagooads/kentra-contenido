@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 39 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 38 piezas agendadas.
 
 
 ## Domingo 13/12
-
-**10:00 — Post** · ganancia-real · `2026-12-13-04-post`
-
-<img src="piezas/2026-12-13/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-«Vendí el doble en diciembre.» Bien. ¿Y cuánto quedó?
-De $12.000.000 vendidos, $6.600.000 fueron mercancía y $2.800.000 personal y fijos: quedaron $2.600.000.
-¿Tú sabes cuánto te quedó a ti? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal
-
-</details>
 
 **12:00 — Carrusel** · verticales · `2026-12-13-02-carrusel`
 
@@ -401,9 +388,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- domingo 13/12 · 10:00 · Post `2026-12-13-04-post` · IG ✓ · FB ✓
 - domingo 13/12 · 08:00 · Historia `2026-12-13-01-historia` · IG ✓ · FB ✓
 - sábado 12/12 · 19:00 · Historia `2026-12-12-03-historia` · IG ✓ · FB ✓
 - sábado 12/12 · 18:00 · Post `2026-12-12-05-post` · IG ✓ · FB ✓
 - sábado 12/12 · 12:00 · Carrusel `2026-12-12-02-carrusel` · IG ✓ · FB ✓
 - sábado 12/12 · 10:00 · Post `2026-12-12-04-post` · IG ✓ · FB ✓
-- sábado 12/12 · 08:00 · Historia `2026-12-12-01-historia` · IG ✓ · FB ✓
