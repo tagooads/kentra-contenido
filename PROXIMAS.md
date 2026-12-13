@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 38 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 37 piezas agendadas.
 
 
 ## Domingo 13/12
-
-**12:00 — Carrusel** · verticales · `2026-12-13-02-carrusel`
-
-<img src="piezas/2026-12-13/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-13/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-13/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-13/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-13/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-13/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-13/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Tu restaurante vende más en diciembre. Y también gasta más.
-Pollo que sube $2.000 el kilo (+$480.000 al mes), un mesero extra 8 días (+$720.000), empaques más caros en 900 pedidos (+$225.000) y más horas de gas y luz (+$180.000): $1.605.000 más en el mes.
-¿Cuál de los 4 ya estás anotando? 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Restaurantes #Emprendedores
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-13-05-post`
 
@@ -388,9 +375,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- domingo 13/12 · 12:00 · Carrusel `2026-12-13-02-carrusel` · IG ✓ · FB ✓
 - domingo 13/12 · 10:00 · Post `2026-12-13-04-post` · IG ✓ · FB ✓
 - domingo 13/12 · 08:00 · Historia `2026-12-13-01-historia` · IG ✓ · FB ✓
 - sábado 12/12 · 19:00 · Historia `2026-12-12-03-historia` · IG ✓ · FB ✓
 - sábado 12/12 · 18:00 · Post `2026-12-12-05-post` · IG ✓ · FB ✓
 - sábado 12/12 · 12:00 · Carrusel `2026-12-12-02-carrusel` · IG ✓ · FB ✓
-- sábado 12/12 · 10:00 · Post `2026-12-12-04-post` · IG ✓ · FB ✓
