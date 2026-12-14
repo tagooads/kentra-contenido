@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 33 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 32 piezas agendadas.
 
 
 ## Lunes 14/12
-
-**12:00 — Carrusel** · ganancia-real · `2026-12-14-02-carrusel`
-
-<img src="piezas/2026-12-14/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-14/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Vendiste $9.800.000 y en caja tienes $1.300.000. ¿Dónde está el resto?
-Desliza: lo que te deben, la mercancía que sigue en el estante, el anticipo al proveedor de enero y lo que salió para la casa.
-Cuando cada cosa está anotada, la caja deja de ser un misterio. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal #Pymes
-
-</details>
 
 **18:00 — Post** · educacion · `2026-12-14-05-post`
 
@@ -338,9 +325,9 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 
 ## Últimas publicadas
 
+- lunes 14/12 · 12:00 · Carrusel `2026-12-14-02-carrusel` · IG ✓ · FB ✓
 - lunes 14/12 · 10:00 · Post `2026-12-14-04-post` · IG ✓ · FB ✓
 - lunes 14/12 · 08:00 · Historia `2026-12-14-01-historia` · IG ✓ · FB ✓
 - domingo 13/12 · 19:00 · Historia `2026-12-13-03-historia` · IG ✓ · FB ✓
 - domingo 13/12 · 18:00 · Post `2026-12-13-05-post` · IG ✓ · FB ✓
 - domingo 13/12 · 12:00 · Carrusel `2026-12-13-02-carrusel` · IG ✓ · FB ✓
-- domingo 13/12 · 10:00 · Post `2026-12-13-04-post` · IG ✓ · FB ✓
