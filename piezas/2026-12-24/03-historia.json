@@ -1,10 +1,29 @@
 {
- "layout": "pregunta",
+ "layout": "dato",
  "formato": "historia",
  "tema": "navy",
- "kicker": "24 de diciembre",
- "titulo": "**Feliz Navidad.**",
- "sub": "Gracias por elegir saber cuánto le queda a tu negocio. Nos vemos el 26.",
+ "kicker": "Dato de cierre",
+ "titulo": "Lo que anotas hoy, **lo sabes en enero**",
+ "filas": [
+  {
+   "label": "Ventas",
+   "valor": "$9.200.000",
+   "color": "gris"
+  },
+  {
+   "label": "Gastos",
+   "valor": "− $6.350.000",
+   "color": "rojo",
+   "nota": "proveedores · arriendo"
+  },
+  {
+   "label": "Te quedó",
+   "valor": "$2.850.000",
+   "color": "verde",
+   "grande": true
+  }
+ ],
+ "cierre": "Sin anotar, ese tercer número es una suposición.",
  "cta": {
   "texto": "kentra.pro",
   "boton": true

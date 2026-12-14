@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 32 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 58 piezas agendadas.
 
 
 ## Lunes 14/12
@@ -321,6 +321,257 @@ Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos
 **19:00 — Historia** · ganancia-real · `2026-12-20-03-historia`
 
 <img src="piezas/2026-12-20/03-historia.jpg" width="160">
+
+
+## Lunes 21/12
+
+**08:00 — Historia** · ganancia-real · `2026-12-21-01-historia`
+
+<img src="piezas/2026-12-21/01-historia.jpg" width="160">
+
+**10:00 — Post** · funcionalidades · `2026-12-21-04-post`
+
+<img src="piezas/2026-12-21/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Un producto, un nombre.
+Cuando el mismo artículo aparece como «filtro», «filtro aceite» y «FA-12», el inventario se divide en tres y nunca cuadra con lo que hay en el estante.
+En Kentra Pro cada producto tiene su ficha y ves cuántas unidades te quedan. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Inventario #NegocioPropio
+
+</details>
+
+**12:00 — Carrusel** · educacion · `2026-12-21-02-carrusel`
+
+<img src="piezas/2026-12-21/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Vender más no la salvó.
+En el carrusel: un negocio de comidas que vendió $38.000.000 en el año. Margen del 35 %, fijos de $950.000 al mes y $250.000 al mes para la casa sin anotar. Resultado: −$1.100.000 y un crédito.
+El dato que lo cambiaba todo era uno: cuánto quedaba cada mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #Pymes
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2026-12-21-05-post`
+
+<img src="piezas/2026-12-21/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Trabajar mucho no es lo mismo que ganar.
+Un negocio que no sabe cuánto le queda cada mes puede pasar el año entero pagando cuentas sin dejarle nada al dueño.
+Empieza por saber tu número de este mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
+**19:00 — Historia** · educacion · `2026-12-21-03-historia`
+
+<img src="piezas/2026-12-21/03-historia.jpg" width="160">
+
+
+## Martes 22/12
+
+**08:00 — Historia** · funcionalidades · `2026-12-22-01-historia`
+
+<img src="piezas/2026-12-22/01-historia.jpg" width="160">
+
+**12:00 — Carrusel** · educacion · `2026-12-22-02-carrusel`
+
+<img src="piezas/2026-12-22/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+No decidas por costumbre.
+En el carrusel: cómo saber si abrir el 31 te deja algo. Ventas esperadas de $1.600.000 con margen del 40 % = $640.000; abrir cuesta $220.000; te quedan $420.000. Si vendes $900.000, solo $140.000.
+Con tus ventas de cada día anotadas, la cuenta sale sola. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
+**18:00 — Post** · verticales · `2026-12-22-05-post`
+
+<img src="piezas/2026-12-22/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Cobraste $480.000. Tuyos son $144.000.
+Una cena por encargo para 8 personas: ingredientes $240.000, empaques y envío $48.000, gas y horno $48.000. Te queda el 30 %.
+Anota cada pedido con sus costos y sabes qué encargo te conviene. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #NegocioPropio
+
+</details>
+
+**19:00 — Historia** · precio · `2026-12-22-03-historia`
+
+<img src="piezas/2026-12-22/03-historia.jpg" width="160">
+
+
+## Miércoles 23/12
+
+**08:00 — Historia** · funcionalidades · `2026-12-23-01-historia`
+
+<img src="piezas/2026-12-23/01-historia.jpg" width="160">
+
+**10:00 — Post** · objeciones · `2026-12-23-04-post`
+
+<img src="piezas/2026-12-23/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Llevar cuentas no es un trámite.
+Con tus ventas y gastos anotados sabes qué producto te deja más, qué gasto cortar y cuánto puedes sacar para ti sin dejar al negocio sin caja.
+Kentra te muestra esos números cada día, no una vez al año. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2026-12-23-05-post`
+
+<img src="piezas/2026-12-23/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+«Bien… creo» no es una cifra.
+Vender mucho en diciembre se siente bien, pero la respuesta real es cuánto te quedó después de pagar todo.
+Anota ventas y gastos y responde con un número. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
+**19:00 — Historia** · ganancia-real · `2026-12-23-03-historia`
+
+<img src="piezas/2026-12-23/03-historia.jpg" width="160">
+
+
+## Jueves 24/12
+
+**08:00 — Historia** · funcionalidades · `2026-12-24-01-historia`
+
+<img src="piezas/2026-12-24/01-historia.jpg" width="160">
+
+**18:00 — Post** · ganancia-real · `2026-12-24-05-post`
+
+<img src="piezas/2026-12-24/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Hoy no se trabaja más.
+A todos los que este año abrieron su negocio cada mañana: feliz Nochebuena. Que esta noche sea para la familia.
+Cuando vuelvas, tus números te esperan en un solo lugar. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #FelizNavidad
+
+</details>
+
+
+## Viernes 25/12
+
+**08:00 — Historia** · educacion · `2026-12-25-01-historia`
+
+<img src="piezas/2026-12-25/01-historia.jpg" width="160">
+
+**10:00 — Post** · funcionalidades · `2026-12-25-04-post`
+
+<img src="piezas/2026-12-25/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Revisar el mes no debería costarte una tarde.
+Antes: sumar cuadernos, buscar recibos y llegar a un total que no cuadra. Con Kentra: abres la app y ves el resultado del mes, cada gasto en su categoría y lo que quedó.
+Empieza con lo de esta semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Productividad
+
+</details>
+
+**18:00 — Post** · verticales · `2026-12-25-05-post`
+
+<img src="piezas/2026-12-25/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Una devolución no sale en ceros.
+Envío de ida $12.000, envío de vuelta $12.000, empaque nuevo $4.000 y tu hora en el cambio $6.000: $34.000 que salen de tu ganancia.
+Anota cada cambio como gasto y ves cuánto te cuestan al mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline
+
+</details>
+
+**19:00 — Historia** · objeciones · `2026-12-25-03-historia`
+
+<img src="piezas/2026-12-25/03-historia.jpg" width="160">
+
+
+## Sábado 26/12
+
+**08:00 — Historia** · ganancia-real · `2026-12-26-01-historia`
+
+<img src="piezas/2026-12-26/01-historia.jpg" width="160">
+
+**10:00 — Post** · educacion · `2026-12-26-04-post`
+
+<img src="piezas/2026-12-26/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Tu meta de ventas sale de una cuenta.
+Si quieres que te queden $2.000.000 y tus fijos son $1.200.000, suma $3.200.000 y divide entre tu margen (40 %): necesitas vender $8.000.000 en enero.
+Con tu margen real en Kentra, la meta es tuya, no un número al aire. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Metas
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2026-12-26-05-post`
+
+<img src="piezas/2026-12-26/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Diciembre paga parte de enero.
+Si en diciembre vendiste $8.000.000 y enero cae 35 %, vendes $5.200.000. El arriendo y la nómina siguen en $3.200.000.
+Con tus fijos anotados en Kentra sabes cuánto guardar hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
+**19:00 — Historia** · educacion · `2026-12-26-03-historia`
+
+<img src="piezas/2026-12-26/03-historia.jpg" width="160">
+
+
+## Domingo 27/12
+
+**10:00 — Post** · precio · `2026-12-27-04-post`
+
+<img src="piezas/2026-12-27/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+No tienes que anotar el año a mano.
+Con el Arranque Inteligente, KentrAI importa tus extractos y facturas (PDF, fotos, Excel o CSV de cualquier banco), los categoriza y te entrega la radiografía financiera con un plan de 90 días. US$29, pago único.
+Empiezas 2027 con tus números ordenados. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #InteligenciaArtificial
+
+</details>
+
+**18:00 — Post** · educacion · `2026-12-27-05-post`
+
+<img src="piezas/2026-12-27/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+En enero cada peso que te deben cuenta.
+Tres hábitos: anticipo al tomar el pedido, fecha de pago en cada cuenta por cobrar y un recordatorio un día antes de que venza.
+En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Cobranza
+
+</details>
+
+**19:00 — Historia** · funcionalidades · `2026-12-27-03-historia`
+
+<img src="piezas/2026-12-27/03-historia.jpg" width="160">
 
 
 ## Últimas publicadas

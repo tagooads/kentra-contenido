@@ -17,9 +17,9 @@
    "tema": "claro",
    "num": 1,
    "titulo": "Importación con IA",
-   "texto": "Subes el extracto del banco o la factura (PDF, foto, Excel) y KentrAI la registra y categoriza.",
+   "texto": "Subes el extracto del banco o la factura (CSV o Excel) y KentrAI la registra y categoriza.",
    "bullets": [
-    "Extractos de cualquier banco",
+    "Extractos en CSV o Excel",
     "Facturas en PDF o foto"
    ]
   },
@@ -74,7 +74,7 @@
    "titulo": "Ingresos y gastos **del mes**",
    "sub": "Con cada movimiento contado.",
    "captura": "movil-resultados-dic.png",
-   "recorte": "780px"
+   "recorte": "300px"
   },
   {
    "layout": "mascota",

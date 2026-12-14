@@ -13234,6 +13234,773 @@
         "que_tomo": "el propósito de año nuevo como pregunta"
       },
       "qa_ticket": "65c7ba13-aa29-4e72-9270-d5334ec37eb6"
+    },
+    {
+      "id": "2026-12-21-01-historia",
+      "fecha": "2026-12-21T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-21/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "antes",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-21",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "truco de la lente: de borroso a nítido",
+      "gancho": "Tu diciembre, de borroso a nítido",
+      "primera_linea": "«Creo que vendí unos $10 millones»",
+      "estilo": "antes, noche, dos bloques apilados (borroso arriba, nítido abajo)",
+      "modela": {
+        "referencia": "que.es, trends de TikTok de diciembre 2026 (truco de la lente)",
+        "url": "https://www.que.es/2026/12/01/trends-tiktok-diciembre-2026/",
+        "que_tomo": "el paso de una toma borrosa a una nítida, aplicado a la cuenta del mes"
+      },
+      "qa_ticket": "1fe88bf2-f5a3-40fd-84a9-a40d95ccc711"
+    },
+    {
+      "id": "2026-12-21-02-carrusel",
+      "fecha": "2026-12-21T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-21/02-carrusel-1.jpg",
+        "piezas/2026-12-21/02-carrusel-2.jpg",
+        "piezas/2026-12-21/02-carrusel-3.jpg",
+        "piezas/2026-12-21/02-carrusel-4.jpg",
+        "piezas/2026-12-21/02-carrusel-5.jpg",
+        "piezas/2026-12-21/02-carrusel-6.jpg",
+        "piezas/2026-12-21/02-carrusel-7.jpg",
+        "piezas/2026-12-21/02-carrusel-8.jpg"
+      ],
+      "caption": "Vender más no la salvó.\nEn el carrusel: un negocio de comidas que vendió $38.000.000 en el año. Margen del 35 %, fijos de $950.000 al mes y $250.000 al mes para la casa sin anotar. Resultado: −$1.100.000 y un crédito.\nEl dato que lo cambiaba todo era uno: cuánto quedaba cada mes. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #Pymes",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-21",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "historia de un tropiezo con cifras",
+      "gancho": "Vendió $38.000.000 en el año y terminó debiendo",
+      "primera_linea": "Vender más no la salvó.",
+      "estilo": "carrusel: portada navy sin visual + valor claro/navy alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "Kame ERP, «Evita problemas de liquidez en tu negocio»",
+        "url": "https://www.facebook.com/ads/library/?id=2151904415424083",
+        "que_tomo": "el dolor de quedarse sin caja aunque se venda, contado como historia con el número final (patrón de Sky)"
+      },
+      "qa_ticket": "fcf78def-5f21-4826-ab5f-77dbbf52400a"
+    },
+    {
+      "id": "2026-12-21-03-historia",
+      "fecha": "2026-12-21T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-21/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "educacion",
+      "layout": "reto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-21",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "reto de cuánto gastar al día",
+      "gancho": "¿Cuánto gastas al día hasta el 5 de enero?",
+      "primera_linea": "Tienes $1.200.000 hasta el 5 de enero",
+      "estilo": "reto, verde, pregunta con opciones A/B/C",
+      "modela": {
+        "referencia": "Zeta Finanzas Personales, «Cuánto te queda hasta la quincena»",
+        "url": "https://www.facebook.com/ads/library/?id=1533792155390666",
+        "que_tomo": "la cuenta de cuánto queda hasta la próxima fecha, en un reto"
+      },
+      "qa_ticket": "2ff9b389-5227-4c27-bf18-55a5f81fb5bf"
+    },
+    {
+      "id": "2026-12-21-04-post",
+      "fecha": "2026-12-21T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-21/04-post.jpg"
+      ],
+      "caption": "Un producto, un nombre.\nCuando el mismo artículo aparece como «filtro», «filtro aceite» y «FA-12», el inventario se divide en tres y nunca cuadra con lo que hay en el estante.\nEn Kentra Pro cada producto tiene su ficha y ves cuántas unidades te quedan. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Inventario #NegocioPropio",
+      "pilar": "funcionalidades",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-21",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "pregunta por oficio (inventario)",
+      "gancho": "¿El mismo producto, anotado con 3 nombres?",
+      "primera_linea": "Un producto, un nombre.",
+      "estilo": "pregunta, verde, pregunta enorme y respuesta corta",
+      "modela": {
+        "referencia": "Bind México, «¿Nombres distintos p/ una pieza?»",
+        "url": "https://www.facebook.com/ads/library/?id=1663326508608039",
+        "que_tomo": "la pregunta del dolor del inventario desordenado, llevada a cualquier negocio"
+      },
+      "qa_ticket": "485498c5-b3c6-4550-91dc-a2e161675343"
+    },
+    {
+      "id": "2026-12-21-05-post",
+      "fecha": "2026-12-21T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-21/05-post.jpg"
+      ],
+      "caption": "Trabajar mucho no es lo mismo que ganar.\nUn negocio que no sabe cuánto le queda cada mes puede pasar el año entero pagando cuentas sin dejarle nada al dueño.\nEmpieza por saber tu número de este mes. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "pilar": "ganancia-real",
+      "layout": "tweet",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-21",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "postura corta",
+      "gancho": "Un negocio sin números es un pasatiempo caro",
+      "primera_linea": "Trabajar mucho no es lo mismo que ganar.",
+      "estilo": "tweet, blanco, tarjeta de publicación con frase fuerte",
+      "modela": {
+        "referencia": "que.es, «Finfluencers y educación financiera: el consejo viral de TikTok»",
+        "url": "https://www.que.es/2026/11/21/finfluencers-educacion-financiera-tiktok/",
+        "que_tomo": "la frase financiera corta que se comparte"
+      },
+      "qa_ticket": "f695107b-3b6a-4a86-a350-ed852e95b3e9"
+    },
+    {
+      "id": "2026-12-22-01-historia",
+      "fecha": "2026-12-22T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-22/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "captura",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-22",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "captura real: Registrar venta",
+      "gancho": "Una venta anotada: monto, cuenta y listo",
+      "primera_linea": "Una venta anotada",
+      "estilo": "captura, claro, celular grande con la pantalla real",
+      "modela": {
+        "referencia": "Siigo, «¿Todavía causas facturas de forma manual?»",
+        "url": "https://www.facebook.com/ads/library/?id=2187817728493308",
+        "que_tomo": "el contraste con el trabajo manual: aquí se ve lo poco que toma"
+      },
+      "qa_ticket": "baa53ba1-f63b-4dac-8346-73e748fe2cd7"
+    },
+    {
+      "id": "2026-12-22-02-carrusel",
+      "fecha": "2026-12-22T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-22/02-carrusel-1.jpg",
+        "piezas/2026-12-22/02-carrusel-2.jpg",
+        "piezas/2026-12-22/02-carrusel-3.jpg",
+        "piezas/2026-12-22/02-carrusel-4.jpg",
+        "piezas/2026-12-22/02-carrusel-5.jpg",
+        "piezas/2026-12-22/02-carrusel-6.jpg",
+        "piezas/2026-12-22/02-carrusel-7.jpg"
+      ],
+      "caption": "No decidas por costumbre.\nEn el carrusel: cómo saber si abrir el 31 te deja algo. Ventas esperadas de $1.600.000 con margen del 40 % = $640.000; abrir cuesta $220.000; te quedan $420.000. Si vendes $900.000, solo $140.000.\nCon tus ventas de cada día anotadas, la cuenta sale sola. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-22",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "decisión con la cuenta: abrir o cerrar el 31",
+      "gancho": "¿Abres el 31 o cierras? La cuenta para decidir",
+      "primera_linea": "No decidas por costumbre.",
+      "estilo": "carrusel: portada verde sin visual + valor claro/verde oscuro + lista claro + mascota verde",
+      "modela": {
+        "referencia": "Alegra, «Decisiones basadas en datos reales»",
+        "url": "https://www.facebook.com/ads/library/?id=1840768483484462",
+        "que_tomo": "decidir con datos y no por intuición, aplicado a una decisión concreta de fin de año"
+      },
+      "qa_ticket": "f853ae43-74ec-4e8c-874e-204b38a2f14a"
+    },
+    {
+      "id": "2026-12-22-03-historia",
+      "fecha": "2026-12-22T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-22/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "precio",
+      "layout": "precio",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-22",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "precio como regalo",
+      "gancho": "El regalo para tu negocio: saber cuánto gana",
+      "primera_linea": "El regalo para tu negocio",
+      "estilo": "precio, verde oscuro, plan con precio grande (historia)",
+      "modela": {
+        "referencia": "Kame ERP, «Aprovecha este mes»",
+        "url": "https://www.facebook.com/ads/library/?id=1092332737177138",
+        "que_tomo": "el empujón de temporada para decidir este mes, sin descuento"
+      },
+      "qa_ticket": "a55510c9-ed3c-48fa-a5b4-0254c40f5bb0"
+    },
+    {
+      "id": "2026-12-22-05-post",
+      "fecha": "2026-12-22T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-22/05-post.jpg"
+      ],
+      "caption": "Cobraste $480.000. Tuyos son $144.000.\nUna cena por encargo para 8 personas: ingredientes $240.000, empaques y envío $48.000, gas y horno $48.000. Te queda el 30 %.\nAnota cada pedido con sus costos y sabes qué encargo te conviene. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #NegocioPropio",
+      "pilar": "verticales",
+      "layout": "reparto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-22",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "desglose de un pedido de temporada",
+      "gancho": "Cena de Navidad para 8: lo que te deja",
+      "primera_linea": "Cobraste $480.000. Tuyos son $144.000.",
+      "estilo": "reparto, navy, barra apilada con leyenda",
+      "modela": {
+        "referencia": "Kame ERP, «¿Conoces tu costo exacto?»",
+        "url": "https://www.facebook.com/ads/library/?id=1879913309807607",
+        "que_tomo": "la pregunta del costo exacto, mostrada como reparto de un pedido"
+      },
+      "qa_ticket": "ad10f338-46f5-43e3-95f2-8576656c25fc"
+    },
+    {
+      "id": "2026-12-23-01-historia",
+      "fecha": "2026-12-23T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-23/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "chat",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-23",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "chat con KentrAI",
+      "gancho": "Pregúntale a KentrAI sobre tu negocio",
+      "primera_linea": "¿Cuánto gasté en domicilios este mes?",
+      "estilo": "chat, claro, pantallazo de conversación",
+      "modela": {
+        "referencia": "Kame ERP, «Tu analista financiero 24/7»",
+        "url": "https://www.facebook.com/ads/library/?id=4536972789848009",
+        "que_tomo": "la promesa del analista que responde, mostrada con una respuesta concreta"
+      },
+      "qa_ticket": "ff1d8194-9138-43a1-b347-b0a847e97b8a"
+    },
+    {
+      "id": "2026-12-23-03-historia",
+      "fecha": "2026-12-23T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-23/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "encuesta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-23",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "encuesta de hábito",
+      "gancho": "¿Cuándo sabes cuánto ganaste en el mes?",
+      "primera_linea": "¿Cuándo sabes cuánto ganaste?",
+      "estilo": "encuesta, marfil, opciones con círculo",
+      "modela": {
+        "referencia": "Bind México, test de control de inventario («Mide tu inventario en 2 min»)",
+        "url": "https://www.facebook.com/ads/library/?id=1862701621430698",
+        "que_tomo": "el diagnóstico corto como cierre, llevado al quiz de Kentra"
+      },
+      "qa_ticket": "d382096b-5088-4a10-8bd7-ce5dcc6dcf88"
+    },
+    {
+      "id": "2026-12-23-04-post",
+      "fecha": "2026-12-23T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-23/04-post.jpg"
+      ],
+      "caption": "Llevar cuentas no es un trámite.\nCon tus ventas y gastos anotados sabes qué producto te deja más, qué gasto cortar y cuánto puedes sacar para ti sin dejar al negocio sin caja.\nKentra te muestra esos números cada día, no una vez al año. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "objeciones",
+      "layout": "mito",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-23",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "mito vs realidad",
+      "gancho": "«Las cuentas son solo para pagar impuestos»",
+      "primera_linea": "Llevar cuentas no es un trámite.",
+      "estilo": "mito, navy, mito tachado y realidad",
+      "modela": {
+        "referencia": "Kame ERP, «¿Tu Operación Renta fue un caos?»",
+        "url": "https://www.facebook.com/ads/library/?id=1490465033150362",
+        "que_tomo": "el dolor de la temporada de impuestos, usado para mostrar que las cuentas sirven todo el año"
+      },
+      "qa_ticket": "849d869c-3bdf-4387-80af-60a5ccd58f9b"
+    },
+    {
+      "id": "2026-12-23-05-post",
+      "fecha": "2026-12-23T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-23/05-post.jpg"
+      ],
+      "caption": "«Bien… creo» no es una cifra.\nVender mucho en diciembre se siente bien, pero la respuesta real es cuánto te quedó después de pagar todo.\nAnota ventas y gastos y responde con un número. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "pilar": "ganancia-real",
+      "layout": "meme",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-23",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "meme de identificación",
+      "gancho": "—¿Cómo te fue en diciembre? —Bien… creo",
+      "primera_linea": "«Bien… creo» no es una cifra.",
+      "estilo": "meme, verde, tarjeta blanca arriba + figura con app + globo",
+      "modela": {
+        "referencia": "Kame ERP, «¿Vendes y no ves la plata?»",
+        "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
+        "que_tomo": "el dolor de vender y no saber cuánto quedó, en clave de humor"
+      },
+      "qa_ticket": "e14dac43-e223-484c-8bbd-e08684c3373d"
+    },
+    {
+      "id": "2026-12-24-01-historia",
+      "fecha": "2026-12-24T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-24/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "captura",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-24",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "captura real: Cuentas por cobrar y pagar",
+      "gancho": "Lo que te deben y lo que debes, en una pantalla",
+      "primera_linea": "Lo que te deben y lo que debes",
+      "estilo": "captura, verde oscuro, celular grande con la pantalla real",
+      "modela": {
+        "referencia": "Siigo Pay, «Recibe tus pagos más rápido»",
+        "url": "https://www.facebook.com/ads/library/?id=2113544066191363",
+        "que_tomo": "tener a la vista lo que te deben para cobrarlo a tiempo"
+      },
+      "qa_ticket": "df665836-3b6e-40f7-9895-df6d91c11ec6"
+    },
+    {
+      "id": "2026-12-24-05-post",
+      "fecha": "2026-12-24T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-24/05-post.jpg"
+      ],
+      "caption": "Hoy no se trabaja más.\nA todos los que este año abrieron su negocio cada mañana: feliz Nochebuena. Que esta noche sea para la familia.\nCuando vuelvas, tus números te esperan en un solo lugar. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #FelizNavidad",
+      "pilar": "ganancia-real",
+      "layout": "cita",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-24",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "saludo de Nochebuena",
+      "gancho": "Hoy la noche es para los tuyos. Mañana, la cuenta",
+      "primera_linea": "Hoy no se trabaja más.",
+      "estilo": "cita, verde, frase grande con barra de color",
+      "modela": {
+        "referencia": "Hashtag #cierredeañoconéxito (TikTok)",
+        "url": "https://www.tiktok.com/tag/cierredea%C3%B1ocon%C3%A9xito",
+        "que_tomo": "el mensaje de temporada que invita a empezar el año con todo claro"
+      },
+      "qa_ticket": "bf160aa5-d537-4a22-859a-1afc42a882d1"
+    },
+    {
+      "id": "2026-12-25-01-historia",
+      "fecha": "2026-12-25T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-25/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "educacion",
+      "layout": "tweet",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-25",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "frase para guardar",
+      "gancho": "Lo que no anoto se gasta sin que lo vea",
+      "primera_linea": "Lo que no anoto se gasta",
+      "estilo": "tweet, blanco, tarjeta de publicación (historia)",
+      "modela": {
+        "referencia": "que.es, «Finfluencers y educación financiera»",
+        "url": "https://www.que.es/2026/11/21/finfluencers-educacion-financiera-tiktok/",
+        "que_tomo": "la frase corta de educación financiera que se guarda"
+      },
+      "qa_ticket": "19209c57-c8d6-40da-a932-354daf5be8f8"
+    },
+    {
+      "id": "2026-12-25-03-historia",
+      "fecha": "2026-12-25T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-25/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "objeciones",
+      "layout": "lista",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-25",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "lista de señales con ✕",
+      "gancho": "3 señales de que tus cuentas necesitan orden",
+      "primera_linea": "No sabes qué producto te deja más",
+      "estilo": "lista con ✕, claro (historia)",
+      "modela": {
+        "referencia": "Bind México, «¿Piezas repetidas entre sucursales?»",
+        "url": "https://www.facebook.com/ads/library/?id=1737808481092468",
+        "que_tomo": "la señal concreta de desorden como pregunta que el dueño reconoce"
+      },
+      "qa_ticket": "b15eeae2-8f3c-48e0-bcac-d6e31636687c"
+    },
+    {
+      "id": "2026-12-25-04-post",
+      "fecha": "2026-12-25T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-25/04-post.jpg"
+      ],
+      "caption": "Revisar el mes no debería costarte una tarde.\nAntes: sumar cuadernos, buscar recibos y llegar a un total que no cuadra. Con Kentra: abres la app y ves el resultado del mes, cada gasto en su categoría y lo que quedó.\nEmpieza con lo de esta semana. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Productividad",
+      "pilar": "funcionalidades",
+      "layout": "antes",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-25",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "antes / después de revisar el mes",
+      "gancho": "Revisar el mes: de 3 horas a 3 minutos",
+      "primera_linea": "Revisar el mes no debería costarte una tarde.",
+      "estilo": "antes, menta, antes/después apilados (post)",
+      "modela": {
+        "referencia": "Alegra, «Reportes de ventas claros y simples»",
+        "url": "https://www.facebook.com/ads/library/?id=1710037877202142",
+        "que_tomo": "la promesa del reporte simple, mostrada como antes y después"
+      },
+      "qa_ticket": "43731c77-7cda-4c6e-99b4-31d80d2e4498"
+    },
+    {
+      "id": "2026-12-25-05-post",
+      "fecha": "2026-12-25T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-25/05-post.jpg"
+      ],
+      "caption": "Una devolución no sale en ceros.\nEnvío de ida $12.000, envío de vuelta $12.000, empaque nuevo $4.000 y tu hora en el cambio $6.000: $34.000 que salen de tu ganancia.\nAnota cada cambio como gasto y ves cuánto te cuestan al mes. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline",
+      "pilar": "verticales",
+      "layout": "recibo",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-25",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "tiquete de una devolución",
+      "gancho": "Un regalo devuelto: lo que de verdad cuesta",
+      "primera_linea": "Una devolución no sale en ceros.",
+      "estilo": "recibo, noche, tiquete de papel con desglose",
+      "modela": {
+        "referencia": "Kame ERP, «¿Conoces tu costo exacto?»",
+        "url": "https://www.facebook.com/ads/library/?id=1879913309807607",
+        "que_tomo": "el costo exacto de algo que parece no costar nada: el cambio de un producto"
+      },
+      "qa_ticket": "e5ee2eb0-b78b-4f59-8000-06f5a58add0c"
+    },
+    {
+      "id": "2026-12-26-01-historia",
+      "fecha": "2026-12-26T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-26/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-26",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "pregunta del día después",
+      "gancho": "Hoy es 26: ¿ya sabes cuánto te dejó la Navidad?",
+      "primera_linea": "Hoy es 26",
+      "estilo": "pregunta, menta, pregunta enorme (historia)",
+      "modela": {
+        "referencia": "Kame ERP, «¿Vendes y no ves la plata?»",
+        "url": "https://www.facebook.com/ads/library/?id=2188149522096261",
+        "que_tomo": "la pregunta del dolor, puesta el día después de las ventas fuertes"
+      },
+      "qa_ticket": "be008061-e3eb-449e-a3d8-5847ae243fbe"
+    },
+    {
+      "id": "2026-12-26-03-historia",
+      "fecha": "2026-12-26T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-26/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "educacion",
+      "layout": "reto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-26",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "reto precio vs volumen",
+      "gancho": "¿Qué te deja más: subir el precio 5 % o vender 5 % más?",
+      "primera_linea": "Vendes $10.000.000 al 30 %",
+      "estilo": "reto, verde, opciones A/B/C (historia)",
+      "modela": {
+        "referencia": "Alegra, «Decisiones basadas en datos reales»",
+        "url": "https://www.facebook.com/ads/library/?id=1840768483484462",
+        "que_tomo": "decidir con la cuenta y no con la intuición, en un reto de dos caminos"
+      },
+      "qa_ticket": "48b6a997-6255-402f-9713-10043b698ef4"
+    },
+    {
+      "id": "2026-12-26-04-post",
+      "fecha": "2026-12-26T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-26/04-post.jpg"
+      ],
+      "caption": "Tu meta de ventas sale de una cuenta.\nSi quieres que te queden $2.000.000 y tus fijos son $1.200.000, suma $3.200.000 y divide entre tu margen (40 %): necesitas vender $8.000.000 en enero.\nCon tu margen real en Kentra, la meta es tuya, no un número al aire. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Metas",
+      "pilar": "educacion",
+      "layout": "pizarra",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-26",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "meta de enero en una cuenta",
+      "gancho": "¿Quieres que te queden $2.000.000 en enero?",
+      "primera_linea": "Tu meta de ventas sale de una cuenta.",
+      "estilo": "pizarra, blanco, cuenta con resultado en círculo",
+      "modela": {
+        "referencia": "Kame ERP, masterclass «Flujo de caja»",
+        "url": "https://www.facebook.com/ads/library/?id=1508769877829201",
+        "que_tomo": "enseñar la cuenta paso a paso, en una pizarra en vez de una clase"
+      },
+      "qa_ticket": "91fe95e3-1cdf-49c4-9d9a-5220a79534d1"
+    },
+    {
+      "id": "2026-12-26-05-post",
+      "fecha": "2026-12-26T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-26/05-post.jpg"
+      ],
+      "caption": "Diciembre paga parte de enero.\nSi en diciembre vendiste $8.000.000 y enero cae 35 %, vendes $5.200.000. El arriendo y la nómina siguen en $3.200.000.\nCon tus fijos anotados en Kentra sabes cuánto guardar hoy. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "ganancia-real",
+      "layout": "dato",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-26",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "dato: diciembre vs enero",
+      "gancho": "Enero vende menos. Tus fijos, no.",
+      "primera_linea": "Diciembre paga parte de enero.",
+      "estilo": "dato, navy, filas de cifras",
+      "modela": {
+        "referencia": "Kame ERP, «Evita problemas de liquidez en tu negocio»",
+        "url": "https://www.facebook.com/ads/library/?id=2151904415424083",
+        "que_tomo": "la caída de caja después de temporada, mostrada en tres cifras"
+      },
+      "qa_ticket": "89f0e25a-b2f6-4d8c-8c12-6451783b779e"
+    },
+    {
+      "id": "2026-12-27-03-historia",
+      "fecha": "2026-12-27T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-27/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "captura",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-27",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "captura real: Resultados de diciembre",
+      "gancho": "Diciembre casi cerrado: ¿ganando o perdiendo?",
+      "primera_linea": "Diciembre casi cerrado",
+      "estilo": "captura, noche, celular grande con la pantalla real",
+      "modela": {
+        "referencia": "Alegra, «Tu cuenta te espera»",
+        "url": "https://www.facebook.com/ads/library/?id=1640530910653069",
+        "que_tomo": "invitar a volver a mirar la cuenta, con el resultado del mes a la vista"
+      },
+      "qa_ticket": "150325e4-e3fe-4bc0-94ff-776b1d3cfed8"
+    },
+    {
+      "id": "2026-12-27-04-post",
+      "fecha": "2026-12-27T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-27/04-post.jpg"
+      ],
+      "caption": "No tienes que anotar el año a mano.\nCon el Arranque Inteligente, KentrAI importa tus extractos y facturas (PDF, fotos, Excel o CSV de cualquier banco), los categoriza y te entrega la radiografía financiera con un plan de 90 días. US$29, pago único.\nEmpiezas 2027 con tus números ordenados. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #InteligenciaArtificial",
+      "pilar": "precio",
+      "layout": "precio",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-27",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "precio de un add-on",
+      "gancho": "Tu año, importado por KentrAI",
+      "primera_linea": "No tienes que anotar el año a mano.",
+      "estilo": "precio, claro, plan con precio grande (post)",
+      "modela": {
+        "referencia": "Alegra, «Alegra Bot: tu asistente digital con IA»",
+        "url": "https://www.facebook.com/ads/library/?id=1134414779350389",
+        "que_tomo": "la IA que hace el trabajo pesado, con precio a la vista"
+      },
+      "qa_ticket": "8e845689-2db2-4b44-a3c2-8ab1ab0840ba"
+    },
+    {
+      "id": "2026-12-27-05-post",
+      "fecha": "2026-12-27T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-27/05-post.jpg"
+      ],
+      "caption": "En enero cada peso que te deben cuenta.\nTres hábitos: anticipo al tomar el pedido, fecha de pago en cada cuenta por cobrar y un recordatorio un día antes de que venza.\nEn Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Cobranza",
+      "pilar": "educacion",
+      "layout": "tip",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-27",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "tip numerado",
+      "gancho": "3 formas de cobrar más rápido en enero",
+      "primera_linea": "En enero cada peso que te deben cuenta.",
+      "estilo": "tip, navy, pasos numerados (post)",
+      "modela": {
+        "referencia": "Siigo Pay, «Recibe tus pagos más rápido»",
+        "url": "https://www.facebook.com/ads/library/?id=2113544066191363",
+        "que_tomo": "la promesa de cobrar más rápido, convertida en 3 hábitos"
+      },
+      "qa_ticket": "a454e100-b670-468a-9056-c0a9c66626f9"
     }
   ]
 }

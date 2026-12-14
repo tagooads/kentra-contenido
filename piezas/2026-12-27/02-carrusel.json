@@ -16,7 +16,7 @@
    "layout": "valor",
    "tema": "claro",
    "num": 1,
-   "titulo": "Los domicilios que pagas tú",
+   "titulo": "Los domicilios que absorbes",
    "texto": "El envío de $5.000 que absorbes para no perder la venta.",
    "ejemplo": {
     "filas": [
@@ -64,7 +64,7 @@
    "layout": "valor",
    "tema": "verdeoscuro",
    "num": 4,
-   "titulo": "El café y el almuerzo del día",
+   "titulo": "El café y almuerzo diario",
    "texto": "$12.000 al día. Si sale de la caja, es un gasto del negocio.",
    "ejemplo": {
     "filas": [
@@ -99,15 +99,13 @@
    "cierre": "**$900.000** al mes, sin una sola compra grande."
   },
   {
-   "layout": "lista",
-   "tema": "verdeoscuro",
-   "kicker": "Así lo llevas en Kentra",
-   "titulo": "Lo pequeño, **a la vista**",
-   "items": [
-    "Cada gasto con su categoría",
-    "Cuánto suma cada categoría al mes",
-    "Reglas que clasifican solas"
-   ]
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Cada gasto, **con su categoría**",
+   "sub": "Y cuánto suma cada una al mes.",
+   "captura": "movil-resultados-dic.png",
+   "recorte": "300px"
   },
   {
    "layout": "mascota",
