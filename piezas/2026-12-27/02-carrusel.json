@@ -102,9 +102,9 @@
    "layout": "captura",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "Cada gasto, **con su categoría**",
-   "sub": "Y cuánto suma cada una al mes.",
-   "captura": "movil-resultados-dic.png",
+   "titulo": "Cada venta, **con su forma de pago**",
+   "sub": "Efectivo, datáfono o transferencia, y el total de cada día.",
+   "captura": "movil-movimientos-dic.png",
    "recorte": "300px"
   },
   {

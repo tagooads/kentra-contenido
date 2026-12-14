@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 58 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 65 piezas agendadas.
 
 
 ## Lunes 14/12
@@ -379,6 +379,19 @@ Empieza por saber tu número de este mes. 👉 [link de la bio en Instagram / li
 
 <img src="piezas/2026-12-22/01-historia.jpg" width="160">
 
+**10:00 — Post** · ganancia-real · `2026-12-22-04-post`
+
+<img src="piezas/2026-12-22/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Tu yo de enero te va a hacer preguntas.
+En diciembre todo se mueve rápido y anotar parece para después. En enero llega el arriendo y la pregunta es una sola: cuánto quedó.
+Anota hoy y en enero solo abres la app. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
 **12:00 — Carrusel** · educacion · `2026-12-22-02-carrusel`
 
 <img src="piezas/2026-12-22/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-7.jpg" width="220">
@@ -429,6 +442,19 @@ Kentra te muestra esos números cada día, no una vez al año. 👉 [link de la 
 
 </details>
 
+**12:00 — Carrusel** · educacion · `2026-12-23-02-carrusel`
+
+<img src="piezas/2026-12-23/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-23/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-23/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-23/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-23/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-23/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-23/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-23/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Enero no avisa.
+Saldo de hoy, lo que entra y lo que sale cada semana de enero: así encuentras la semana que se acerca a cero. Si una semana queda en rojo, mueve un pago hoy.
+En Kentra ves saldo, por cobrar, por pagar y saldo proyectado en una pantalla. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #FlujoDeCaja #Pymes
+
+</details>
+
 **18:00 — Post** · ganancia-real · `2026-12-23-05-post`
 
 <img src="piezas/2026-12-23/05-post.jpg" width="220">
@@ -453,6 +479,32 @@ Anota ventas y gastos y responde con un número. 👉 [link de la bio en Instagr
 
 <img src="piezas/2026-12-24/01-historia.jpg" width="160">
 
+**10:00 — Post** · kentra-vs-excel · `2026-12-24-04-post`
+
+<img src="piezas/2026-12-24/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+La hoja dice lo que le escribiste.
+Una hoja de cálculo solo sabe lo que sumaste; Kentra te muestra lo que quedó, hace las cuentas y te avisa lo que vence.
+Desde US$20/mes con Pro. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Excel
+
+</details>
+
+**12:00 — Carrusel** · educacion · `2026-12-24-02-carrusel`
+
+<img src="piezas/2026-12-24/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Sacar «lo que se pueda» no es un sueldo.
+Con $2.400.000 de promedio: $480.000 de reserva, $1.440.000 de sueldo y $480.000 para crecer. Si un mes viene flojo, la reserva completa tu sueldo.
+En Kentra tu sueldo queda como gasto fijo y ves lo que queda después. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #SueldoDelDueño
+
+</details>
+
 **18:00 — Post** · ganancia-real · `2026-12-24-05-post`
 
 <img src="piezas/2026-12-24/05-post.jpg" width="220">
@@ -465,6 +517,10 @@ Cuando vuelvas, tus números te esperan en un solo lugar. 👉 [link de la bio e
 #Kentra #FinanzasParaNegocios #Emprendedores #FelizNavidad
 
 </details>
+
+**19:00 — Historia** · marca · `2026-12-24-03-historia`
+
+<img src="piezas/2026-12-24/03-historia.jpg" width="160">
 
 
 ## Viernes 25/12
@@ -523,6 +579,19 @@ Con tu margen real en Kentra, la meta es tuya, no un número al aire. 👉 [link
 
 </details>
 
+**12:00 — Carrusel** · verticales · `2026-12-26-02-carrusel`
+
+<img src="piezas/2026-12-26/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+El servicio cuesta $30.000. Tuyos no son $26.000.
+Materiales $4.000, comisión del 40 % $12.000, local $5.000 por cita y lavandería $1.500: son 4 costos por cita. Al dueño del salón le quedan $7.500 por cita.
+Con cada servicio y comisión anotados, ves tu margen real del mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #SalonDeBelleza #Uñas
+
+</details>
+
 **18:00 — Post** · ganancia-real · `2026-12-26-05-post`
 
 <img src="piezas/2026-12-26/05-post.jpg" width="220">
@@ -542,6 +611,10 @@ Con tus fijos anotados en Kentra sabes cuánto guardar hoy. 👉 [link de la bio
 
 
 ## Domingo 27/12
+
+**08:00 — Historia** · objeciones · `2026-12-27-01-historia`
+
+<img src="piezas/2026-12-27/01-historia.jpg" width="160">
 
 **10:00 — Post** · precio · `2026-12-27-04-post`
 
