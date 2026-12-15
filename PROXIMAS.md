@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 62 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 61 piezas agendadas.
 
 
 ## Martes 15/12
-
-**10:00 — Post** · kentra-vs-excel · `2026-12-15-04-post`
-
-<img src="piezas/2026-12-15/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Que la hoja de cálculo se quede en 2026.
-Fórmulas que se rompen, archivos viejos y cifras de ayer, contra cuentas que se hacen solas, en el celular y al día.
-Empieza enero con tus números claros. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #AdiósExcel
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-15-02-carrusel`
 
@@ -625,9 +612,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- martes 15/12 · 10:00 · Post `2026-12-15-04-post` · IG ✓ · FB ✓
 - martes 15/12 · 08:00 · Historia `2026-12-15-01-historia` · IG ✓ · FB ✓
 - lunes 14/12 · 19:00 · Historia `2026-12-14-03-historia` · IG ✓ · FB ✓
 - lunes 14/12 · 18:00 · Post `2026-12-14-05-post` · IG ✓ · FB ✓
 - lunes 14/12 · 12:00 · Carrusel `2026-12-14-02-carrusel` · IG ✓ · FB ✓
 - lunes 14/12 · 10:00 · Post `2026-12-14-04-post` · IG ✓ · FB ✓
-- lunes 14/12 · 08:00 · Historia `2026-12-14-01-historia` · IG ✓ · FB ✓
