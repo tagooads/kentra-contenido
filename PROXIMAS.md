@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 61 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 60 piezas agendadas.
 
 
 ## Martes 15/12
-
-**12:00 — Carrusel** · educacion · `2026-12-15-02-carrusel`
-
-<img src="piezas/2026-12-15/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-15/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Antes del 24, cobra lo que te deben.
-Una tienda con 4 clientes y $1.850.000 por cobrar: lista con monto y fecha, empezar por la más grande, abonos con día fijo y un mensaje corto con el monto.
-Guárdalo para esta semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Cobros #Pymes
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-15-05-post`
 
@@ -612,9 +599,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- martes 15/12 · 12:00 · Carrusel `2026-12-15-02-carrusel` · IG ✓ · FB ✓
 - martes 15/12 · 10:00 · Post `2026-12-15-04-post` · IG ✓ · FB ✓
 - martes 15/12 · 08:00 · Historia `2026-12-15-01-historia` · IG ✓ · FB ✓
 - lunes 14/12 · 19:00 · Historia `2026-12-14-03-historia` · IG ✓ · FB ✓
 - lunes 14/12 · 18:00 · Post `2026-12-14-05-post` · IG ✓ · FB ✓
 - lunes 14/12 · 12:00 · Carrusel `2026-12-14-02-carrusel` · IG ✓ · FB ✓
-- lunes 14/12 · 10:00 · Post `2026-12-14-04-post` · IG ✓ · FB ✓
