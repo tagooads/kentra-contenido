@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 60 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 59 piezas agendadas.
 
 
 ## Martes 15/12
-
-**18:00 — Post** · ganancia-real · `2026-12-15-05-post`
-
-<img src="piezas/2026-12-15/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-El día de más ventas del año termina igual para muchos: la caja llena y ninguna idea de cuánto quedó.
-Vender mucho no dice cuánto ganaste. Para saberlo necesitas lo que entró, lo que salió y lo que te queda, anotado el mismo día.
-Termina diciembre sabiendo tu número. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **19:00 — Historia** · educacion · `2026-12-15-03-historia`
 
@@ -599,9 +586,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- martes 15/12 · 18:00 · Post `2026-12-15-05-post` · IG ✓ · FB ✓
 - martes 15/12 · 12:00 · Carrusel `2026-12-15-02-carrusel` · IG ✓ · FB ✓
 - martes 15/12 · 10:00 · Post `2026-12-15-04-post` · IG ✓ · FB ✓
 - martes 15/12 · 08:00 · Historia `2026-12-15-01-historia` · IG ✓ · FB ✓
 - lunes 14/12 · 19:00 · Historia `2026-12-14-03-historia` · IG ✓ · FB ✓
 - lunes 14/12 · 18:00 · Post `2026-12-14-05-post` · IG ✓ · FB ✓
-- lunes 14/12 · 12:00 · Carrusel `2026-12-14-02-carrusel` · IG ✓ · FB ✓
