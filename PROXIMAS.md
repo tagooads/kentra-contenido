@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 55 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 54 piezas agendadas.
 
 
 ## Miércoles 16/12
-
-**18:00 — Post** · objeciones · `2026-12-16-05-post`
-
-<img src="piezas/2026-12-16/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-«Yo me acuerdo de todo.» En diciembre, no.
-Más ventas, más pedidos y más gastos al mismo tiempo: la memoria no alcanza y lo que no se anota se pierde.
-Anotar una venta toma lo que tarda un mensaje. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Emprender
-
-</details>
 
 **19:00 — Historia** · precio · `2026-12-16-03-historia`
 
@@ -548,9 +535,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- miércoles 16/12 · 18:00 · Post `2026-12-16-05-post` · IG ✓ · FB ✓
 - miércoles 16/12 · 12:00 · Carrusel `2026-12-16-02-carrusel` · IG ✓ · FB ✓
 - miércoles 16/12 · 10:00 · Post `2026-12-16-04-post` · IG ✓ · FB ✓
 - miércoles 16/12 · 08:00 · Historia `2026-12-16-01-historia` · IG ✓ · FB ✓
 - martes 15/12 · 19:00 · Historia `2026-12-15-03-historia` · IG ✓ · FB ✓
 - martes 15/12 · 18:00 · Post `2026-12-15-05-post` · IG ✓ · FB ✓
-- martes 15/12 · 12:00 · Carrusel `2026-12-15-02-carrusel` · IG ✓ · FB ✓
