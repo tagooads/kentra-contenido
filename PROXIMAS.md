@@ -1,13 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 58 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 57 piezas agendadas.
 
 
 ## Miércoles 16/12
-
-**08:00 — Historia** · educacion · `2026-12-16-01-historia`
-
-<img src="piezas/2026-12-16/01-historia.jpg" width="160">
 
 **10:00 — Post** · verticales · `2026-12-16-04-post`
 
@@ -579,9 +575,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- miércoles 16/12 · 08:00 · Historia `2026-12-16-01-historia` · IG ✓ · FB ✓
 - martes 15/12 · 19:00 · Historia `2026-12-15-03-historia` · IG ✓ · FB ✓
 - martes 15/12 · 18:00 · Post `2026-12-15-05-post` · IG ✓ · FB ✓
 - martes 15/12 · 12:00 · Carrusel `2026-12-15-02-carrusel` · IG ✓ · FB ✓
 - martes 15/12 · 10:00 · Post `2026-12-15-04-post` · IG ✓ · FB ✓
 - martes 15/12 · 08:00 · Historia `2026-12-15-01-historia` · IG ✓ · FB ✓
-- lunes 14/12 · 19:00 · Historia `2026-12-14-03-historia` · IG ✓ · FB ✓
