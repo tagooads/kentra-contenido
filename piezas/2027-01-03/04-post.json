@@ -1,0 +1,18 @@
+{
+ "layout": "lista",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Domingo",
+ "titulo": "Tu domingo de 10 minutos: **4 cosas antes del lunes**",
+ "items": [
+  "Lo que cobraste esta semana",
+  "Lo que debes pagar el lunes",
+  "El gasto que más subió",
+  "Cuánto te quedó"
+ ],
+ "cierre": "Diez minutos hoy te ahorran un susto mañana.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

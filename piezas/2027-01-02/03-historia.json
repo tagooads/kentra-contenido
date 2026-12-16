@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Resultados",
+ "titulo": "El resultado del mes, **sin sumar a mano**",
+ "sub": "Ingresos, gastos y margen en una pantalla.",
+ "captura": "movil-resultados.png",
+ "recorte": "470px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

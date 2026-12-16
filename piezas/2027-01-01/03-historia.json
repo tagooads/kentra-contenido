@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Cuentas por cobrar",
+ "titulo": "Lo que te deben, **a la vista**",
+ "sub": "Quién te debe y cuánto, sin buscar en el chat.",
+ "captura": "movil-cuentas-lista-dic.png",
+ "recorte": "60px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

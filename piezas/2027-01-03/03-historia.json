@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "navy",
+ "kicker": "Movimientos",
+ "titulo": "Cada movimiento, **en su lugar**",
+ "sub": "Ventas, pagos y transferencias, anotados.",
+ "captura": "movil-movimientos-19dic.png",
+ "recorte": "60px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

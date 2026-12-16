@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Tu tiempo",
+ "titulo": "¿Cuánto vale **una hora de tu trabajo?**",
+ "sub": "Si te quedan $2.000.000 al mes por 208 horas, tu hora vale unos $9.600.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

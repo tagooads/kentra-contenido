@@ -1,0 +1,11 @@
+{
+ "layout": "tweet",
+ "formato": "post",
+ "tema": "blanco",
+ "texto": "Enero es el mes en que **te llega la cuenta de diciembre.**",
+ "pie": "Lo vendido se gastó, lo cobrado se pagó y lo fiado todavía no entra. Mírala antes del 5.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

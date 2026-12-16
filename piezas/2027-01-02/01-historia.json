@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "blanco",
+ "kicker": "Encuesta",
+ "titulo": "¿Sabes cuánto **te queda hasta el 15?**",
+ "opciones": [
+  "Sí, al peso",
+  "Más o menos",
+  "Ni idea"
+ ],
+ "nota": "Mide en 2 minutos cómo están tus cuentas.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

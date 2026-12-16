@@ -1,0 +1,35 @@
+{
+ "layout": "split",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Clientes",
+ "arriba": {
+  "kicker": "Lo que dices",
+  "texto": "«Necesito clientes nuevos.»",
+  "tam": 72,
+  "play": false
+ },
+ "abajo": {
+  "kicker": "La cuenta de 20 ventas de $50.000",
+  "filas": [
+   [
+    "20 clientes nuevos",
+    "−$240.000"
+   ],
+   [
+    "20 que vuelven",
+    "−$20.000"
+   ],
+   [
+    "Diferencia a tu favor",
+    "$220.000",
+    "res"
+   ]
+  ]
+ },
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ },
+ "ajustar": true
+}

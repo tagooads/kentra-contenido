@@ -1,0 +1,145 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "noche",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "noche",
+   "kicker": "Tu plata",
+   "titulo": "4 cajones **para lo que te queda del mes**",
+   "sub": "Antes de gastarlo, repártelo.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Primero, lo que ya debes",
+   "texto": "Pagos pendientes y compromisos del mes salen antes que todo.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Te quedó",
+      "$2.000.000"
+     ],
+     [
+      "Pagos pendientes",
+      "−$600.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Segundo, una reserva",
+   "texto": "Un colchón para el mes flojo. Empieza con el 10 %.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Reserva",
+      "$200.000"
+     ],
+     [
+      "Meta",
+      "1 mes de gastos fijos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Tercero, el negocio",
+   "texto": "Mercancía, equipos o publicidad para crecer.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Para crecer",
+      "$400.000"
+     ],
+     [
+      "Queda para ti",
+      "$800.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Cuarto, lo tuyo",
+   "texto": "Lo que queda es tu pago. Si no sale ninguno, el negocio no alcanza.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Para ti",
+      "$800.000"
+     ],
+     [
+      "Del total",
+      "40 %"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Un cajón por mes",
+   "texto": "Revisa los cuatro a fin de mes y ajusta.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Pagos",
+      "$600.000"
+     ],
+     [
+      "Reserva",
+      "$200.000"
+     ],
+     [
+      "Negocio",
+      "$400.000"
+     ],
+     [
+      "Tú",
+      "$800.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Lo que va a quedar, **antes de gastarlo**",
+   "sub": "La proyección de tu caja en una pantalla.",
+   "captura": "movil-analisis-23nov.png",
+   "recorte": "560px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Reparte tu mes\ncon la cuenta.",
+   "items": [
+    "Lo que te quedó",
+    "Lo que debes",
+    "Lo que puedes usar"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

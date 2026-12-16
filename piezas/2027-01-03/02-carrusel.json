@@ -1,0 +1,149 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "blanco",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "blanco",
+   "kicker": "Capital de trabajo",
+   "titulo": "¿Cuánta plata necesita tu negocio **para respirar?**",
+   "sub": "Una cuenta en 4 pasos, con cifras de ejemplo.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Un mes de gastos fijos",
+   "texto": "Arriendo, servicios y ayuda, vendas o no.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Arriendo",
+      "$1.200.000"
+     ],
+     [
+      "Servicios y ayuda",
+      "$1.300.000"
+     ],
+     [
+      "Un mes de fijos",
+      "$2.500.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "El inventario que rota",
+   "texto": "La mercancía que repones cada mes para poder vender.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Reposición mensual",
+      "$3.000.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Lo que tardas en cobrar",
+   "texto": "Si fías a 15 días, tu plata sale antes de volver.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Fiado del mes",
+      "$1.500.000"
+     ],
+     [
+      "Tarda en volver",
+      "15 días"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Súmalo",
+   "texto": "Ese es el colchón mínimo para no frenar el negocio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Fijos",
+      "$2.500.000"
+     ],
+     [
+      "Inventario",
+      "$3.000.000"
+     ],
+     [
+      "Fiado",
+      "$1.500.000"
+     ],
+     [
+      "Capital de trabajo",
+      "$7.000.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "¿Cuánto tienes hoy?",
+   "texto": "Si tienes $4.000.000, te faltan $3.000.000: vende al contado o fía menos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Necesitas",
+      "$7.000.000"
+     ],
+     [
+      "Tienes",
+      "$4.000.000"
+     ],
+     [
+      "Te faltan",
+      "$3.000.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Lo que debes y lo que **te deben**",
+   "sub": "Cuentas por pagar y por cobrar en una pantalla.",
+   "captura": "movil-cuentas.png",
+   "recorte": "560px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "navy",
+   "titulo": "Respira con\ntu cuenta clara.",
+   "items": [
+    "Lo que debes",
+    "Lo que te deben",
+    "Lo que tienes"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

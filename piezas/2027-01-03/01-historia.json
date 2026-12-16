@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Reto",
+ "titulo": "Vendiste 30 prendas a $25.000 y te devolvieron 3. **¿Cuánto cobraste de verdad?**",
+ "opciones": [
+  {
+   "texto": "$750.000"
+  },
+  {
+   "texto": "$675.000",
+   "ok": true
+  },
+  {
+   "texto": "$725.000"
+  }
+ ],
+ "nota": "27 × $25.000 = $675.000.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

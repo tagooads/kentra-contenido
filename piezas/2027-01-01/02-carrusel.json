@@ -1,0 +1,151 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Costos de enero",
+   "titulo": "¿Quién paga el alza de costos? **Tú, si no lo calculas.**",
+   "sub": "Un proveedor sube 8 % y tu precio sigue igual.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que pagabas",
+   "texto": "Un producto que te costaba $50.000 y vendías en $80.000.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Precio",
+      "$80.000"
+     ],
+     [
+      "Costo",
+      "−$50.000",
+      "rojo"
+     ],
+     [
+      "Te quedaba",
+      "$30.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "El proveedor sube 8 %",
+   "texto": "Tu precio no se mueve, tu costo sí.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Costo nuevo",
+      "−$54.000",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "$26.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Lo que pierdes al mes",
+   "texto": "Con 100 ventas al mes, el alza se come tu ganancia.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Antes",
+      "$3.000.000"
+     ],
+     [
+      "Ahora",
+      "$2.600.000"
+     ],
+     [
+      "Pierdes",
+      "−$400.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Lo que necesitas subir",
+   "texto": "Para recuperar tus $30.000 de ganancia, el precio debe llegar a $84.000.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Costo nuevo",
+      "$54.000"
+     ],
+     [
+      "Precio para recuperar",
+      "$84.000"
+     ],
+     [
+      "Alza al cliente",
+      "+5 %"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "Una decisión, no un susto",
+   "texto": "Subes un poco, cambias de proveedor o ajustas el tamaño. Pero con la cuenta delante.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Subir 5 %",
+      "+$400.000"
+     ],
+     [
+      "Otro proveedor",
+      "+$250.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu margen, **mes a mes**",
+   "sub": "Ingresos, gastos y lo que te queda.",
+   "captura": "movil-resultados-nov.png",
+   "recorte": "382px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Sube tu precio\ncon la cuenta.",
+   "items": [
+    "Costos al día",
+    "Margen por mes",
+    "Decisiones con números"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

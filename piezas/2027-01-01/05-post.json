@@ -1,0 +1,34 @@
+{
+ "layout": "recibo",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Una venta cualquiera",
+ "titulo": "Vendiste $85.000. **¿Cuánto fue tuyo?**",
+ "negocio": "Venta del día",
+ "items": [
+  [
+   "Cobraste",
+   "$85.000"
+  ],
+  [
+   "Costo del producto",
+   "−$41.000"
+  ],
+  [
+   "Comisión de pago",
+   "−$2.500"
+  ],
+  [
+   "Domicilio",
+   "−$7.000"
+  ]
+ ],
+ "total": [
+  "Te quedó",
+  "$34.500"
+ ],
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}
