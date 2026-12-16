@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Para 2027",
+ "titulo": "¿Cuánto quieres que **te quede** cada mes?",
+ "sub": "Ponle número esta noche. Hacerlo toma un minuto.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

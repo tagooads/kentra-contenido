@@ -1,0 +1,134 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "verde",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verde",
+   "kicker": "Tu 2026",
+   "titulo": "5 preguntas **para cerrar tu año**",
+   "sub": "Respóndelas con números antes del 1 de enero.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "¿Cuánto vendiste?",
+   "texto": "Suma los doce meses, no los que recuerdas.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas del año",
+      "$62.400.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "¿Cuánto te costó vender?",
+   "texto": "Mercancía, materiales y comisiones del año.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "$62.400.000"
+     ],
+     [
+      "Costo de lo vendido",
+      "−$34.300.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "¿Cuánto cuesta estar abierto?",
+   "texto": "Arriendo, servicios y ayuda, vendas o no.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Sobra de ventas",
+      "$28.100.000"
+     ],
+     [
+      "Gastos fijos",
+      "−$18.000.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "¿Cuánto te quedó?",
+   "texto": "Ese es tu año, sin adornos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Te quedó",
+      "$10.100.000"
+     ],
+     [
+      "De cada $100 vendidos",
+      "$16"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "¿Qué cambias en 2027?",
+   "texto": "Una sola decisión con números: precio, un gasto fijo o un canal.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Precio +5 %",
+      "+$3.120.000"
+     ],
+     [
+      "Menos un fijo",
+      "+$1.800.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "El mes, **en una pantalla**",
+   "sub": "Lo que entró, lo que salió y lo que te quedó.",
+   "captura": "movil-movimientos-dic.png",
+   "recorte": "90px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "navy",
+   "titulo": "Cierra el año\ncon tu cuenta.",
+   "items": [
+    "Ventas y gastos",
+    "Resultado del mes",
+    "Tu año a la vista"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

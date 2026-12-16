@@ -1,0 +1,31 @@
+{
+ "layout": "ui",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Tu año",
+ "titulo": "Tu año, en una sola pantalla",
+ "app": {
+  "negocio": "Tienda La Esquina",
+  "mes": "Diciembre",
+  "ingresos": "$9.800.000",
+  "gastos": "$7.100.000",
+  "ganancia": "$2.700.000",
+  "barras": [
+   40,
+   55,
+   50,
+   65,
+   60,
+   80,
+   95
+  ],
+  "rojo": [
+   0
+  ]
+ },
+ "cierre": "Lo que entró, lo que salió y lo que te quedó.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "layout": "dato",
+ "formato": "historia",
+ "tema": "navy",
+ "kicker": "Barbería",
+ "titulo": "Cuánto le queda al dueño de una barbería",
+ "filas": [
+  {
+   "label": "Cortes",
+   "valor": "$7.200.000",
+   "color": "gris"
+  },
+  {
+   "label": "Gastos",
+   "valor": "−$5.100.000",
+   "color": "rojo"
+  },
+  {
+   "label": "Le queda",
+   "valor": "$2.100.000",
+   "color": "verde"
+  }
+ ],
+ "cierre": "Lo que entra no es lo que queda.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "navy",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "navy",
+   "kicker": "Enero",
+   "titulo": "Tu primera semana de enero **en 5 pasos**",
+   "sub": "Para arrancar el año sabiendo dónde estás.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Anota el saldo inicial",
+   "texto": "Cuánto tienes en caja y en bancos el 1 de enero.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Caja",
+      "$850.000"
+     ],
+     [
+      "Banco",
+      "$3.900.000"
+     ],
+     [
+      "Saldo inicial",
+      "$4.750.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Lista lo que debes pagar",
+   "texto": "Con fecha, para que ningún pago te sorprenda.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Arriendo, 5 de enero",
+      "$1.500.000"
+     ],
+     [
+      "Proveedor, 12 de enero",
+      "$900.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Lista lo que te deben",
+   "texto": "Cobra pronto: enero vende menos que diciembre.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Clientes por cobrar",
+      "$1.200.000"
+     ],
+     [
+      "Vencido hace 30 días",
+      "$350.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Fija tu meta del mes",
+   "texto": "Cuánto quieres que te quede, no cuánto vender.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Meta de lo que te queda",
+      "$1.500.000"
+     ],
+     [
+      "Gastos fijos",
+      "$3.000.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Revisa cada viernes",
+   "texto": "Diez minutos: entró, salió y cuánto queda.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Entró",
+      "$2.100.000"
+     ],
+     [
+      "Salió",
+      "−$1.650.000",
+      "rojo"
+     ],
+     [
+      "Quedó",
+      "$450.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Lo que debes y lo que **te deben**",
+   "sub": "Cuentas por pagar y por cobrar en una pantalla.",
+   "captura": "movil-cuentas-pagar-dic.png",
+   "recorte": "60px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Enero,\ncon la cuenta clara.",
+   "items": [
+    "Saldo inicial",
+    "Pagos y cobros",
+    "Resultado del mes"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

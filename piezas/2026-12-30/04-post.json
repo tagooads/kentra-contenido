@@ -1,0 +1,12 @@
+{
+ "layout": "cita",
+ "formato": "post",
+ "tema": "claro",
+ "titulo": "Un precio de $19.900 no es un truco: **es un número que se recuerda.**",
+ "sub": "Pero el truco no paga el arriendo. Lo que paga es saber cuánto te queda de esos $19.900.",
+ "mascota": "none",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

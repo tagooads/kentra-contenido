@@ -1,0 +1,29 @@
+{
+ "layout": "dato",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Punto de equilibrio",
+ "titulo": "¿Cuánto vender al día para no perder?",
+ "filas": [
+  {
+   "label": "Gastos fijos",
+   "valor": "$3.000.000",
+   "color": "gris"
+  },
+  {
+   "label": "Por cada $1.000",
+   "valor": "$400",
+   "color": "gris"
+  },
+  {
+   "label": "Vende al mes",
+   "valor": "$7.500.000",
+   "color": "verde"
+  }
+ ],
+ "cierre": "Con $400 por cada $1.000, son unos $250.000 al día. Debajo, trabajas para el local.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "layout": "chat",
+ "formato": "historia",
+ "tema": "navy",
+ "kicker": "KentrAI",
+ "titulo": "Pregúntale a **tu año**",
+ "nombre": "KentrAI",
+ "chat": [
+  [
+   "yo",
+   "¿Cuál fue mi mes más flojo?",
+   "19:02"
+  ],
+  [
+   "cliente",
+   "Febrero: te quedaron $210.000.",
+   "19:02"
+  ],
+  [
+   "yo",
+   "¿Y el gasto que más subió?",
+   "19:03"
+  ],
+  [
+   "cliente",
+   "Domicilios: de $180.000 a $320.000 al mes.",
+   "19:03"
+  ]
+ ],
+ "cierre": "Respuestas con tus propios números.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ }
+}

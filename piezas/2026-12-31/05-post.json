@@ -1,0 +1,12 @@
+{
+ "layout": "mascota",
+ "formato": "post",
+ "tema": "verde",
+ "titulo": "Gracias por este año. **Que el 2027 te deje más de lo que entra.**",
+ "sub": "Feliz año nuevo de parte de todo el equipo de Kentra.",
+ "mascota": "app",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}
