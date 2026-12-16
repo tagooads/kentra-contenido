@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 56 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 55 piezas agendadas.
 
 
 ## Miércoles 16/12
-
-**12:00 — Carrusel** · educacion · `2026-12-16-02-carrusel`
-
-<img src="piezas/2026-12-16/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-16/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Contratar ayuda en diciembre: saca la cuenta primero.
-$95.000 al día por 12 días son $1.140.000. Si cada venta te deja 30 %, necesitas vender $3.800.000 de más para cubrirla.
-Desliza para ver la regla para decidir. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes
-
-</details>
 
 **18:00 — Post** · objeciones · `2026-12-16-05-post`
 
@@ -561,9 +548,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- miércoles 16/12 · 12:00 · Carrusel `2026-12-16-02-carrusel` · IG ✓ · FB ✓
 - miércoles 16/12 · 10:00 · Post `2026-12-16-04-post` · IG ✓ · FB ✓
 - miércoles 16/12 · 08:00 · Historia `2026-12-16-01-historia` · IG ✓ · FB ✓
 - martes 15/12 · 19:00 · Historia `2026-12-15-03-historia` · IG ✓ · FB ✓
 - martes 15/12 · 18:00 · Post `2026-12-15-05-post` · IG ✓ · FB ✓
 - martes 15/12 · 12:00 · Carrusel `2026-12-15-02-carrusel` · IG ✓ · FB ✓
-- martes 15/12 · 10:00 · Post `2026-12-15-04-post` · IG ✓ · FB ✓
