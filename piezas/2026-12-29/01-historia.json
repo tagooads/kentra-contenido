@@ -1,0 +1,27 @@
+{
+ "layout": "lista",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "En pleno 2026",
+ "titulo": "Tu negocio **en 5 aplicaciones** distintas",
+ "items": [
+  {
+   "texto": "Ventas en una app",
+   "tipo": "x"
+  },
+  {
+   "texto": "Gastos en una libreta",
+   "tipo": "x"
+  },
+  {
+   "texto": "Cobros en el chat",
+   "tipo": "x"
+  }
+ ],
+ "cierre": "En Kentra: todo en un solo lugar.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": true
+ },
+ "tam": "grande"
+}

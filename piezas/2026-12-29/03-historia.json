@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "navy",
+ "kicker": "Encuesta",
+ "titulo": "¿Qué número **miras primero** en tu negocio?",
+ "opciones": [
+  "Lo que vendí",
+  "Lo que gasté",
+  "Lo que me queda"
+ ],
+ "nota": "Mide en 2 minutos cómo están tus cuentas.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

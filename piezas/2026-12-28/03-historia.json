@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Reto",
+ "titulo": "Hoy vendiste $480.000, compraste insumos por $310.000 y pagaste $60.000 de domicilios. **¿Cuánto cerraste de verdad?**",
+ "opciones": [
+  {
+   "texto": "$480.000"
+  },
+  {
+   "texto": "$110.000",
+   "ok": true
+  },
+  {
+   "texto": "$170.000"
+  }
+ ],
+ "nota": "$480.000 − $310.000 − $60.000 = $110.000.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

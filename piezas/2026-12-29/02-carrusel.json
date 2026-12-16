@@ -1,0 +1,131 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Tu resultado del mes",
+   "titulo": "Lee tu mes **en 5 líneas**",
+   "sub": "Del dinero que entró al que de verdad es tuyo.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que vendiste",
+   "texto": "Todo lo que entró por ventas en el mes.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas del mes",
+      "$6.000.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Lo que costó producirlo",
+   "texto": "Materiales, mercancía y empaques de lo que vendiste.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "$6.000.000"
+     ],
+     [
+      "Costo de lo vendido",
+      "−$3.300.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Lo que sobra de las ventas",
+   "texto": "Esto paga todo lo demás.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas menos costo",
+      "$2.700.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Lo que cuesta tener abierto",
+   "texto": "Arriendo, servicios y ayuda, vendas o no.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Sobra de ventas",
+      "$2.700.000"
+     ],
+     [
+      "Gastos fijos",
+      "−$1.500.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "Lo que de verdad te queda",
+   "texto": "Ese es tu resultado. Lo demás es ruido.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Resultado del mes",
+      "$1.200.000"
+     ],
+     [
+      "De cada $100 vendidos",
+      "$20"
+     ]
+    ]
+   },
+   "cierre": "Tu resultado es el **20 %** de lo que vendes."
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "El resultado del mes, **a la vista**",
+   "sub": "Ingresos, gastos y margen sin armar nada a mano.",
+   "captura": "movil-resultados-dic.png",
+   "recorte": "90px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Tu mes,\nen un vistazo.",
+   "items": [
+    "Ingresos y gastos",
+    "Margen del mes",
+    "Resultado final"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "layout": "tweet",
+ "formato": "post",
+ "tema": "noche",
+ "texto": "Comprar en $100 y vender en $150 **no es ganar 50 %**.",
+ "pie": "Ganas $50 sobre $150: es el 33 % de lo que cobras, y todavía faltan tus gastos.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

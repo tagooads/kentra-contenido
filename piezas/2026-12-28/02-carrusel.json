@@ -1,0 +1,165 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "navy",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "navy",
+   "kicker": "Tres canales",
+   "titulo": "Vendes lo mismo por $100.000. **Cuánto te queda cambia.**",
+   "sub": "Tienda propia, plataforma de ventas y mayoreo, con las mismas cifras.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "En tu tienda",
+   "texto": "Cobras el precio completo y no pagas comisión.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Precio",
+      "$100.000"
+     ],
+     [
+      "Costo y empaque",
+      "−$63.000",
+      "rojo"
+     ],
+     [
+      "Te quedan",
+      "$37.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "En una plataforma de ventas",
+   "texto": "Comisión del 15 % y un envío que absorbes de $10.000.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Precio",
+      "$100.000"
+     ],
+     [
+      "Comisión y envío",
+      "−$25.000",
+      "rojo"
+     ],
+     [
+      "Costo y empaque",
+      "−$63.000",
+      "rojo"
+     ],
+     [
+      "Te quedan",
+      "$12.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Al mayoreo",
+   "texto": "Das $15.000 de descuento por docena, pero sin comisión ni envío.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Precio",
+      "$85.000"
+     ],
+     [
+      "Costo y empaque",
+      "−$63.000",
+      "rojo"
+     ],
+     [
+      "Te quedan",
+      "$22.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Lado a lado",
+   "texto": "El mismo producto, tres resultados distintos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Tienda",
+      "$37.000"
+     ],
+     [
+      "Mayoreo",
+      "$22.000"
+     ],
+     [
+      "Plataforma",
+      "$12.000",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Lo que debes mirar",
+   "texto": "No dónde vendes más, sino dónde te queda más por cada venta.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Vendiste más en la plataforma",
+      "10 ventas"
+     ],
+     [
+      "Pero te quedó",
+      "$120.000"
+     ],
+     [
+      "Cinco ventas en tu tienda",
+      "$185.000"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Lo que **de verdad te queda**",
+   "sub": "Saldo, por cobrar, por pagar y proyectado en una pantalla.",
+   "captura": "movil-analisis-dic.png",
+   "recorte": "560px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cada canal,\ncon su cuenta.",
+   "items": [
+    "Ventas por canal",
+    "Gastos anotados",
+    "Lo que queda"
+   ],
+   "mascota": "app",
+   "tam": "media",
+   "cta": {
+    "texto": "kentra.pro",
+    "boton": true
+   }
+  }
+ ]
+}

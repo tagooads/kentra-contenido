@@ -1,0 +1,17 @@
+{
+ "layout": "tip",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Cada noche",
+ "titulo": "3 números **para cerrar el día**",
+ "items": [
+  "Cuánto entró hoy",
+  "Cuánto salió hoy",
+  "Cuánto quedó"
+ ],
+ "cierre": "Dos minutos al día valen más que una tarde de domingo.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Entre dueños",
+ "titulo": "Por fuera, el negocio va bien. **Por dentro, no sé cuánto me queda.**",
+ "sub": "Lo dice casi todo dueño en voz baja. Con 3 números se acaba.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

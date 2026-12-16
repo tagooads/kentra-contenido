@@ -1,0 +1,14 @@
+{
+ "layout": "meme",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Antes de surtir",
+ "arriba": "Yo, antes de ir a surtir con la billetera llena:",
+ "abajo": "Yo, al volver, sin anotar cuánto gasté:",
+ "figura": "app",
+ "globo": "¿Cuánto fue?",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}

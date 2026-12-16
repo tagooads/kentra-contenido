@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Mito o realidad",
+ "mito": "«Si vendo todos los días, estoy ganando.»",
+ "realidad": "Puedes vender cada día y perder cada mes. Lo que cuenta es lo que queda después de costos y gastos.",
+ "nota": "Vender es el primer número. Ganar es el último.",
+ "cta": {
+  "texto": "kentra.pro",
+  "boton": false
+ }
+}
