@@ -1,23 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 57 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 56 piezas agendadas.
 
 
 ## Miércoles 16/12
-
-**10:00 — Post** · verticales · `2026-12-16-04-post`
-
-<img src="piezas/2026-12-16/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Dos pedidos de Navidad para la misma pastelería. ¿Cuál escogerías?
-A: 40 tortas a $120.000, te queda el 30 %: $1.440.000.
-B: 15 tortas por encargo a $180.000, te queda el 55 %: $1.485.000.
-El B deja más y con 25 tortas menos. Mirar cuánto te queda por pedido cambia lo que aceptas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pastelería #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-16-02-carrusel`
 
@@ -575,9 +561,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- miércoles 16/12 · 10:00 · Post `2026-12-16-04-post` · IG ✓ · FB ✓
 - miércoles 16/12 · 08:00 · Historia `2026-12-16-01-historia` · IG ✓ · FB ✓
 - martes 15/12 · 19:00 · Historia `2026-12-15-03-historia` · IG ✓ · FB ✓
 - martes 15/12 · 18:00 · Post `2026-12-15-05-post` · IG ✓ · FB ✓
 - martes 15/12 · 12:00 · Carrusel `2026-12-15-02-carrusel` · IG ✓ · FB ✓
 - martes 15/12 · 10:00 · Post `2026-12-15-04-post` · IG ✓ · FB ✓
-- martes 15/12 · 08:00 · Historia `2026-12-15-01-historia` · IG ✓ · FB ✓
