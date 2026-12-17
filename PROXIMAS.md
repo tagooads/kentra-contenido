@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 51 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 50 piezas agendadas.
 
 
 ## Jueves 17/12
-
-**12:00 — Carrusel** · educacion · `2026-12-17-02-carrusel`
-
-<img src="piezas/2026-12-17/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-17/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Lo que sobró en bodega también es dinero.
-En el ejemplo: $2.400.000 en adornos, luces y cajas quietos. Si en enero pides prestado al 2 % mensual para cubrir ese hueco, en 3 meses pagas $144.000 de intereses.
-Desliza: cómo contarlo, separarlo en tres grupos y cuándo liquidar. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Inventario #NegocioPropio
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-17-05-post`
 
@@ -511,9 +498,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- jueves 17/12 · 12:00 · Carrusel `2026-12-17-02-carrusel` · IG ✓ · FB ✓
 - jueves 17/12 · 10:00 · Post `2026-12-17-04-post` · IG ✓ · FB ✓
 - jueves 17/12 · 08:00 · Historia `2026-12-17-01-historia` · IG ✓ · FB ✓
 - miércoles 16/12 · 19:00 · Historia `2026-12-16-03-historia` · IG ✓ · FB ✓
 - miércoles 16/12 · 18:00 · Post `2026-12-16-05-post` · IG ✓ · FB ✓
 - miércoles 16/12 · 12:00 · Carrusel `2026-12-16-02-carrusel` · IG ✓ · FB ✓
-- miércoles 16/12 · 10:00 · Post `2026-12-16-04-post` · IG ✓ · FB ✓
