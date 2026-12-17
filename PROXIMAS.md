@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 50 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 49 piezas agendadas.
 
 
 ## Jueves 17/12
-
-**18:00 — Post** · ganancia-real · `2026-12-17-05-post`
-
-<img src="piezas/2026-12-17/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Lo que cobraste de impuesto en diciembre ya tiene dueño.
-Si vendiste $8.000.000 con IVA del 19 %, $1.277.000 no son ganancia: hay que pagarlos. Sepáralos hoy en una cuenta aparte y que enero no te encuentre sin ellos.
-Con Kentra ves lo que entra, lo que sale y lo que de verdad es tuyo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **19:00 — Historia** · funcionalidades · `2026-12-17-03-historia`
 
@@ -498,9 +485,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- jueves 17/12 · 18:00 · Post `2026-12-17-05-post` · IG ✓ · FB ✓
 - jueves 17/12 · 12:00 · Carrusel `2026-12-17-02-carrusel` · IG ✓ · FB ✓
 - jueves 17/12 · 10:00 · Post `2026-12-17-04-post` · IG ✓ · FB ✓
 - jueves 17/12 · 08:00 · Historia `2026-12-17-01-historia` · IG ✓ · FB ✓
 - miércoles 16/12 · 19:00 · Historia `2026-12-16-03-historia` · IG ✓ · FB ✓
 - miércoles 16/12 · 18:00 · Post `2026-12-16-05-post` · IG ✓ · FB ✓
-- miércoles 16/12 · 12:00 · Carrusel `2026-12-16-02-carrusel` · IG ✓ · FB ✓
