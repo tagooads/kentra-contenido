@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 52 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 51 piezas agendadas.
 
 
 ## Jueves 17/12
-
-**10:00 — Post** · verticales · `2026-12-17-04-post`
-
-<img src="piezas/2026-12-17/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Ferretería en diciembre: vendiste $3.600.000 en luces.
-De ahí salen la mercancía ($2.232.000), el flete y las bolsas ($216.000) y el datáfono ($140.000). Te quedan $1.012.000: el 28 %.
-De cada $100.000 en luces, $28.000 son tuyos. Saber ese número te dice cuánto surtir para enero. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Ferretería #Pymes
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-17-02-carrusel`
 
@@ -524,9 +511,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- jueves 17/12 · 10:00 · Post `2026-12-17-04-post` · IG ✓ · FB ✓
 - jueves 17/12 · 08:00 · Historia `2026-12-17-01-historia` · IG ✓ · FB ✓
 - miércoles 16/12 · 19:00 · Historia `2026-12-16-03-historia` · IG ✓ · FB ✓
 - miércoles 16/12 · 18:00 · Post `2026-12-16-05-post` · IG ✓ · FB ✓
 - miércoles 16/12 · 12:00 · Carrusel `2026-12-16-02-carrusel` · IG ✓ · FB ✓
 - miércoles 16/12 · 10:00 · Post `2026-12-16-04-post` · IG ✓ · FB ✓
-- miércoles 16/12 · 08:00 · Historia `2026-12-16-01-historia` · IG ✓ · FB ✓
