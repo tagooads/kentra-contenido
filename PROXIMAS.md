@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 45 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 51 piezas agendadas.
 
 
 ## Viernes 18/12
@@ -341,6 +341,19 @@ Empieza con lo de esta semana. 👉 [link de la bio en Instagram / link con UTM 
 
 </details>
 
+**12:00 — Carrusel** · funcionalidades · `2026-12-25-02-carrusel`
+
+<img src="piezas/2026-12-25/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Cinco cosas que hace Pro por ti.
+Importación de extractos (CSV o Excel) y facturas con IA, reglas automáticas de categorías, créditos y cuotas, inventario y hasta 2 negocios con sus propias cuentas. KentrAI está incluido.
+Kentra Pro: US$20/mes, sin permanencia. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
 **18:00 — Post** · verticales · `2026-12-25-05-post`
 
 <img src="piezas/2026-12-25/05-post.jpg" width="220">
@@ -428,6 +441,19 @@ Empiezas 2027 con tus números ordenados. 👉 [link de la bio en Instagram / li
 
 </details>
 
+**12:00 — Carrusel** · educacion · `2026-12-27-02-carrusel`
+
+<img src="piezas/2026-12-27/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Ninguno parece grande.
+Domicilios que absorbes ($300.000), empaques ($180.000), recargas ($60.000), café y almuerzo de la caja ($312.000) y apps sin usar ($48.000): juntos, $900.000 al mes.
+En Kentra cada gasto va a su categoría y ves cuánto suma cada una. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #GastosHormiga
+
+</details>
+
 **18:00 — Post** · educacion · `2026-12-27-05-post`
 
 <img src="piezas/2026-12-27/05-post.jpg" width="220">
@@ -444,6 +470,43 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 **19:00 — Historia** · funcionalidades · `2026-12-27-03-historia`
 
 <img src="piezas/2026-12-27/03-historia.jpg" width="160">
+
+
+## Lunes 28/12
+
+**08:00 — Historia** · ganancia-real · `2026-12-28-01-historia`
+
+<img src="piezas/2026-12-28/01-historia.jpg" width="160">
+
+**10:00 — Post** · educacion · `2026-12-28-04-post`
+
+<img src="piezas/2026-12-28/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Ganas $50, pero sobre lo que cobras es el 33 %.
+La cuenta: compraste en $100 y vendiste en $150. Tu margen es $50 ÷ $150 = 33 %, y de ahí todavía salen arriendo, empaques y domicilios.
+Saber tu margen real es la mitad de ponerle bien el precio. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Precios
+
+</details>
+
+**18:00 — Post** · objeciones · `2026-12-28-05-post`
+
+<img src="piezas/2026-12-28/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Vender cada día no es lo mismo que ganar.
+Un negocio puede tener caja movida todos los días y terminar el mes sin nada, porque el arriendo, los costos y los retiros se llevan lo que entró.
+Mira el número del final, no solo el del principio. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
+**19:00 — Historia** · ganancia-real · `2026-12-28-03-historia`
+
+<img src="piezas/2026-12-28/03-historia.jpg" width="160">
 
 
 ## Últimas publicadas

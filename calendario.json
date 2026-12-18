@@ -14021,6 +14021,42 @@
       "qa_ticket": "43731c77-7cda-4c6e-99b4-31d80d2e4498"
     },
     {
+      "id": "2026-12-25-02-carrusel",
+      "fecha": "2026-12-25T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-25/02-carrusel-1.jpg",
+        "piezas/2026-12-25/02-carrusel-2.jpg",
+        "piezas/2026-12-25/02-carrusel-3.jpg",
+        "piezas/2026-12-25/02-carrusel-4.jpg",
+        "piezas/2026-12-25/02-carrusel-5.jpg",
+        "piezas/2026-12-25/02-carrusel-6.jpg",
+        "piezas/2026-12-25/02-carrusel-7.jpg",
+        "piezas/2026-12-25/02-carrusel-8.jpg"
+      ],
+      "caption": "Cinco cosas que hace Pro por ti.\nImportación de extractos (CSV o Excel) y facturas con IA, reglas automáticas de categorías, créditos y cuotas, inventario y hasta 2 negocios con sus propias cuentas. KentrAI está incluido.\nKentra Pro: US$20/mes, sin permanencia. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "funcionalidades",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-25",
+      "archivo": "02-carrusel",
+      "version": 3,
+      "formato": "100 % Kentra: lo que trae Pro",
+      "gancho": "Lo que trae Kentra Pro, en 5 slides",
+      "primera_linea": "Cinco cosas que hace Pro por ti.",
+      "estilo": "carrusel: portada navy sin visual + valor claro/navy con viñetas + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "Alegra, «Alegra Bot: tu asistente digital con IA»",
+        "url": "https://www.facebook.com/ads/library/?id=1134414779350389",
+        "que_tomo": "presentar las funciones con IA una por una, con beneficio concreto"
+      },
+      "qa_ticket": "4c80fb13-69df-4361-9c11-5ed700d115a5"
+    },
+    {
       "id": "2026-12-25-05-post",
       "fecha": "2026-12-25T18:00:00-05:00",
       "tipo": "post",
@@ -14289,6 +14325,42 @@
       "qa_ticket": "8e845689-2db2-4b44-a3c2-8ab1ab0840ba"
     },
     {
+      "id": "2026-12-27-02-carrusel",
+      "fecha": "2026-12-27T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-27/02-carrusel-1.jpg",
+        "piezas/2026-12-27/02-carrusel-2.jpg",
+        "piezas/2026-12-27/02-carrusel-3.jpg",
+        "piezas/2026-12-27/02-carrusel-4.jpg",
+        "piezas/2026-12-27/02-carrusel-5.jpg",
+        "piezas/2026-12-27/02-carrusel-6.jpg",
+        "piezas/2026-12-27/02-carrusel-7.jpg",
+        "piezas/2026-12-27/02-carrusel-8.jpg"
+      ],
+      "caption": "Ninguno parece grande.\nDomicilios que absorbes ($300.000), empaques ($180.000), recargas ($60.000), café y almuerzo de la caja ($312.000) y apps sin usar ($48.000): juntos, $900.000 al mes.\nEn Kentra cada gasto va a su categoría y ves cuánto suma cada una. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #GastosHormiga",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-27",
+      "archivo": "02-carrusel",
+      "version": 3,
+      "formato": "gastos hormiga del negocio",
+      "gancho": "5 gastos hormiga que se comen tu ganancia",
+      "primera_linea": "Ninguno parece grande.",
+      "estilo": "carrusel: portada verde oscuro sin visual + valor claro/verde oscuro + lista verde oscuro + mascota verde",
+      "modela": {
+        "referencia": "Alegra, «Reportes de ventas claros y simples»",
+        "url": "https://www.facebook.com/ads/library/?id=1710037877202142",
+        "que_tomo": "ver el gasto por categoría con claridad, aplicado a los gastos pequeños"
+      },
+      "qa_ticket": "82cd886c-be4e-4ea9-8c1e-d8c18a96eb0a"
+    },
+    {
       "id": "2026-12-27-05-post",
       "fecha": "2026-12-27T18:00:00-05:00",
       "tipo": "post",
@@ -14345,6 +14417,122 @@
         "que_tomo": "invitar a volver a mirar la cuenta, con el resultado del mes a la vista"
       },
       "qa_ticket": "150325e4-e3fe-4bc0-94ff-776b1d3cfed8"
+    },
+    {
+      "id": "2026-12-28-01-historia",
+      "fecha": "2026-12-28T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-28/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-28",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "confesión del dueño",
+      "gancho": "Por fuera, el negocio va bien. Por dentro, no sé cuánto me queda.",
+      "primera_linea": "Por fuera, el negocio va bien.",
+      "estilo": "pregunta, noche, frase enorme con respuesta corta",
+      "modela": {
+        "referencia": "@pablovallarinoar en TikTok, «Te voy a contar algo que los dueños no decimos en voz alta» (44,5x su mediana)",
+        "url": "https://www.tiktok.com/@pablovallarinoar/video/7718180382981590292",
+        "que_tomo": "la confesión del dueño que identifica en el primer segundo"
+      },
+      "qa_ticket": "38970aaa-b13d-4a90-b157-cf8c264e691a"
+    },
+    {
+      "id": "2026-12-28-04-post",
+      "fecha": "2026-12-28T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-28/04-post.jpg"
+      ],
+      "caption": "Ganas $50, pero sobre lo que cobras es el 33 %.\nLa cuenta: compraste en $100 y vendiste en $150. Tu margen es $50 ÷ $150 = 33 %, y de ahí todavía salen arriendo, empaques y domicilios.\nSaber tu margen real es la mitad de ponerle bien el precio. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+      "pilar": "educacion",
+      "layout": "tweet",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-28",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "regla contraintuitiva de precio",
+      "gancho": "Comprar en $100 y vender en $150 no es ganar 50 %",
+      "primera_linea": "Ganas $50, pero sobre lo que cobras es el 33 %.",
+      "estilo": "tweet, noche, tarjeta de publicación con frase fuerte",
+      "modela": {
+        "referencia": "@kevinsalazarmkt en TikTok, «¿Y si subir tus precios un 10 % fuera la mejor decisión?» (512x su mediana)",
+        "url": "https://www.tiktok.com/@kevinsalazarmkt/video/7714728321052904725",
+        "que_tomo": "la regla de precios que contradice lo que se cree, en una línea"
+      },
+      "qa_ticket": "851abf1b-7643-47d3-91a8-0c105f684d8f"
+    },
+    {
+      "id": "2026-12-28-05-post",
+      "fecha": "2026-12-28T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-28/05-post.jpg"
+      ],
+      "caption": "Vender cada día no es lo mismo que ganar.\nUn negocio puede tener caja movida todos los días y terminar el mes sin nada, porque el arriendo, los costos y los retiros se llevan lo que entró.\nMira el número del final, no solo el del principio. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "objeciones",
+      "layout": "mito",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-28",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "mito vs realidad",
+      "gancho": "Si vendo todos los días, estoy ganando",
+      "primera_linea": "Vender cada día no es lo mismo que ganar.",
+      "estilo": "mito, claro, dos bloques mito y realidad",
+      "modela": {
+        "referencia": "@negocioyemprendimientos en TikTok, «El negocio del gimnasio es que la gente pague y no vaya» (401x su mediana)",
+        "url": "https://www.tiktok.com/@negocioyemprendimientos/video/7717378071833103623",
+        "que_tomo": "la frase que contradice cómo se cree que gana un negocio"
+      },
+      "qa_ticket": "f7df9895-2ace-4716-bd25-f4b05dca1bcb"
+    },
+    {
+      "id": "2026-12-28-03-historia",
+      "fecha": "2026-12-28T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-28/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "reto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-28",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "reto de cuánto cerraste hoy",
+      "gancho": "¿Cuánto cerraste de verdad hoy?",
+      "primera_linea": "Hoy vendiste $480.000",
+      "estilo": "reto, claro, pregunta con opciones A/B/C",
+      "modela": {
+        "referencia": "@sabrinalugo.impulsa en TikTok, «Le digo a mi pareja cuánto cerré el día de hoy» (98,9x su mediana)",
+        "url": "https://www.tiktok.com/@sabrinalugo.impulsa/video/7717518054225087757",
+        "que_tomo": "decir en voz alta la cuenta del día con la cifra final"
+      },
+      "qa_ticket": "e077a7c2-007e-486b-9e1e-a659e1f3483e"
     }
   ]
 }
