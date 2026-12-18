@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 51 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 50 piezas agendadas.
 
 
 ## Viernes 18/12
-
-**18:00 — Post** · funcionalidades · `2026-12-18-05-post`
-
-<img src="piezas/2026-12-18/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Mientras atiendes, Kentra sigue trabajando.
-Te avisa las deudas por vencer y las cuotas del crédito, registra sola en movimientos la cuenta que marcas como cobrada y responde tus dudas de números con KentrAI.
-Tú vendes; la cuenta se lleva sola. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **19:00 — Historia** · ganancia-real · `2026-12-18-03-historia`
 
@@ -511,9 +498,9 @@ Mira el número del final, no solo el del principio. 👉 [link de la bio en Ins
 
 ## Últimas publicadas
 
+- viernes 18/12 · 18:00 · Post `2026-12-18-05-post` · IG ✓ · FB ✓
 - viernes 18/12 · 12:00 · Carrusel `2026-12-18-02-carrusel` · IG ✓ · FB ✓
 - viernes 18/12 · 10:00 · Post `2026-12-18-04-post` · IG ✓ · FB ✓
 - viernes 18/12 · 08:00 · Historia `2026-12-18-01-historia` · IG ✓ · FB ✓
 - jueves 17/12 · 19:00 · Historia `2026-12-17-03-historia` · IG ✓ · FB ✓
 - jueves 17/12 · 18:00 · Post `2026-12-17-05-post` · IG ✓ · FB ✓
-- jueves 17/12 · 12:00 · Carrusel `2026-12-17-02-carrusel` · IG ✓ · FB ✓
