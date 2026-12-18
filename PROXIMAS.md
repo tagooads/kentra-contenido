@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 46 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 45 piezas agendadas.
 
 
 ## Viernes 18/12
-
-**12:00 — Carrusel** · ganancia-real · `2026-12-18-02-carrusel`
-
-<img src="piezas/2026-12-18/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-18/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Te piden algo para mañana. ¿Cuánto cobras?
-En el ejemplo: materiales y empaque $68.000, 3 horas extra $36.000 y domicilio urgente $15.000. Costo: $119.000. Con 35 % de margen y 10 % de recargo por urgencia, el precio es $173.000.
-Desliza y guárdalo para el próximo pedido urgente. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Emprender
-
-</details>
 
 **18:00 — Post** · funcionalidades · `2026-12-18-05-post`
 
@@ -461,9 +448,9 @@ En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link
 
 ## Últimas publicadas
 
+- viernes 18/12 · 12:00 · Carrusel `2026-12-18-02-carrusel` · IG ✓ · FB ✓
 - viernes 18/12 · 10:00 · Post `2026-12-18-04-post` · IG ✓ · FB ✓
 - viernes 18/12 · 08:00 · Historia `2026-12-18-01-historia` · IG ✓ · FB ✓
 - jueves 17/12 · 19:00 · Historia `2026-12-17-03-historia` · IG ✓ · FB ✓
 - jueves 17/12 · 18:00 · Post `2026-12-17-05-post` · IG ✓ · FB ✓
 - jueves 17/12 · 12:00 · Carrusel `2026-12-17-02-carrusel` · IG ✓ · FB ✓
-- jueves 17/12 · 10:00 · Post `2026-12-17-04-post` · IG ✓ · FB ✓
