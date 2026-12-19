@@ -377,145 +377,15 @@
       "reserva": true
     },
     {
-      "id": "2026-12-28-02-carrusel",
-      "fecha": "2026-12-28T12:00:00-05:00",
-      "tipo": "carrusel",
-      "imagenes": [
-        "piezas/2026-12-28/02-carrusel-1.jpg",
-        "piezas/2026-12-28/02-carrusel-2.jpg",
-        "piezas/2026-12-28/02-carrusel-3.jpg",
-        "piezas/2026-12-28/02-carrusel-4.jpg",
-        "piezas/2026-12-28/02-carrusel-5.jpg",
-        "piezas/2026-12-28/02-carrusel-6.jpg",
-        "piezas/2026-12-28/02-carrusel-7.jpg",
-        "piezas/2026-12-28/02-carrusel-8.jpg"
-      ],
-      "caption": "Vendes lo mismo por $100.000.\nTienda propia: te quedan $37.000. Mayoreo: $22.000. Plataforma de ventas, con comisión y envío: $12.000. Mismo producto, tres resultados.\nEn Kentra anotas cada venta y cada gasto y ves lo que de verdad te queda. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline",
-      "pilar": "educacion",
-      "layout": "carrusel",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-28",
-      "archivo": "02-carrusel",
-      "version": 2,
-      "formato": "comparativa por canal con cifras",
-      "gancho": "Vendes lo mismo por $100.000. Cuánto te queda cambia.",
-      "primera_linea": "Vendes lo mismo por $100.000.",
-      "estilo": "carrusel: portada navy sin visual + valor claro/navy alternado + captura marfil + mascota verde",
-      "modela": {
-        "referencia": "Bind México, «Al mayoreo ganas $1,500 / En Mercado Libre pierdes $225»",
-        "url": "https://www.facebook.com/ads/library/?id=1484145203933764",
-        "que_tomo": "la comparativa por canal con la ganancia real de cada uno, con cifras propias"
-      },
-      "qa_ticket": "1025cb5e-383f-4c22-a34f-13037a6f1816"
-    },
-    {
-      "id": "2026-12-29-01-historia",
-      "fecha": "2026-12-29T08:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-12-29/01-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "funcionalidades",
-      "layout": "lista",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-29",
-      "archivo": "01-historia",
-      "version": 1,
-      "formato": "lista de dispersión con ✕",
-      "gancho": "Tu negocio en 5 aplicaciones distintas",
-      "primera_linea": "Tu negocio en 5 aplicaciones distintas",
-      "estilo": "lista, verde, tres señales con ✕ y cierre",
-      "modela": {
-        "referencia": "@negociosconval en TikTok, «¿Cómo puede ser que en 2026 sigan manejando el negocio entre 5 aplicaciones?» (204x su mediana)",
-        "url": "https://www.tiktok.com/@negociosconval/video/7716351432525483284",
-        "que_tomo": "nombrar el dolor de la dispersión en el primer segundo"
-      },
-      "qa_ticket": "e558343c-96f3-4411-ab23-75ff2aef561a"
-    },
-    {
-      "id": "2026-12-29-02-carrusel",
-      "fecha": "2026-12-29T12:00:00-05:00",
-      "tipo": "carrusel",
-      "imagenes": [
-        "piezas/2026-12-29/02-carrusel-1.jpg",
-        "piezas/2026-12-29/02-carrusel-2.jpg",
-        "piezas/2026-12-29/02-carrusel-3.jpg",
-        "piezas/2026-12-29/02-carrusel-4.jpg",
-        "piezas/2026-12-29/02-carrusel-5.jpg",
-        "piezas/2026-12-29/02-carrusel-6.jpg",
-        "piezas/2026-12-29/02-carrusel-7.jpg",
-        "piezas/2026-12-29/02-carrusel-8.jpg"
-      ],
-      "caption": "Lee tu mes en 5 líneas.\nVendiste $6.000.000, producirlo costó $3.300.000 y tener abierto otros $1.500.000. Te quedaron $1.200.000: el 20 % de lo que vendes.\nKentra arma ese resultado solo con lo que anotas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
-      "pilar": "educacion",
-      "layout": "carrusel",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-29",
-      "archivo": "02-carrusel",
-      "version": 1,
-      "formato": "tutorial en pizarra: leer el resultado del mes",
-      "gancho": "Lee tu mes en 5 líneas",
-      "primera_linea": "Lee tu mes en 5 líneas.",
-      "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + captura marfil + mascota verde",
-      "modela": {
-        "referencia": "@raquintetips en Instagram, «La importancia de saber leer el estado de resultados» (132x su mediana)",
-        "url": "https://www.instagram.com/reel/DgS_AXjsaey",
-        "que_tomo": "el ejemplo paso a paso de ingreso, costo y utilidad, sin jerga"
-      },
-      "qa_ticket": "c5fff21b-381a-434d-93e1-d403b942b343"
-    },
-    {
-      "id": "2026-12-29-03-historia",
-      "fecha": "2026-12-29T19:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-12-29/03-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "ganancia-real",
-      "layout": "encuesta",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-29",
-      "archivo": "03-historia",
-      "version": 1,
-      "formato": "encuesta de hábito",
-      "gancho": "¿Qué número miras primero en tu negocio?",
-      "primera_linea": "¿Qué número miras primero",
-      "estilo": "encuesta, navy, tres opciones",
-      "modela": {
-        "referencia": "@sabrinalugo.impulsa en TikTok, pregunta por el número del día",
-        "url": "https://www.tiktok.com/@sabrinalugo.impulsa/video/7717518054225087757",
-        "que_tomo": "preguntar por el número que cada dueño mira primero"
-      },
-      "qa_ticket": "07a796ca-1050-4f2a-b2bc-a52ff105b6e2"
-    },
-    {
       "id": "2026-12-29-04-post",
       "fecha": "2026-12-29T10:00:00-05:00",
       "tipo": "post",
       "imagenes": [
         "piezas/2026-12-29/04-post.jpg"
       ],
-      "caption": "Antes de apagar la luz del negocio, tres números.\nCuánto entró, cuánto salió y cuánto quedó. Anotarlos cada noche toma dos minutos y evita enterarte del mes completo cuando ya no hay nada que corregir.\nEmpieza esta noche. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "caption": "¿Te alcanza la caja para el 5 de enero?\nSuma lo que vas a pagar (arriendo y luz, sueldos y proveedores) y réstalo a lo que tienes hoy. Si falta, cobra primero lo que te deben de diciembre.\nHaz la cuenta antes de que llegue la fecha. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
       "pilar": "educacion",
-      "layout": "tip",
+      "layout": "mascota",
       "destinos": [
         "instagram",
         "facebook"
@@ -523,15 +393,15 @@
       "qa": "pendiente",
       "carpeta": "2026-12-29",
       "archivo": "04-post",
-      "version": 1,
-      "formato": "tip numerado",
-      "gancho": "3 números para cerrar el día",
-      "primera_linea": "Antes de apagar la luz del negocio, tres números.",
-      "estilo": "tip, claro, pasos numerados (post)",
+      "version": 2,
+      "formato": "pregunta de caja con tres pagos",
+      "gancho": "¿Te alcanza la caja para el 5 de enero?",
+      "primera_linea": "¿Te alcanza la caja para el 5 de enero?",
+      "estilo": "mascota, verde, mascota con la app y lista de tres pagos",
       "modela": {
-        "referencia": "@sabrinalugo.impulsa en TikTok, «Le digo a mi pareja cuánto cerré el día de hoy»",
-        "url": "https://www.tiktok.com/@sabrinalugo.impulsa/video/7717518054225087757",
-        "que_tomo": "la cuenta del día dicha con la cifra final"
+        "referencia": "@elmedicodetusfinanzas en TikTok, «La quiebra de Yirleys Reales: 3 errores que no debes cometer» (128x su mediana)",
+        "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+        "que_tomo": "convertir un caso de quiebra en una revisión de caja con tres partidas antes de que se acabe el dinero"
       },
       "qa_ticket": "934ebd66-471b-464e-90e5-f93ce80668ef"
     },
@@ -544,7 +414,7 @@
       ],
       "caption": "La billetera va y viene; la cuenta, no.\nSurtir es de las compras más grandes del mes, y es la que más se queda sin anotar. Sin ese número no sabes cuánto costó de verdad lo que vendes.\nAnota la compra el mismo día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
       "pilar": "ganancia-real",
-      "layout": "meme",
+      "layout": "meme2",
       "destinos": [
         "instagram",
         "facebook"
@@ -552,11 +422,11 @@
       "qa": "pendiente",
       "carpeta": "2026-12-29",
       "archivo": "05-post",
-      "version": 1,
+      "version": 2,
       "formato": "meme de identificación",
       "gancho": "Yo, antes de ir a surtir con la billetera llena",
       "primera_linea": "La billetera va y viene; la cuenta, no.",
-      "estilo": "meme, marfil, dos escenas con la mascota",
+      "estilo": "meme de dos escenas, marfil, mascota con billetera arriba y confundida con la bolsa abajo",
       "modela": {
         "referencia": "@arte.boutique en TikTok, «Todos los emprendedores antes de irse a surtir» (515x su mediana)",
         "url": "https://www.tiktok.com/@arte.boutique/video/7716622486351236404",

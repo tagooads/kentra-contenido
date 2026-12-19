@@ -14489,6 +14489,42 @@
       "qa_ticket": "851abf1b-7643-47d3-91a8-0c105f684d8f"
     },
     {
+      "id": "2026-12-28-02-carrusel",
+      "fecha": "2026-12-28T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-28/02-carrusel-1.jpg",
+        "piezas/2026-12-28/02-carrusel-2.jpg",
+        "piezas/2026-12-28/02-carrusel-3.jpg",
+        "piezas/2026-12-28/02-carrusel-4.jpg",
+        "piezas/2026-12-28/02-carrusel-5.jpg",
+        "piezas/2026-12-28/02-carrusel-6.jpg",
+        "piezas/2026-12-28/02-carrusel-7.jpg",
+        "piezas/2026-12-28/02-carrusel-8.jpg"
+      ],
+      "caption": "Vendes lo mismo por $100.000.\nTienda propia: te quedan $37.000. Mayoreo: $22.000. Plataforma de ventas, con comisión y envío: $12.000. Mismo producto, tres resultados.\nEn Kentra anotas cada venta y cada gasto y ves lo que de verdad te queda. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-28",
+      "archivo": "02-carrusel",
+      "version": 2,
+      "formato": "comparativa por canal con cifras",
+      "gancho": "Vendes lo mismo por $100.000. Cuánto te queda cambia.",
+      "primera_linea": "Vendes lo mismo por $100.000.",
+      "estilo": "carrusel: portada navy sin visual + valor claro/navy alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "Bind México, «Al mayoreo ganas $1,500 / En Mercado Libre pierdes $225»",
+        "url": "https://www.facebook.com/ads/library/?id=1484145203933764",
+        "que_tomo": "la comparativa por canal con la ganancia real de cada uno, con cifras propias"
+      },
+      "qa_ticket": "1025cb5e-383f-4c22-a34f-13037a6f1816"
+    },
+    {
       "id": "2026-12-28-05-post",
       "fecha": "2026-12-28T18:00:00-05:00",
       "tipo": "post",
@@ -14545,6 +14581,100 @@
         "que_tomo": "decir en voz alta la cuenta del día con la cifra final"
       },
       "qa_ticket": "e077a7c2-007e-486b-9e1e-a659e1f3483e"
+    },
+    {
+      "id": "2026-12-29-01-historia",
+      "fecha": "2026-12-29T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-29/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "lista",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-29",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "lista de dispersión con ✕",
+      "gancho": "Tu negocio en 5 aplicaciones distintas",
+      "primera_linea": "Tu negocio en 5 aplicaciones distintas",
+      "estilo": "lista, verde, tres señales con ✕ y cierre",
+      "modela": {
+        "referencia": "@negociosconval en TikTok, «¿Cómo puede ser que en 2026 sigan manejando el negocio entre 5 aplicaciones?» (204x su mediana)",
+        "url": "https://www.tiktok.com/@negociosconval/video/7716351432525483284",
+        "que_tomo": "nombrar el dolor de la dispersión en el primer segundo"
+      },
+      "qa_ticket": "e558343c-96f3-4411-ab23-75ff2aef561a"
+    },
+    {
+      "id": "2026-12-29-02-carrusel",
+      "fecha": "2026-12-29T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-29/02-carrusel-1.jpg",
+        "piezas/2026-12-29/02-carrusel-2.jpg",
+        "piezas/2026-12-29/02-carrusel-3.jpg",
+        "piezas/2026-12-29/02-carrusel-4.jpg",
+        "piezas/2026-12-29/02-carrusel-5.jpg",
+        "piezas/2026-12-29/02-carrusel-6.jpg",
+        "piezas/2026-12-29/02-carrusel-7.jpg",
+        "piezas/2026-12-29/02-carrusel-8.jpg"
+      ],
+      "caption": "Lee tu mes en 5 líneas.\nVendiste $6.000.000, producirlo costó $3.300.000 y tener abierto otros $1.500.000. Te quedaron $1.200.000: el 20 % de lo que vendes.\nKentra arma ese resultado solo con lo que anotas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-29",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "tutorial en pizarra: leer el resultado del mes",
+      "gancho": "Lee tu mes en 5 líneas",
+      "primera_linea": "Lee tu mes en 5 líneas.",
+      "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "@raquintetips en Instagram, «La importancia de saber leer el estado de resultados» (132x su mediana)",
+        "url": "https://www.instagram.com/reel/DgS_AXjsaey",
+        "que_tomo": "el ejemplo paso a paso de ingreso, costo y utilidad, sin jerga"
+      },
+      "qa_ticket": "c5fff21b-381a-434d-93e1-d403b942b343"
+    },
+    {
+      "id": "2026-12-29-03-historia",
+      "fecha": "2026-12-29T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-29/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "encuesta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-29",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "encuesta de hábito",
+      "gancho": "¿Qué número miras primero en tu negocio?",
+      "primera_linea": "¿Qué número miras primero",
+      "estilo": "encuesta, navy, tres opciones",
+      "modela": {
+        "referencia": "@sabrinalugo.impulsa en TikTok, pregunta por el número del día",
+        "url": "https://www.tiktok.com/@sabrinalugo.impulsa/video/7717518054225087757",
+        "que_tomo": "preguntar por el número que cada dueño mira primero"
+      },
+      "qa_ticket": "07a796ca-1050-4f2a-b2bc-a52ff105b6e2"
     }
   ]
 }

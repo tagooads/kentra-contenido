@@ -333,6 +333,33 @@ L.meme = (p, t, hist) => `
   </div>
   ${pieFooter(t, p.cta, hist)}`;
 
+// meme2: meme de dos escenas (arriba / abajo), cada una con su texto, la mascota y un objeto dibujado.
+// Campos: kicker?, arriba{texto,globo,objeto:"billetera"|"bolsa"}, abajo{texto,globo,objeto,confuso:true}
+const objetoSvg = (o) => o === "billetera"
+  ? `<svg viewBox="0 0 200 150" style="height:100%;width:auto"><rect x="10" y="30" width="170" height="110" rx="22" fill="#1E2D4F"/><rect x="30" y="8" width="120" height="60" rx="8" fill="#47C08B" transform="rotate(-8 90 38)"/><rect x="45" y="2" width="120" height="60" rx="8" fill="#7BD8AC" transform="rotate(6 100 32)"/><rect x="120" y="70" width="80" height="50" rx="14" fill="#2C4170"/><circle cx="148" cy="95" r="9" fill="#47C08B"/></svg>`
+  : `<svg viewBox="0 0 200 200" style="height:100%;width:auto"><path d="M50 70 L150 70 L168 190 L32 190 Z" fill="#C9A06A"/><path d="M50 70 L150 70 L158 100 L42 100 Z" fill="#B58A54"/><path d="M75 70 C75 20 125 20 125 70" fill="none" stroke="#8A6636" stroke-width="10" stroke-linecap="round"/><rect x="82" y="120" width="36" height="46" rx="6" fill="#EBD9B8"/></svg>`;
+L.meme2 = (p, t, hist) => {
+  const panel = (d, fondo, borde) => `
+    <div style="flex:1;min-height:0;background:${fondo};border:6px solid ${borde};border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.14);position:relative;overflow:hidden;display:flex;align-items:stretch">
+      <div style="flex:1.05;padding:34px 20px 34px 40px;display:flex;flex-direction:column;justify-content:center;gap:22px;color:#14213D">
+        <div style="font-weight:800;font-size:${hist ? 52 : 44}px;line-height:1.15">${rich(d.texto)}</div>
+        ${d.globo ? `<div style="align-self:flex-start;background:#47C08B;color:#0F1E38;font-weight:800;font-size:${hist ? 44 : 38}px;line-height:1.2;padding:18px 28px;border-radius:26px 26px 26px 6px;box-shadow:0 14px 28px rgba(0,0,0,.2)">${rich(d.globo)}</div>` : ""}
+      </div>
+      <div style="flex:.95;position:relative;display:flex;align-items:flex-end;justify-content:center;padding:18px 10px 0 0">
+        <img src="${figuraSrc(d.figura || "app")}" style="height:96%;${d.confuso ? "transform:rotate(-9deg);transform-origin:50% 100%;" : ""}filter:drop-shadow(0 22px 28px rgba(0,0,0,.25))">
+        <div style="position:absolute;right:18px;bottom:16px;height:${d.confuso ? "34%" : "30%"}">${objetoSvg(d.objeto)}</div>
+        ${d.confuso ? `<div style="position:absolute;left:16%;top:6%;font-weight:800;font-size:96px;color:#E5484D;transform:rotate(-12deg)">?</div><div style="position:absolute;right:10%;top:14%;font-weight:800;font-size:72px;color:#E5484D;transform:rotate(10deg)">?</div>` : ""}
+      </div>
+    </div>`;
+  return `
+  ${p.kicker ? `<div class="kicker">${esc(p.kicker)}</div>` : ""}
+  <div style="flex:1;min-height:0;display:flex;flex-direction:column;gap:20px">
+    ${panel(p.arriba || {}, "#E6F6EE", "#47C08B")}
+    ${panel(p.abajo || {}, "#FDEEEE", "#E5484D")}
+  </div>
+  ${pieFooter(t, p.cta, hist)}`;
+};
+
 // chat: pantallazo de una conversación (cliente / yo)
 L.chat = (p, t, hist) => `
   ${p.kicker ? `<div class="kicker">${esc(p.kicker)}</div>` : ""}

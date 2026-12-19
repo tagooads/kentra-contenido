@@ -1,17 +1,18 @@
 {
- "layout": "tip",
- "formato": "post",
- "tema": "claro",
- "kicker": "Cada noche",
- "titulo": "3 números **para cerrar el día**",
- "items": [
-  "Cuánto entró hoy",
-  "Cuánto salió hoy",
-  "Cuánto quedó"
- ],
- "cierre": "Dos minutos al día valen más que una tarde de domingo.",
- "cta": {
-  "texto": "kentra.pro",
-  "boton": false
- }
+  "layout": "mascota",
+  "formato": "post",
+  "tema": "verde",
+  "kicker": "Antes del 5 de enero",
+  "titulo": "¿Te alcanza la caja para el **5 de enero**?",
+  "sub": "Suma lo que vas a pagar y réstalo a lo que tienes. Si falta, cobra hoy.",
+  "items": [
+    "Arriendo y luz",
+    "Sueldos y proveedores",
+    "Cobros de diciembre"
+  ],
+  "mascota": "app",
+  "cta": {
+    "texto": "kentra.pro",
+    "boton": false
+  }
 }

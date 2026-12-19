@@ -1,14 +1,23 @@
 {
- "layout": "meme",
- "formato": "post",
- "tema": "marfil",
- "kicker": "Antes de surtir",
- "arriba": "Yo, antes de ir a surtir con la billetera llena:",
- "abajo": "Yo, al volver, sin anotar cuánto gasté:",
- "figura": "app",
- "globo": "¿Cuánto fue?",
- "cta": {
-  "texto": "kentra.pro",
-  "boton": false
- }
+  "layout": "meme2",
+  "formato": "post",
+  "tema": "marfil",
+  "kicker": "Antes de surtir",
+  "arriba": {
+    "texto": "Yo, antes de ir a surtir con la billetera llena:",
+    "globo": "Hoy sí compro todo",
+    "objeto": "billetera",
+    "figura": "app"
+  },
+  "abajo": {
+    "texto": "Yo, al volver con la mercancía, sin anotar cuánto gasté:",
+    "globo": "¿Cuánto fue?",
+    "objeto": "bolsa",
+    "figura": "telefono",
+    "confuso": true
+  },
+  "cta": {
+    "texto": "kentra.pro",
+    "boton": false
+  }
 }
