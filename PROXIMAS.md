@@ -1,13 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 53 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 52 piezas agendadas.
 
 
 ## Sábado 19/12
-
-**08:00 — Historia** · ganancia-real · `2026-12-19-01-historia`
-
-<img src="piezas/2026-12-19/01-historia.jpg" width="160">
 
 **10:00 — Post** · verticales · `2026-12-19-04-post`
 
@@ -528,9 +524,9 @@ Kentra arma ese resultado solo con lo que anotas. 👉 [link de la bio en Instag
 
 ## Últimas publicadas
 
+- sábado 19/12 · 08:00 · Historia `2026-12-19-01-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 19:00 · Historia `2026-12-18-03-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 18:00 · Post `2026-12-18-05-post` · IG ✓ · FB ✓
 - viernes 18/12 · 12:00 · Carrusel `2026-12-18-02-carrusel` · IG ✓ · FB ✓
 - viernes 18/12 · 10:00 · Post `2026-12-18-04-post` · IG ✓ · FB ✓
 - viernes 18/12 · 08:00 · Historia `2026-12-18-01-historia` · IG ✓ · FB ✓
-- jueves 17/12 · 19:00 · Historia `2026-12-17-03-historia` · IG ✓ · FB ✓
