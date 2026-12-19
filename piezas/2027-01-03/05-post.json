@@ -1,33 +1,11 @@
 {
- "layout": "reparto",
+ "layout": "mito",
  "formato": "post",
- "tema": "marfil",
- "kicker": "Tienda de ropa",
- "titulo": "Un mes de $6.000.000: **¿en qué se va?**",
- "total": "$6.000.000",
- "partes": [
-  [
-   "Te queda",
-   "$1.200.000",
-   20
-  ],
-  [
-   "Mercancía",
-   "$3.000.000",
-   50
-  ],
-  [
-   "Arriendo y servicios",
-   "$1.200.000",
-   20
-  ],
-  [
-   "Publicidad",
-   "$600.000",
-   10
-  ]
- ],
- "cierre": "De $6.000.000 vendidos, $1.200.000 son tuyos.",
+ "tema": "navy",
+ "kicker": "Mito o realidad",
+ "mito": "«Si subo el precio, vendo menos y pierdo.»",
+ "realidad": "Con $14.000 de costo, 100 ventas a $20.000 dejan $600.000. 90 ventas a $22.000 dejan $720.000.",
+ "nota": "Haz la cuenta antes de decidir.",
  "cta": {
   "texto": "kentra.pro",
   "boton": false

@@ -8,7 +8,7 @@
    "tema": "blanco",
    "kicker": "Capital de trabajo",
    "titulo": "¿Cuánta plata necesita tu negocio **para respirar?**",
-   "sub": "Una cuenta en 4 pasos, con cifras de ejemplo.",
+   "sub": "Una cuenta en 5 pasos.",
    "visual": "none",
    "sinPildora": true
   },
@@ -124,10 +124,10 @@
    "layout": "captura",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "Lo que debes y lo que **te deben**",
-   "sub": "Cuentas por pagar y por cobrar en una pantalla.",
-   "captura": "movil-cuentas.png",
-   "recorte": "560px"
+   "titulo": "Tu capital, **con tus cuentas a la vista**",
+   "sub": "Saldo, por cobrar y por pagar en el análisis de Kentra.",
+   "captura": "movil-analisis.png",
+   "recorte": "0"
   },
   {
    "layout": "mascota",

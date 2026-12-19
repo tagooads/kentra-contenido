@@ -1,9 +1,13 @@
 {
- "layout": "cita",
+ "layout": "precio",
  "formato": "post",
  "tema": "claro",
- "titulo": "Un precio de $19.900 no es un truco: **es un número que se recuerda.**",
- "sub": "Pero el truco no paga el arriendo. Lo que paga es saber cuánto te queda de esos $19.900.",
+ "kicker": "Precios",
+ "titulo": "El cerebro lee $19.900 cerca de $19.000, no de $20.000",
+ "plan": "Etiqueta de precio",
+ "precio": "$19.900",
+ "periodo": " ",
+ "nota": "Lo que importa es cuánto te queda de ese precio.",
  "mascota": "none",
  "cta": {
   "texto": "kentra.pro",

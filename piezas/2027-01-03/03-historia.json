@@ -1,13 +1,11 @@
 {
- "layout": "captura",
+ "layout": "pregunta",
  "formato": "historia",
- "tema": "navy",
- "kicker": "Movimientos",
- "titulo": "Cada movimiento, **en su lugar**",
- "sub": "Ventas, pagos y transferencias, anotados.",
- "captura": "movil-movimientos-19dic.png",
- "recorte": "60px",
- "anchoCel": 800,
+ "tema": "claro",
+ "kicker": "Ventas",
+ "titulo": "¿Dónde quedó anotada tu última venta?",
+ "sub": "Si es en el chat, Kentra las junta todas en un solo lugar.",
+ "mascota": "telefono",
  "cta": {
   "texto": "kentra.pro",
   "boton": true

@@ -14618,6 +14618,35 @@
       "qa_ticket": "e558343c-96f3-4411-ab23-75ff2aef561a"
     },
     {
+      "id": "2026-12-29-04-post",
+      "fecha": "2026-12-29T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-29/04-post.jpg"
+      ],
+      "caption": "¿Te alcanza la caja para el 5 de enero?\nSuma lo que vas a pagar (arriendo y luz, sueldos y proveedores) y réstalo a lo que tienes hoy. Si falta, cobra primero lo que te deben de diciembre.\nHaz la cuenta antes de que llegue la fecha. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "pilar": "educacion",
+      "layout": "mascota",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-29",
+      "archivo": "04-post",
+      "version": 2,
+      "formato": "pregunta de caja con tres pagos",
+      "gancho": "¿Te alcanza la caja para el 5 de enero?",
+      "primera_linea": "¿Te alcanza la caja para el 5 de enero?",
+      "estilo": "mascota, verde, mascota con la app y lista de tres pagos",
+      "modela": {
+        "referencia": "@elmedicodetusfinanzas en TikTok, «La quiebra de Yirleys Reales: 3 errores que no debes cometer» (128x su mediana)",
+        "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+        "que_tomo": "convertir un caso de quiebra en una revisión de caja con tres partidas antes de que se acabe el dinero"
+      },
+      "qa_ticket": "c2b8a2c8-aa66-4d39-b197-910b04220319"
+    },
+    {
       "id": "2026-12-29-02-carrusel",
       "fecha": "2026-12-29T12:00:00-05:00",
       "tipo": "carrusel",
@@ -14654,6 +14683,35 @@
       "qa_ticket": "c5fff21b-381a-434d-93e1-d403b942b343"
     },
     {
+      "id": "2026-12-29-05-post",
+      "fecha": "2026-12-29T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-29/05-post.jpg"
+      ],
+      "caption": "La billetera va y viene; la cuenta, no.\nSurtir es de las compras más grandes del mes, y es la que más se queda sin anotar. Sin ese número no sabes cuánto costó de verdad lo que vendes.\nAnota la compra el mismo día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+      "pilar": "ganancia-real",
+      "layout": "meme2",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-29",
+      "archivo": "05-post",
+      "version": 2,
+      "formato": "meme de identificación",
+      "gancho": "Yo, antes de ir a surtir con la billetera llena",
+      "primera_linea": "La billetera va y viene; la cuenta, no.",
+      "estilo": "meme de dos escenas, marfil, mascota con billetera arriba y confundida con la bolsa abajo",
+      "modela": {
+        "referencia": "@arte.boutique en TikTok, «Todos los emprendedores antes de irse a surtir» (515x su mediana)",
+        "url": "https://www.tiktok.com/@arte.boutique/video/7716622486351236404",
+        "que_tomo": "el contraste billetera llena y vacía tras surtir"
+      },
+      "qa_ticket": "ab3ac4e2-55df-4d4d-9253-97e2445f2356"
+    },
+    {
       "id": "2026-12-29-03-historia",
       "fecha": "2026-12-29T19:00:00-05:00",
       "tipo": "historia",
@@ -14681,6 +14739,462 @@
         "que_tomo": "preguntar por el número que cada dueño mira primero"
       },
       "qa_ticket": "07a796ca-1050-4f2a-b2bc-a52ff105b6e2"
+    },
+    {
+      "id": "2026-12-30-01-historia",
+      "fecha": "2026-12-30T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-30/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "verticales",
+      "layout": "dato",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-30",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "explicador de la cuenta de un negocio",
+      "gancho": "Cuánto le queda al dueño de una barbería",
+      "primera_linea": "Cuánto le queda al dueño",
+      "estilo": "dato, navy, tres filas con cifra final",
+      "modela": {
+        "referencia": "@capitaljoven0 en Instagram, «Cuánto sacas si abres una barbería con tu bro» (110x su mediana)",
+        "url": "https://www.instagram.com/reel/DgldrTEN2s8",
+        "que_tomo": "ingreso, gasto y lo que queda de un negocio de barrio con cifras"
+      },
+      "qa_ticket": "31f37776-a329-4298-a47f-d9a582395743"
+    },
+    {
+      "id": "2026-12-30-02-carrusel",
+      "fecha": "2026-12-30T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-30/02-carrusel-1.jpg",
+        "piezas/2026-12-30/02-carrusel-2.jpg",
+        "piezas/2026-12-30/02-carrusel-3.jpg",
+        "piezas/2026-12-30/02-carrusel-4.jpg",
+        "piezas/2026-12-30/02-carrusel-5.jpg",
+        "piezas/2026-12-30/02-carrusel-6.jpg",
+        "piezas/2026-12-30/02-carrusel-7.jpg",
+        "piezas/2026-12-30/02-carrusel-8.jpg"
+      ],
+      "caption": "5 preguntas para cerrar tu año.\nVentas del año, costo de vender, gastos fijos, lo que te quedó y una decisión para 2027, con un ejemplo en cifras para que lo hagas con las tuyas.\nEn Kentra esas cifras salen de lo que anotas cada día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #CierreDeAño",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-30",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "recap de fin de año con preguntas",
+      "gancho": "5 preguntas para cerrar tu año",
+      "primera_linea": "5 preguntas para cerrar tu año.",
+      "estilo": "carrusel: portada verde sin visual + valor claro/navy alternado + captura marfil + mascota navy",
+      "modela": {
+        "referencia": "Instagram Reels Trends diciembre 2026 (mean.ceo), recap de fin de año con lecciones y predicciones",
+        "url": "https://blog.mean.ceo/instagram-reels-trends-december-2026/",
+        "que_tomo": "el recap de fin de año, aplicado a la cuenta del negocio con una decisión para 2027"
+      },
+      "qa_ticket": "c1646b81-d496-431d-b744-b87f2e8e2cfa"
+    },
+    {
+      "id": "2026-12-30-05-post",
+      "fecha": "2026-12-30T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2026-12-30/05-post.jpg"
+      ],
+      "caption": "Hay una línea debajo de la cual pierdes.\nCon $3.000.000 de gastos fijos y $400 que te quedan por cada $1.000 vendidos, necesitas vender $7.500.000 al mes, unos $250.000 diarios, solo para quedar en cero.\nConoce tu línea y vigílala cada semana. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #PuntoDeEquilibrio",
+      "pilar": "educacion",
+      "layout": "dato",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-30",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "punto de equilibrio con cifras",
+      "gancho": "¿Cuánto vender al día para no perder?",
+      "primera_linea": "Hay una línea debajo de la cual pierdes.",
+      "estilo": "dato, navy, tres filas con resultado",
+      "modela": {
+        "referencia": "@alex.lopez.e en TikTok, «Abrir una tortillería cuesta $540,000 y quiebra si no vendes 133 kilos al día» (242x su mediana)",
+        "url": "https://www.tiktok.com/@alex.lopez.e/video/7710280706097745159",
+        "que_tomo": "la cifra de equilibrio al día en el primer segundo"
+      },
+      "qa_ticket": "fc7d85c3-5431-48aa-903f-4baf141387e0"
+    },
+    {
+      "id": "2026-12-30-03-historia",
+      "fecha": "2026-12-30T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-30/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "chat",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-30",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "preguntas listas para KentrAI",
+      "gancho": "Pregúntale a tu año",
+      "primera_linea": "Pregúntale a tu año",
+      "estilo": "chat, navy, conversación con KentrAI sobre el año",
+      "modela": {
+        "referencia": "Siigo, descargable «prompts listos para usar» (IA)",
+        "url": "https://www.facebook.com/ads/library/?id=1488453143491182",
+        "que_tomo": "la lista de preguntas listas para la IA, con la versión de Kentra sobre tus números"
+      },
+      "qa_ticket": "a46c6c4e-9120-4f07-8d3b-360db958dead"
+    },
+    {
+      "id": "2026-12-31-01-historia",
+      "fecha": "2026-12-31T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-31/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "marca",
+      "layout": "cita",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-31",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "frase de cierre de año",
+      "gancho": "Esta noche cierra el año. Tu cuenta de enero abre mañana.",
+      "primera_linea": "Esta noche cierra el año.",
+      "estilo": "cita, noche, frase doble sin mascota",
+      "modela": {
+        "referencia": "Chipax, «Parte el 2027 en orden» (2 variantes)",
+        "url": "https://www.facebook.com/ads/library/?id=1652034002759744",
+        "que_tomo": "el paso del cierre de año a la promesa de enero, dicho en dos tiempos"
+      },
+      "qa_ticket": "8a2db35a-128d-4a3f-88a9-87c16fe15c0c"
+    },
+    {
+      "id": "2026-12-31-02-carrusel",
+      "fecha": "2026-12-31T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2026-12-31/02-carrusel-1.jpg",
+        "piezas/2026-12-31/02-carrusel-2.jpg",
+        "piezas/2026-12-31/02-carrusel-3.jpg",
+        "piezas/2026-12-31/02-carrusel-4.jpg",
+        "piezas/2026-12-31/02-carrusel-5.jpg",
+        "piezas/2026-12-31/02-carrusel-6.jpg",
+        "piezas/2026-12-31/02-carrusel-7.jpg",
+        "piezas/2026-12-31/02-carrusel-8.jpg"
+      ],
+      "caption": "Tu primera semana de enero en 5 pasos.\nSaldo inicial, pagos, cobros, meta del mes y revisión de los viernes, con un ejemplo en cifras de cada paso.\nKentra lleva esas cuentas contigo desde el primer día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Enero2027",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-31",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "plan de la primera semana de enero",
+      "gancho": "Tu primera semana de enero en 5 pasos",
+      "primera_linea": "Tu primera semana de enero en 5 pasos.",
+      "estilo": "carrusel: portada navy sin visual + valor claro/navy alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "Chipax, «Parte el 2027 en orden»",
+        "url": "https://www.facebook.com/ads/library/?id=1652034002759744",
+        "que_tomo": "la promesa de arrancar enero en orden, convertida en pasos con cifras"
+      },
+      "qa_ticket": "b09043de-90db-455d-b104-10c1715fb093"
+    },
+    {
+      "id": "2026-12-31-03-historia",
+      "fecha": "2026-12-31T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2026-12-31/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2026-12-31",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "meta de lo que te queda en 2027",
+      "gancho": "¿Cuánto quieres que te quede cada mes?",
+      "primera_linea": "¿Cuánto quieres que te quede",
+      "estilo": "pregunta, verde, titular enorme con subtítulo",
+      "modela": {
+        "referencia": "@danielyssauri en Instagram, «Trabajar más no significa ganar más» (82,9x su mediana)",
+        "url": "https://www.instagram.com/reel/DgjWQ1SKbdR",
+        "que_tomo": "la pregunta que lleva de cuánto vendes a cuánto te queda"
+      },
+      "qa_ticket": "dbd082b7-ac5a-4bc0-ad0f-94ae103b047b"
+    },
+    {
+      "id": "2027-01-01-01-historia",
+      "fecha": "2027-01-01T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-01/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "frase",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-01",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "propósito de año nuevo con una predicción",
+      "gancho": "Este año no voy a adivinar cuánto me queda.",
+      "primera_linea": "Este año no voy a adivinar",
+      "estilo": "frase, marfil, frase grande con una línea de apoyo",
+      "modela": {
+        "referencia": "Instagram Reels Trends diciembre 2026 (mean.ceo), recap con predicciones 2027",
+        "url": "https://blog.mean.ceo/instagram-reels-trends-december-2026/",
+        "que_tomo": "la predicción para 2027 dicha en una frase, aplicada a la cuenta del negocio"
+      },
+      "qa_ticket": "c0979a7d-52d7-4d9c-8d05-e0538de99192"
+    },
+    {
+      "id": "2027-01-01-04-post",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-01/04-post.jpg"
+      ],
+      "caption": "Lo que vendiste en diciembre ya se movió.\nUna parte se fue en proveedores, otra en arriendo y otra sigue en manos de clientes que aún no pagan. Enero muestra cuánto de todo eso fue tuyo.\nMira tu cuenta antes de que llegue el primer pago del mes. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Enero",
+      "pilar": "educacion",
+      "layout": "tweet",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-01",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "tarjeta de enero con la cuenta pendiente",
+      "gancho": "Enero es el mes en que te llega la cuenta de diciembre",
+      "primera_linea": "Lo que vendiste en diciembre ya se movió.",
+      "estilo": "tweet, blanco, tarjeta de publicación con frase fuerte",
+      "modela": {
+        "referencia": "Kame ERP, «No repitas el colapso tributario»",
+        "url": "https://www.facebook.com/ads/library/?id=1152404071009566",
+        "que_tomo": "el miedo a repetir un mal momento del año, dicho en una línea con orden de actuar"
+      },
+      "qa_ticket": "d9b49511-08a9-44aa-994c-1dbc8bdca17c"
+    },
+    {
+      "id": "2027-01-01-05-post",
+      "fecha": "2027-01-01T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-01/05-post.jpg"
+      ],
+      "caption": "De $85.000 cobrados, $34.500 son tuyos.\nResta el costo del producto, la comisión de pago y el domicilio y verás que la venta no es el número que entra, sino el que queda.\nHaz esta resta con cada venta del año. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal",
+      "pilar": "ganancia-real",
+      "layout": "recibo",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-01",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "recibo de una venta con lo que queda",
+      "gancho": "Vendiste $85.000. ¿Cuánto fue tuyo?",
+      "primera_linea": "De $85.000 cobrados, $34.500 son tuyos.",
+      "estilo": "recibo, marfil, cuatro filas y total",
+      "modela": {
+        "referencia": "@sabrinalugo.impulsa en TikTok, «Le digo a mi pareja cuánto cerré el día de hoy» (98,9x su mediana)",
+        "url": "https://www.tiktok.com/@sabrinalugo.impulsa/video/7717518054225087757",
+        "que_tomo": "la cuenta dicha en voz alta con la cifra final al terminar"
+      },
+      "qa_ticket": "80842139-0c1e-4fc1-adcc-1c347c051d1e"
+    },
+    {
+      "id": "2027-01-02-01-historia",
+      "fecha": "2027-01-02T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-02/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "encuesta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-02",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "encuesta de cuánto te queda hasta mitad de mes",
+      "gancho": "¿Sabes cuánto te queda hasta el 15?",
+      "primera_linea": "¿Sabes cuánto te queda",
+      "estilo": "encuesta, blanco, tres opciones",
+      "modela": {
+        "referencia": "Zeta Finanzas Personales, «Cuánto te queda hasta la quincena»",
+        "url": "https://www.facebook.com/ads/library/?id=1533792155390666",
+        "que_tomo": "la pregunta de cuánto queda en un horizonte corto"
+      },
+      "qa_ticket": "d7f96cc7-6bdf-44d3-a5cb-da140ef964e3"
+    },
+    {
+      "id": "2027-01-02-02-carrusel",
+      "fecha": "2027-01-02T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2027-01-02/02-carrusel-1.jpg",
+        "piezas/2027-01-02/02-carrusel-2.jpg",
+        "piezas/2027-01-02/02-carrusel-3.jpg",
+        "piezas/2027-01-02/02-carrusel-4.jpg",
+        "piezas/2027-01-02/02-carrusel-5.jpg",
+        "piezas/2027-01-02/02-carrusel-6.jpg",
+        "piezas/2027-01-02/02-carrusel-7.jpg",
+        "piezas/2027-01-02/02-carrusel-8.jpg"
+      ],
+      "caption": "4 cajones para lo que te queda del mes.\nPagos pendientes, una reserva, el negocio y lo tuyo, con un ejemplo de $2.000.000 repartido paso a paso.\nKentra te muestra cuánto te queda antes de gastarlo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #FlujoDeCaja",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-02",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "reparto de lo que queda en cuatro cajones",
+      "gancho": "4 cajones para lo que te queda del mes",
+      "primera_linea": "4 cajones para lo que te queda del mes.",
+      "estilo": "carrusel: portada noche sin visual + valor claro/navy alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "Kame ERP, «Evita problemas de liquidez»",
+        "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
+        "que_tomo": "la preocupación por tener plata cuando toca pagar, resuelta con un reparto simple"
+      },
+      "qa_ticket": "f6d9dfae-c57e-4bac-93cf-347fdb5a0e51"
+    },
+    {
+      "id": "2027-01-02-05-post",
+      "fecha": "2027-01-02T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-02/05-post.jpg"
+      ],
+      "caption": "¿Cuánto vale una hora de tu trabajo?\nSi al mes te quedan $2.000.000 y trabajas 208 horas, cada hora te deja unos $9.600. Es la cifra que te dice si una venta pequeña vale tu tiempo.\nCalcúlala con lo que de verdad te queda. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #TuTiempo",
+      "pilar": "ganancia-real",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-02",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "cuánto vale una hora de tu trabajo",
+      "gancho": "¿Cuánto vale una hora de tu trabajo?",
+      "primera_linea": "¿Cuánto vale una hora de tu trabajo?",
+      "estilo": "pregunta, blanco, titular enorme con cuenta corta",
+      "modela": {
+        "referencia": "@danielyssauri en Instagram, «Trabajar más no significa ganar más» (82,9x su mediana)",
+        "url": "https://www.instagram.com/reel/DgjWQ1SKbdR",
+        "que_tomo": "la pregunta que pasa de cuánto trabajas a cuánto te queda por hora"
+      },
+      "qa_ticket": "2a66926c-cdce-45a2-b68e-ad21c2323f66"
+    },
+    {
+      "id": "2027-01-03-01-historia",
+      "fecha": "2027-01-03T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-03/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "reto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-03",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "reto de ventas con devoluciones",
+      "gancho": "¿Cuánto cobraste de verdad?",
+      "primera_linea": "Vendiste 30 prendas a $25.000",
+      "estilo": "reto, noche, tres opciones con respuesta en la nota",
+      "modela": {
+        "referencia": "@sabrinalugo.impulsa en TikTok, «Le digo a mi pareja cuánto cerré el día de hoy» (98,9x su mediana)",
+        "url": "https://www.tiktok.com/@sabrinalugo.impulsa/video/7717518054225087757",
+        "que_tomo": "sumar y restar a viva voz hasta la cifra final"
+      },
+      "qa_ticket": "b789b749-f398-4487-84fe-4cfaa2dfef4e"
+    },
+    {
+      "id": "2027-01-03-04-post",
+      "fecha": "2027-01-03T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-03/04-post.jpg"
+      ],
+      "caption": "Diez minutos el domingo cambian tu lunes.\nRevisa lo que cobraste, lo que debes pagar, el gasto que más subió y cuánto te quedó de la semana.\nCon Kentra esas cuatro cosas ya están en pantalla. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Rutina",
+      "pilar": "habitos",
+      "layout": "lista",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-03",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "lista de revisión del domingo",
+      "gancho": "Tu domingo de 10 minutos",
+      "primera_linea": "Diez minutos el domingo cambian tu lunes.",
+      "estilo": "lista, claro, cuatro pasos con cierre",
+      "modela": {
+        "referencia": "Chipax, «Parte el 2027 en orden»",
+        "url": "https://www.facebook.com/ads/library/?id=1652034002759744",
+        "que_tomo": "la promesa de arrancar en orden, convertida en una rutina corta"
+      },
+      "qa_ticket": "02f65d47-8a91-4bfc-b669-cda0acc5ac17"
     }
   ]
 }

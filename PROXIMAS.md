@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 52 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 69 piezas agendadas.
 
 
 ## Sábado 19/12
@@ -504,6 +504,19 @@ Mira el número del final, no solo el del principio. 👉 [link de la bio en Ins
 
 <img src="piezas/2026-12-29/01-historia.jpg" width="160">
 
+**10:00 — Post** · educacion · `2026-12-29-04-post`
+
+<img src="piezas/2026-12-29/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+¿Te alcanza la caja para el 5 de enero?
+Suma lo que vas a pagar (arriendo y luz, sueldos y proveedores) y réstalo a lo que tienes hoy. Si falta, cobra primero lo que te deben de diciembre.
+Haz la cuenta antes de que llegue la fecha. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
 **12:00 — Carrusel** · educacion · `2026-12-29-02-carrusel`
 
 <img src="piezas/2026-12-29/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-8.jpg" width="220">
@@ -517,9 +530,169 @@ Kentra arma ese resultado solo con lo que anotas. 👉 [link de la bio en Instag
 
 </details>
 
+**18:00 — Post** · ganancia-real · `2026-12-29-05-post`
+
+<img src="piezas/2026-12-29/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+La billetera va y viene; la cuenta, no.
+Surtir es de las compras más grandes del mes, y es la que más se queda sin anotar. Sin ese número no sabes cuánto costó de verdad lo que vendes.
+Anota la compra el mismo día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
 **19:00 — Historia** · ganancia-real · `2026-12-29-03-historia`
 
 <img src="piezas/2026-12-29/03-historia.jpg" width="160">
+
+
+## Miércoles 30/12
+
+**08:00 — Historia** · verticales · `2026-12-30-01-historia`
+
+<img src="piezas/2026-12-30/01-historia.jpg" width="160">
+
+**12:00 — Carrusel** · educacion · `2026-12-30-02-carrusel`
+
+<img src="piezas/2026-12-30/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+5 preguntas para cerrar tu año.
+Ventas del año, costo de vender, gastos fijos, lo que te quedó y una decisión para 2027, con un ejemplo en cifras para que lo hagas con las tuyas.
+En Kentra esas cifras salen de lo que anotas cada día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #CierreDeAño
+
+</details>
+
+**18:00 — Post** · educacion · `2026-12-30-05-post`
+
+<img src="piezas/2026-12-30/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Hay una línea debajo de la cual pierdes.
+Con $3.000.000 de gastos fijos y $400 que te quedan por cada $1.000 vendidos, necesitas vender $7.500.000 al mes, unos $250.000 diarios, solo para quedar en cero.
+Conoce tu línea y vigílala cada semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #PuntoDeEquilibrio
+
+</details>
+
+**19:00 — Historia** · funcionalidades · `2026-12-30-03-historia`
+
+<img src="piezas/2026-12-30/03-historia.jpg" width="160">
+
+
+## Jueves 31/12
+
+**08:00 — Historia** · marca · `2026-12-31-01-historia`
+
+<img src="piezas/2026-12-31/01-historia.jpg" width="160">
+
+**12:00 — Carrusel** · educacion · `2026-12-31-02-carrusel`
+
+<img src="piezas/2026-12-31/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Tu primera semana de enero en 5 pasos.
+Saldo inicial, pagos, cobros, meta del mes y revisión de los viernes, con un ejemplo en cifras de cada paso.
+Kentra lleva esas cuentas contigo desde el primer día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Enero2027
+
+</details>
+
+**19:00 — Historia** · ganancia-real · `2026-12-31-03-historia`
+
+<img src="piezas/2026-12-31/03-historia.jpg" width="160">
+
+
+## Viernes 1/1
+
+**08:00 — Historia** · ganancia-real · `2027-01-01-01-historia`
+
+<img src="piezas/2027-01-01/01-historia.jpg" width="160">
+
+**10:00 — Post** · educacion · `2027-01-01-04-post`
+
+<img src="piezas/2027-01-01/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Lo que vendiste en diciembre ya se movió.
+Una parte se fue en proveedores, otra en arriendo y otra sigue en manos de clientes que aún no pagan. Enero muestra cuánto de todo eso fue tuyo.
+Mira tu cuenta antes de que llegue el primer pago del mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Enero
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2027-01-01-05-post`
+
+<img src="piezas/2027-01-01/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+De $85.000 cobrados, $34.500 son tuyos.
+Resta el costo del producto, la comisión de pago y el domicilio y verás que la venta no es el número que entra, sino el que queda.
+Haz esta resta con cada venta del año. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal
+
+</details>
+
+
+## Sábado 2/1
+
+**08:00 — Historia** · ganancia-real · `2027-01-02-01-historia`
+
+<img src="piezas/2027-01-02/01-historia.jpg" width="160">
+
+**12:00 — Carrusel** · educacion · `2027-01-02-02-carrusel`
+
+<img src="piezas/2027-01-02/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-02/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-02/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-02/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-02/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-02/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-02/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-02/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+4 cajones para lo que te queda del mes.
+Pagos pendientes, una reserva, el negocio y lo tuyo, con un ejemplo de $2.000.000 repartido paso a paso.
+Kentra te muestra cuánto te queda antes de gastarlo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #FlujoDeCaja
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2027-01-02-05-post`
+
+<img src="piezas/2027-01-02/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+¿Cuánto vale una hora de tu trabajo?
+Si al mes te quedan $2.000.000 y trabajas 208 horas, cada hora te deja unos $9.600. Es la cifra que te dice si una venta pequeña vale tu tiempo.
+Calcúlala con lo que de verdad te queda. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #TuTiempo
+
+</details>
+
+
+## Domingo 3/1
+
+**08:00 — Historia** · ganancia-real · `2027-01-03-01-historia`
+
+<img src="piezas/2027-01-03/01-historia.jpg" width="160">
+
+**10:00 — Post** · habitos · `2027-01-03-04-post`
+
+<img src="piezas/2027-01-03/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Diez minutos el domingo cambian tu lunes.
+Revisa lo que cobraste, lo que debes pagar, el gasto que más subió y cuánto te quedó de la semana.
+Con Kentra esas cuatro cosas ya están en pantalla. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Rutina
+
+</details>
 
 
 ## Últimas publicadas
