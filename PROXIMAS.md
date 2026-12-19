@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
 
 
 ## Sábado 19/12
-
-**12:00 — Carrusel** · funcionalidades · `2026-12-19-02-carrusel`
-
-<img src="piezas/2026-12-19/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-19/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-¿Te da pereza empezar porque crees que toma mucho tiempo? Son 5 pasos.
-Crea tu cuenta, pon el nombre del negocio, la moneda y tus categorías, registra la venta de hoy, anota tus gastos fijos y carga lo que te deben y lo que debes. Al final ves por cobrar y por pagar en una sola pantalla.
-Guárdalo para cuando empieces. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **18:00 — Post** · precio · `2026-12-19-05-post`
 
@@ -684,9 +671,9 @@ Con Kentra esas cuatro cosas ya están en pantalla. 👉 [link de la bio en Inst
 
 ## Últimas publicadas
 
+- sábado 19/12 · 12:00 · Carrusel `2026-12-19-02-carrusel` · IG ✓ · FB ✓
 - sábado 19/12 · 10:00 · Post `2026-12-19-04-post` · IG ✓ · FB ✓
 - sábado 19/12 · 08:00 · Historia `2026-12-19-01-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 19:00 · Historia `2026-12-18-03-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 18:00 · Post `2026-12-18-05-post` · IG ✓ · FB ✓
 - viernes 18/12 · 12:00 · Carrusel `2026-12-18-02-carrusel` · IG ✓ · FB ✓
-- viernes 18/12 · 10:00 · Post `2026-12-18-04-post` · IG ✓ · FB ✓
