@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 69 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
 
 
 ## Sábado 19/12
-
-**10:00 — Post** · verticales · `2026-12-19-04-post`
-
-<img src="piezas/2026-12-19/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Un sábado de feria puede ser el mejor del año… y aun así dejarte menos de lo que crees.
-En el ejemplo: vendiste $1.800.000. Mercancía $950.000, arriendo del puesto $180.000, transporte y ayudante $140.000. Te quedan $530.000.
-Anota lo que sale el mismo día y sabrás cuánto es tuyo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes
-
-</details>
 
 **12:00 — Carrusel** · funcionalidades · `2026-12-19-02-carrusel`
 
@@ -697,9 +684,9 @@ Con Kentra esas cuatro cosas ya están en pantalla. 👉 [link de la bio en Inst
 
 ## Últimas publicadas
 
+- sábado 19/12 · 10:00 · Post `2026-12-19-04-post` · IG ✓ · FB ✓
 - sábado 19/12 · 08:00 · Historia `2026-12-19-01-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 19:00 · Historia `2026-12-18-03-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 18:00 · Post `2026-12-18-05-post` · IG ✓ · FB ✓
 - viernes 18/12 · 12:00 · Carrusel `2026-12-18-02-carrusel` · IG ✓ · FB ✓
 - viernes 18/12 · 10:00 · Post `2026-12-18-04-post` · IG ✓ · FB ✓
-- viernes 18/12 · 08:00 · Historia `2026-12-18-01-historia` · IG ✓ · FB ✓
