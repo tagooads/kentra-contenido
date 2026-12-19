@@ -1,31 +1,14 @@
 {
- "layout": "ui",
+ "layout": "captura",
  "formato": "post",
  "tema": "claro",
  "kicker": "Cierre de mes",
- "titulo": "Diciembre: entró, salió, quedó",
- "app": {
-  "negocio": "Tienda La Esquina",
-  "mes": "Diciembre",
-  "ingresos": "$9.800.000",
-  "gastos": "$7.100.000",
-  "ganancia": "$2.700.000",
-  "barras": [
-   40,
-   55,
-   50,
-   65,
-   60,
-   80,
-   95
-  ],
-  "rojo": [
-   0
-  ]
- },
- "cierre": "Lo que entró, lo que salió y lo que te quedó.",
+ "titulo": "Diciembre: entró, salió, **quedó**",
+ "sub": "Entraron 6.459.000 pesos y salieron 3.745.000 pesos.",
+ "captura": "movil-resultados-dic-cierre.png",
+ "recorte": "0",
  "cta": {
-  "texto": "kentra.pro",
+  "texto": "Entra a kentra.pro y empieza hoy",
   "boton": false
  }
 }

@@ -4,10 +4,10 @@
  "tema": "navy",
  "kicker": "Mito o realidad",
  "mito": "«Si subo el precio, vendo menos y pierdo.»",
- "realidad": "Con $14.000 de costo, 100 ventas a $20.000 dejan $600.000. 90 ventas a $22.000 dejan $720.000.",
+ "realidad": "Si cada venta te cuesta 14.000 pesos: 100 ventas a 20.000 pesos dejan 600.000 pesos; 90 ventas a 22.000 pesos dejan 720.000 pesos.",
  "nota": "Haz la cuenta antes de decidir.",
  "cta": {
-  "texto": "kentra.pro",
+  "texto": "Entra a kentra.pro y empieza hoy",
   "boton": false
  }
 }

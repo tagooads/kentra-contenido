@@ -22,15 +22,15 @@
     "filas": [
      [
       "Arriendo",
-      "$1.200.000"
+      "1.200.000 pesos"
      ],
      [
       "Servicios y ayuda",
-      "$1.300.000"
+      "1.300.000 pesos"
      ],
      [
       "Un mes de fijos",
-      "$2.500.000"
+      "2.500.000 pesos"
      ]
     ]
    }
@@ -45,7 +45,7 @@
     "filas": [
      [
       "Reposición mensual",
-      "$3.000.000"
+      "3.000.000 pesos"
      ]
     ]
    }
@@ -60,7 +60,7 @@
     "filas": [
      [
       "Fiado del mes",
-      "$1.500.000"
+      "1.500.000 pesos"
      ],
      [
       "Tarda en volver",
@@ -79,19 +79,19 @@
     "filas": [
      [
       "Fijos",
-      "$2.500.000"
+      "2.500.000 pesos"
      ],
      [
       "Inventario",
-      "$3.000.000"
+      "3.000.000 pesos"
      ],
      [
       "Fiado",
-      "$1.500.000"
+      "1.500.000 pesos"
      ],
      [
       "Capital de trabajo",
-      "$7.000.000"
+      "7.000.000 pesos"
      ]
     ]
    }
@@ -101,20 +101,20 @@
    "tema": "navy",
    "num": 5,
    "titulo": "¿Cuánto tienes hoy?",
-   "texto": "Si tienes $4.000.000, te faltan $3.000.000: vende al contado o fía menos.",
+   "texto": "Si tienes 4.000.000 pesos, te faltan 3.000.000 pesos: vende al contado o fía menos.",
    "ejemplo": {
     "filas": [
      [
       "Necesitas",
-      "$7.000.000"
+      "7.000.000 pesos"
      ],
      [
       "Tienes",
-      "$4.000.000"
+      "4.000.000 pesos"
      ],
      [
       "Te faltan",
-      "$3.000.000",
+      "3.000.000 pesos",
       "rojo"
      ]
     ]
@@ -141,7 +141,7 @@
    "mascota": "app",
    "tam": "media",
    "cta": {
-    "texto": "kentra.pro",
+    "texto": "Entra a kentra.pro y empieza hoy",
     "boton": true
    }
   }

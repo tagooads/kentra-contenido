@@ -3,14 +3,14 @@
  "formato": "post",
  "tema": "claro",
  "kicker": "Precios",
- "titulo": "El cerebro lee $19.900 cerca de $19.000, no de $20.000",
+ "titulo": "El cerebro lee 19.900 pesos cerca de 19.000 pesos, no de 20.000 pesos",
  "plan": "Etiqueta de precio",
- "precio": "$19.900",
+ "precio": "19.900 pesos",
  "periodo": " ",
  "nota": "Lo que importa es cuánto te queda de ese precio.",
  "mascota": "none",
  "cta": {
-  "texto": "kentra.pro",
+  "texto": "Entra a kentra.pro y empieza hoy",
   "boton": false
  }
 }

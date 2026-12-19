@@ -3,13 +3,13 @@
  "formato": "historia",
  "tema": "claro",
  "kicker": "Cuentas por cobrar",
- "titulo": "Lo que te deben, **a la vista**",
- "sub": "Quién te debe y cuánto, sin buscar en el chat.",
+ "titulo": "POV: abres el cuaderno de fiados **y nada cuadra**",
+ "sub": "En Kentra ves quién te debe y cuánto, sin buscar.",
  "captura": "movil-cuentas-lista-dic.png",
  "recorte": "0",
  "anchoCel": 800,
  "cta": {
-  "texto": "kentra.pro",
+  "texto": "Entra a kentra.pro y empieza hoy",
   "boton": true
  }
 }

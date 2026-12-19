@@ -5,11 +5,11 @@
  "kicker": "Registrar",
  "titulo": "Anotar una venta, **sin libreta**",
  "sub": "Eliges categoría, cuenta y monto.",
- "captura": "movil-registrar-venta-sin-fecha.png",
+ "captura": "movil-registrar-venta-cuenta-principal.png",
  "recorte": "520px",
  "anchoCel": 800,
  "cta": {
-  "texto": "kentra.pro",
+  "texto": "Entra a kentra.pro y empieza hoy",
   "boton": true
  }
 }

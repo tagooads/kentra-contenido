@@ -1,684 +1,684 @@
 {
-  "zona_horaria": "America/Bogota",
-  "piezas": [
-    {
-      "id": "2026-10-25-04-post",
-      "fecha": "2026-10-25T10:00:00-05:00",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2026-10-25/04-post.jpg"
-      ],
-      "caption": "Un jugo de $9.000 no te deja $9.000.\n\nEn el tiquete: fruta $2.400, vaso, hielo y azúcar $1.000, luz y arriendo por vaso $1.100 y tus 10 minutos $1.500. Te quedan $3.000 por jugo (33 %). Con 60 al día, $180.000 que sí son tuyos.\n\nRegistra cada venta y cada gasto y mira cuánto te queda de verdad. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Precios",
-      "pilar": "educacion",
-      "layout": "recibo",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "descartado",
-      "carpeta": "2026-10-25",
-      "archivo": "04-post",
-      "version": 2,
-      "formato": "tiquete con el desglose de un producto (recibo)",
-      "gancho": "¿Me deja dinero vender jugos?",
-      "primera_linea": "¿Me deja dinero vender jugos?",
-      "estilo": "recibo, blanco, tiquete de papel centrado con zigzag y nota debajo, sin mascota",
-      "modela": {
-        "referencia": "@rossybouchot, TikTok «¿Me deja dinero vender pizza?» (2,1M vistas, 124x su mediana)",
-        "url": "https://www.tiktok.com/@rossybouchot/video/7694688337851878677",
-        "que_tomo": "la pregunta directa de si el producto deja dinero y el desglose de costos uno por uno, aterrizado a un jugo de barrio"
-      },
-      "qa_ticket": "c68835fe-7e94-41e9-b650-ade2a40743bb",
-      "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
-    },
-    {
-      "id": "2026-10-25-02-carrusel",
-      "fecha": "2026-10-25T12:00:00-05:00",
-      "tipo": "carrusel",
-      "imagenes": [
-        "piezas/2026-10-25/02-carrusel-1.jpg",
-        "piezas/2026-10-25/02-carrusel-2.jpg",
-        "piezas/2026-10-25/02-carrusel-3.jpg",
-        "piezas/2026-10-25/02-carrusel-4.jpg",
-        "piezas/2026-10-25/02-carrusel-5.jpg",
-        "piezas/2026-10-25/02-carrusel-6.jpg",
-        "piezas/2026-10-25/02-carrusel-7.jpg",
-        "piezas/2026-10-25/02-carrusel-8.jpg"
-      ],
-      "caption": "«Convertí $200.000 en $1.600.000.» ¿Seguro?\n\nEn este carrusel, la cuenta completa de un lote de fresas con chocolate: 80 cajas a $20.000 son $1.600.000 de venta, pero empaques, comisiones, gas y tus 16 horas suman $500.000 más. Quedan $900.000 (56 %): 4,5 veces lo invertido, no 8.\n\nKentra te muestra cuánto te quedó del mes, no solo cuánto entró. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Pasteleria #NegocioPropio",
-      "pilar": "educacion",
-      "layout": "carrusel",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "descartado",
-      "carpeta": "2026-10-25",
-      "archivo": "02-carrusel",
-      "version": 3,
-      "formato": "tutorial paso a paso con cuenta (carrusel 8 slides)",
-      "gancho": "¿$200.000 se vuelven $1.600.000? La cuenta completa del lote",
-      "primera_linea": "¿$200.000 se vuelven $1.600.000?",
-      "estilo": "carrusel: portada marfil sin visual, slides valor navy/claro con tarjeta de cifras a 40 px, slide 6 verde con bullets, slide 7 dato claro con las tres cifras del mes, cierre mascota navy con celular de espaldas (sin pantalla)",
-      "modela": {
-        "referencia": "@frutillas.unlam, TikTok «Te enseño a convertir $20mil en 160,000» (1,2M vistas, 25x su mediana)",
-        "url": "https://www.tiktok.com/@frutillas.unlam/video/7699206775156772117",
-        "que_tomo": "el gancho de inversión a resultado con cifras y el desglose de costos; Kentra añade los costos que el video no cuenta (empaque, comisión, tus horas)"
-      },
-      "qa_ticket": "8757799d-1c12-4313-ab34-1d70758ade71",
-      "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
-    },
-    {
-      "id": "2026-10-26-02-carrusel",
-      "fecha": "2026-10-26T12:00:00-05:00",
-      "tipo": "carrusel",
-      "imagenes": [
-        "piezas/2026-10-26/02-carrusel-1.jpg",
-        "piezas/2026-10-26/02-carrusel-2.jpg",
-        "piezas/2026-10-26/02-carrusel-3.jpg",
-        "piezas/2026-10-26/02-carrusel-4.jpg",
-        "piezas/2026-10-26/02-carrusel-5.jpg",
-        "piezas/2026-10-26/02-carrusel-6.jpg",
-        "piezas/2026-10-26/02-carrusel-7.jpg",
-        "piezas/2026-10-26/02-carrusel-8.jpg"
-      ],
-      "caption": "Los insumos suben. Tu carta, no. Y el que paga la diferencia eres tú.\n\nEn este carrusel, la cuenta con un plato de $28.000: con insumos 12 % más caros pasa de dejarte $4.800 a $3.450. En 1.200 platos al mes son $1.620.000 menos. Subir el plato a $29.500 (un 5 %) recupera la ganancia.\n\nRegistra ventas y gastos y Kentra te muestra cuánto te quedó en el mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #Precios",
-      "pilar": "verticales",
-      "layout": "carrusel",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "descartado",
-      "carpeta": "2026-10-26",
-      "archivo": "02-carrusel",
-      "version": 3,
-      "formato": "tutorial paso a paso con cuenta (carrusel 8 slides)",
-      "gancho": "Subieron los insumos. ¿Subes el precio o aguantas?",
-      "primera_linea": "Los insumos suben. Tu carta, no. Y el que paga la diferencia eres tú.",
-      "estilo": "carrusel: portada verdeoscuro sin visual, slides valor navy/claro con tarjeta de cifras, slide 7 dato claro con las tres cifras del mes (sin pantalla), cierre mascota navy",
-      "modela": {
-        "referencia": "@andresgarzam, skit «Si me costó $1 lo vendo a $2» (1,1M vistas, 4,6x su mediana)",
-        "url": "https://www.instagram.com/reel/DeKkJTezmsk/",
-        "que_tomo": "la corrección del precio puesto por costo: la cuenta completa (insumos + otros costos + lo que debe dejar) antes de fijar el nuevo precio"
-      },
-      "qa_ticket": "c6780e40-0bad-433c-b8e4-6a564ee296c7",
-      "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
-    },
-    {
-      "id": "2026-10-27-01-historia",
-      "fecha": "2026-10-27T08:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-10-27/01-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "objeciones",
-      "layout": "chat",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "descartado",
-      "version": 2,
-      "formato": "pantallazo de chat con cliente difícil",
-      "gancho": "«¿Me lo dejas en $80.000?»",
-      "primera_linea": "«¿Me lo dejas en $80.000?»",
-      "estilo": "chat, menta, tarjeta de chat con cabecera navy, sin mascota",
-      "modela": {
-        "referencia": "@omarrosmen, TikTok humor del cliente que debe (789K vistas)",
-        "url": "https://www.tiktok.com/@omarrosmen/video/7695931047900417332",
-        "que_tomo": "el pantallazo de chat con el cliente difícil y la respuesta con la cuenta hecha"
-      },
-      "carpeta": "2026-10-27",
-      "archivo": "01-historia",
-      "qa_ticket": "c39144f0-0ca8-4fb3-9a49-9bf0b278d8ba",
-      "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
-    },
-    {
-      "id": "2026-10-27-04-post",
-      "fecha": "2026-10-27T10:00:00-05:00",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2026-10-27/04-post.jpg"
-      ],
-      "caption": "Cobrar $3.600.000 no es ganar $3.600.000.\n\nEn la barra, cómo repartió el mes un diseñador independiente: 10 % en herramientas y software, 15 % apartado para impuestos, 15 % al colchón de los meses flojos, 10 % a las cuotas del computador y 50 % de sueldo: $1.800.000.\n\nCuando cada peso tiene nombre, el sueldo deja de ser «lo que sobra». Kentra te muestra ese reparto cada mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Freelancer #NegocioPropio",
-      "pilar": "ganancia-real",
-      "layout": "reparto",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "descartado",
-      "version": 2,
-      "formato": "reparto de una cifra (barra apilada)",
-      "gancho": "Cobró $3.600.000 en octubre. ¿Cuánto fue su sueldo?",
-      "primera_linea": "Cobrar $3.600.000 no es ganar $3.600.000.",
-      "estilo": "reparto, marfil, barra apilada + leyenda, sin mascota",
-      "modela": {
-        "referencia": "@davisemprende, TikTok reparto de lo ganado en la semana (1,2M vistas)",
-        "url": "https://www.tiktok.com/@davisemprende/video/7689979728387738901",
-        "que_tomo": "el reparto real de lo que entró con una cifra concreta y el sueldo como una parte más"
-      },
-      "carpeta": "2026-10-27",
-      "archivo": "04-post",
-      "qa_ticket": "459082d0-5c65-42b8-bb55-ac587ca826c2",
-      "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
-    },
-    {
-      "id": "2026-10-27-02-carrusel",
-      "fecha": "2026-10-27T12:00:00-05:00",
-      "tipo": "carrusel",
-      "imagenes": [
-        "piezas/2026-10-27/02-carrusel-1.jpg",
-        "piezas/2026-10-27/02-carrusel-2.jpg",
-        "piezas/2026-10-27/02-carrusel-3.jpg",
-        "piezas/2026-10-27/02-carrusel-4.jpg",
-        "piezas/2026-10-27/02-carrusel-5.jpg",
-        "piezas/2026-10-27/02-carrusel-6.jpg",
-        "piezas/2026-10-27/02-carrusel-7.jpg",
-        "piezas/2026-10-27/02-carrusel-8.jpg"
-      ],
-      "caption": "¿A cuánto lo vendes? Responde antes de deslizar.\n\n5 retos de precio con su cuenta: el costo + 25 % que no da 25 % de margen, el descuento del 15 % que se lleva el 75 % de la ganancia, la app que cobra antes que tú, el pedido grande con rebaja y la subida de precio que vende menos y gana más.\n\nEn el slide 7, la cuenta del canal: la comisión del 25 % deja $25 de ganancia. Kentra te muestra la ganancia real de cada mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios #Pymes",
-      "pilar": "educacion",
-      "layout": "carrusel",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "version": 3,
-      "qa_ticket": "e579d432-b123-4984-8385-677f82c7cbc7",
-      "formato": "reto numérico con respuesta por slide",
-      "gancho": "¿A cuánto lo vendes? 5 precios a ojo",
-      "primera_linea": "¿A cuánto lo vendes? Responde antes de deslizar.",
-      "estilo": "carrusel noche/menta con retos, cierre mascota teléfono",
-      "modela": {
-        "referencia": "@raquintetips, reel reto «¿a cuánto lo vendes?»",
-        "url": "https://www.instagram.com/reel/DeSCyLjx9Zj/",
-        "que_tomo": "reto con opciones y cuenta"
-      }
-    },
-    {
-      "id": "reserva-2026-11-02-01-post",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/reserva-2026-11-02/01-post.jpg"
-      ],
-      "caption": "Un negocio funciona cuando alguien vende y alguien anota.\n\nSi eres tú solo, las dos tareas son tuyas. Kentra te muestra tu ganancia real del mes en una sola pantalla para que anotar no sea el trabajo pesado. Desde $15/mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes",
-      "pilar": "educacion",
-      "layout": "tweet",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "aprobado",
-      "version": 3,
-      "reserva": true,
-      "formato": "tarjeta de postura (tweet): reparto de roles del dueño",
-      "gancho": "En un buen equipo uno vende y otro anota; si eres solo tú, haces los dos",
-      "primera_linea": "Un negocio funciona cuando alguien vende y alguien anota.",
-      "estilo": "tweet, navy, tarjeta blanca centrada con pie, sin mascota",
-      "modela": {
-        "referencia": "@thepartybox.usa, reel «la pareja perfecta dueños de negocio» (1,1M vistas, 290x su mediana)",
-        "url": "https://www.instagram.com/reel/De0F2YWi-dY",
-        "que_tomo": "reparto de roles entre dueños en una frase con pose; aquí vender vs anotar"
-      },
-      "carpeta": "reserva-2026-11-02",
-      "archivo": "01-post",
-      "qa_ticket": "380795ac-0dac-48f1-97b8-4e9546b7e21f"
-    },
-    {
-      "id": "2026-10-26-04-post",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2026-10-26/04-post.jpg"
-      ],
-      "caption": "Lo que ya vendiste y todavía no es tuyo tiene nombre: cuentas por cobrar.\n\nEn la pizarra, cuatro trabajos entregados y sin cobrar: $650.000, $480.000, $920.000 y $250.000, el más viejo de hace 34 días. En total $2.300.000 que salieron del negocio y aún no vuelven.\n\nKentra guarda cada cuenta por cobrar con su fecha límite, te avisa cuando vence y la registra sola cuando la marcas como cobrada.\n\nDesde $15/mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Cobros #NegocioPropio",
-      "pilar": "funcionalidades",
-      "layout": "pizarra",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "aprobado",
-      "carpeta": "2026-10-26",
-      "archivo": "04-post",
-      "version": 2,
-      "formato": "pizarra con la cuenta de lo que le deben (cuentas por cobrar)",
-      "gancho": "Le deben $2.300.000 y no lo tiene anotado",
-      "primera_linea": "Lo que ya vendiste y todavía no es tuyo tiene nombre: cuentas por cobrar.",
-      "estilo": "pizarra, marfil, pizarra blanca centrada con el total encerrado en verde, sin mascota",
-      "modela": {
-        "referencia": "@oscarfigueroa340, TikTok «Me regresaron el camión que vendí y hoy debo un millón y medio» (3,5M vistas, 5,4x su mediana)",
-        "url": "https://www.tiktok.com/@oscarfigueroa340/video/7698143038916414740",
-        "que_tomo": "abrir con la cifra de la deuda en el primer segundo (aquí: lo que le deben) y después mostrar la cuenta completa"
-      },
-      "qa_ticket": "c94db749-0c9f-4f73-a7fe-6aafd111fbf2",
-      "origen_fecha": "2026-10-26T10:00:00-05:00",
-      "reserva": true
-    },
-    {
-      "id": "2026-10-26-03-historia",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-10-26/03-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "educacion",
-      "layout": "mito",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "aprobado",
-      "carpeta": "2026-10-26",
-      "archivo": "03-historia",
-      "version": 3,
-      "formato": "mito vs realidad",
-      "gancho": "«Mucha venta = mucha ganancia»",
-      "primera_linea": "«Mucha venta = mucha ganancia.»",
-      "estilo": "mito, noche, dos cajas apiladas (mito rojo / realidad verde) sin título, sin mascota",
-      "modela": {
-        "referencia": "@alrinconoficial, «Un streamer famoso NO te va a salvar el negocio» (867K vistas, 57,9x su mediana)",
-        "url": "https://www.tiktok.com/@alrinconoficial/video/7699918929115843861",
-        "que_tomo": "la postura fuerte contra una creencia del dueño (vender más = ganar más), respondida con una cifra demo: el 9 % de $12.000.000"
-      },
-      "qa_ticket": "590038d5-189f-4eb7-9f50-48bcae18529c",
-      "origen_fecha": "2026-10-26T19:00:00-05:00",
-      "reserva": true
-    },
-    {
-      "id": "reserva-2026-11-09-01-post",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/reserva-2026-11-09/01-post.jpg"
-      ],
-      "caption": "Facturaste $2.000.000. No son $2.000.000 para ti.\n\nLa cuenta: facturaste $2.000.000, gastaste $1.740.000 en costos y gastos, y te quedan $260.000, el 13 %.\n\nMira tu ganancia real desde $15/mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes #NegocioPropio #Ganancia",
-      "pilar": "ganancia-real",
-      "layout": "dato",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "aprobado",
-      "version": 1,
-      "formato": "dato con la cuenta resuelta (reserva)",
-      "gancho": "Facturaste $2.000.000: cuánto es tuyo",
-      "primera_linea": "Facturaste $2.000.000. No son $2.000.000 para ti.",
-      "estilo": "dato, blanco, tres cifras, sin mascota",
-      "modela": {
-        "referencia": "@angelpintoflores, «8 series de FINANZAS» (1,5M vistas, 153x su mediana)",
-        "url": "https://www.instagram.com/reel/DewxYdmRZu0",
-        "que_tomo": "la cifra de resultado en primer plano; aquí facturado contra lo que queda"
-      },
-      "carpeta": "reserva-2026-11-09",
-      "archivo": "01-post",
-      "reserva": true,
-      "qa_ticket": "6fa09340-65b1-40c4-bbb3-2e8eff70ea10"
-    },
-    {
-      "id": "reserva-2026-11-09-02-historia",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/reserva-2026-11-09/02-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "ganancia-real",
-      "layout": "pregunta",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "aprobado",
-      "version": 1,
-      "formato": "pregunta grande (reserva)",
-      "gancho": "Cuánto te quedó este mes",
-      "primera_linea": "¿Cuánto te quedó este mes, no cuánto vendiste?",
-      "estilo": "pregunta, verde, sin mascota, botón al quiz",
-      "modela": {
-        "referencia": "@fanto.fn, frase en texto sobre fondo (912 mil vistas, 5,9x su mediana)",
-        "url": "https://www.tiktok.com/@fanto.fn/video/7698161297950641429",
-        "que_tomo": "identidad del dueño en una línea; aquí quedar contra vender"
-      },
-      "carpeta": "reserva-2026-11-09",
-      "archivo": "02-historia",
-      "reserva": true,
-      "qa_ticket": "87c54bc9-ce0a-4de4-bd2f-ede56e48ac1c"
-    },
-    {
-      "id": "2026-10-26-01-historia",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2026-10-26/01-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "ganancia-real",
-      "layout": "tweet",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "aprobado",
-      "carpeta": "2026-10-26",
-      "archivo": "01-historia",
-      "version": 3,
-      "formato": "tarjeta de postura (tweet)",
-      "gancho": "«Vendí bien el fin de semana»: la mitad ya tiene dueño",
-      "primera_linea": "«Vendí bien el fin de semana.»",
-      "estilo": "tweet, verdeoscuro, tarjeta blanca centrada con pie y @kentra.pro a 40 px, sin mascota",
-      "modela": {
-        "referencia": "@tukutukuperu, reel «feliz con la venta y recuerdo que tengo que reinvertir» (780K vistas, 1355x su mediana)",
-        "url": "https://www.instagram.com/reel/DemccisR8if",
-        "que_tomo": "el dolor relatable del dueño: la venta ya está comprometida antes de gastarla"
-      },
-      "qa_ticket": "dcacbdf9-1dab-463c-a6fe-0e6338760a01",
-      "origen_fecha": "2026-10-26T08:00:00-05:00",
-      "reserva": true
-    },
-    {
-      "id": "2026-12-30-04-post",
-      "fecha": "2026-12-30T10:00:00-05:00",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2026-12-30/04-post.jpg"
-      ],
-      "caption": "Terminar un precio en 900 tiene un porqué.\nEl cerebro lee $19.900 más cerca de $19.000 que de $20.000, y por eso tantos negocios lo usan. Pero lo que importa es lo que queda después de costos y gastos de ese precio.\nPonle precio con tu cuenta delante. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
-      "pilar": "educacion",
-      "layout": "precio",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-30",
-      "archivo": "04-post",
-      "version": 2,
-      "formato": "dato curioso de precios",
-      "gancho": "El cerebro lee $19.900 cerca de $19.000",
-      "primera_linea": "Terminar un precio en 900 tiene un porqué.",
-      "estilo": "precio, claro, etiqueta grande de precio sin mascota",
-      "modela": {
-        "referencia": "@starlinmys en Instagram, «Por esto los precios son 0.99 y no 1.00» (59,5x su mediana)",
-        "url": "https://www.instagram.com/reel/Dg0IpNNTdUp",
-        "que_tomo": "el dato curioso de precios cotidianos que la gente comparte"
-      },
-      "qa_ticket": "256cc82d-96f5-4852-91ee-fff4e147a2e7"
-    },
-    {
-      "id": "2026-12-31-04-post",
-      "fecha": "2026-12-31T10:00:00-05:00",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2026-12-31/04-post.jpg"
-      ],
-      "caption": "Diciembre casi cerrado, y se ve así.\nLa pantalla muestra lo que entró ($9.800.000), lo que salió ($7.100.000) y lo que te quedó ($2.700.000), con las barras de los últimos días.\nEn Kentra la ves siempre al día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #CierreDeAño",
-      "pilar": "funcionalidades",
-      "layout": "ui",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-31",
-      "archivo": "04-post",
-      "version": 2,
-      "formato": "pantalla de la app del mes",
-      "gancho": "Diciembre: entró, salió, quedó",
-      "primera_linea": "Diciembre casi cerrado, y se ve así.",
-      "estilo": "ui, claro, tarjeta de la app con barras de la semana",
-      "modela": {
-        "referencia": "Chipax, «Cierra el año con todo claro»",
-        "url": "https://www.facebook.com/ads/library/?id=1678696800617746",
-        "que_tomo": "la promesa de cerrar el año con todo claro, mostrada con una pantalla real de la app"
-      },
-      "qa_ticket": "4db13d68-b442-47d0-9989-bdd9e8c8b2ad"
-    },
-    {
-      "id": "2026-12-31-05-post",
-      "fecha": "2026-12-31T18:00:00-05:00",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2026-12-31/05-post.jpg"
-      ],
-      "caption": "Cerramos 2026 con una sola idea.\nQue en 2027 sepas cada mes cuánto te quedó, no solo cuánto vendiste. Gracias por acompañarnos este año.\nFeliz año nuevo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores",
-      "pilar": "marca",
-      "layout": "mascota",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2026-12-31",
-      "archivo": "05-post",
-      "version": 2,
-      "formato": "saludo de año nuevo",
-      "gancho": "Gracias por este año",
-      "primera_linea": "Cerramos 2026 con una sola idea.",
-      "estilo": "mascota, verde, saludo con la mascota y el celular",
-      "modela": {
-        "referencia": "#cierredeañoconéxito en TikTok, mensajes de cierre de año de las marcas",
-        "url": "https://www.tiktok.com/tag/cierredea%C3%B1ocon%C3%A9xito",
-        "que_tomo": "el saludo de cierre de año con una idea para el siguiente"
-      },
-      "qa_ticket": "f300c9c1-42de-4677-93e6-d65e071fa78a"
-    },
-    {
-      "id": "2027-01-01-02-carrusel",
-      "fecha": "2027-01-01T12:00:00-05:00",
-      "tipo": "carrusel",
-      "imagenes": [
-        "piezas/2027-01-01/02-carrusel-1.jpg",
-        "piezas/2027-01-01/02-carrusel-2.jpg",
-        "piezas/2027-01-01/02-carrusel-3.jpg",
-        "piezas/2027-01-01/02-carrusel-4.jpg",
-        "piezas/2027-01-01/02-carrusel-5.jpg",
-        "piezas/2027-01-01/02-carrusel-6.jpg",
-        "piezas/2027-01-01/02-carrusel-7.jpg",
-        "piezas/2027-01-01/02-carrusel-8.jpg"
-      ],
-      "caption": "¿Quién paga el alza de costos?\nUn proveedor sube 8 % y, si tu precio no se mueve, la diferencia sale de tu ganancia: $400.000 al mes con 100 ventas. Te mostramos la cuenta paso a paso.\nKentra te muestra tu margen cada mes para decidir a tiempo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
-      "pilar": "educacion",
-      "layout": "carrusel",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2027-01-01",
-      "archivo": "02-carrusel",
-      "version": 2,
-      "formato": "alza de costos de enero con la cuenta del precio",
-      "gancho": "¿Quién paga el alza de costos? Tú, si no lo calculas.",
-      "primera_linea": "¿Quién paga el alza de costos?",
-      "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + captura marfil + mascota verde",
-      "modela": {
-        "referencia": "Bind México, «¿Quién paga el alza de costos?»",
-        "url": "https://www.facebook.com/ads/library/?id=2343643756175803",
-        "que_tomo": "la pregunta de enero sobre el alza de costos, resuelta con una cuenta de precio"
-      },
-      "qa_ticket": "2b80298a-01ad-4b74-ab3f-8e4f05f2cae5"
-    },
-    {
-      "id": "2027-01-01-03-historia",
-      "fecha": "2027-01-01T19:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2027-01-01/03-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "funcionalidades",
-      "layout": "captura",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2027-01-01",
-      "archivo": "03-historia",
-      "version": 2,
-      "formato": "captura real de cuentas por cobrar",
-      "gancho": "Lo que te deben, a la vista",
-      "primera_linea": "Lo que te deben, a la vista",
-      "estilo": "captura, claro, celular con la pantalla real de cuentas",
-      "modela": {
-        "referencia": "Alegra, «Tu cuenta te espera»",
-        "url": "https://www.facebook.com/ads/library/?id=1640530910653069",
-        "que_tomo": "invitar a volver a mirar la cuenta, con lo pendiente a la vista"
-      },
-      "qa_ticket": "2a829b3c-3155-48e5-b42b-1941bc167544"
-    },
-    {
-      "id": "2027-01-02-03-historia",
-      "fecha": "2027-01-02T19:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2027-01-02/03-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "funcionalidades",
-      "layout": "captura",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2027-01-02",
-      "archivo": "03-historia",
-      "version": 2,
-      "formato": "captura real de registrar un movimiento",
-      "gancho": "Anotar una venta, sin libreta",
-      "primera_linea": "Anotar una venta, sin libreta",
-      "estilo": "captura, verde, celular con la pantalla real de Nuevo Movimiento",
-      "modela": {
-        "referencia": "@negociosconval en TikTok, «Negocios que manejan todo entre 5 aplicaciones» (204x su mediana)",
-        "url": "https://www.tiktok.com/@negociosconval/video/7716351432525483284",
-        "que_tomo": "la demo de una sola app que reemplaza la libreta, mostrada con una pantalla real"
-      },
-      "qa_ticket": "ee740424-ed96-41e0-b4e0-2f8c8a79dffd"
-    },
-    {
-      "id": "2027-01-02-04-post",
-      "fecha": "2027-01-02T10:00:00-05:00",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2027-01-02/04-post.jpg"
-      ],
-      "caption": "Un cliente nuevo cuesta más que uno que vuelve.\nEn publicidad, conseguir 20 clientes nuevos cuesta $240.000; escribirle a 20 que ya te compraron, $20.000. La diferencia de $220.000 es lo que dejas de ganar si solo miras hacia afuera.\nAnota quién te compra y cuándo vuelve. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Clientes",
-      "pilar": "educacion",
-      "layout": "split",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2027-01-02",
-      "archivo": "04-post",
-      "version": 2,
-      "formato": "clientes nuevos contra clientes que vuelven",
-      "gancho": "Necesito clientes nuevos",
-      "primera_linea": "Un cliente nuevo cuesta más que uno que vuelve.",
-      "estilo": "split, blanco, frase arriba y cuenta abajo",
-      "modela": {
-        "referencia": "Alegra, «Tu cuenta te espera»",
-        "url": "https://www.facebook.com/ads/library/?id=1640530910653069",
-        "que_tomo": "invitar a volver a quien ya compró, con la cuenta de lo que cuesta cada camino"
-      },
-      "qa_ticket": "0fee375d-2f42-45ab-982e-0c159b9e3343"
-    },
-    {
-      "id": "2027-01-03-02-carrusel",
-      "fecha": "2027-01-03T12:00:00-05:00",
-      "tipo": "carrusel",
-      "imagenes": [
-        "piezas/2027-01-03/02-carrusel-1.jpg",
-        "piezas/2027-01-03/02-carrusel-2.jpg",
-        "piezas/2027-01-03/02-carrusel-3.jpg",
-        "piezas/2027-01-03/02-carrusel-4.jpg",
-        "piezas/2027-01-03/02-carrusel-5.jpg",
-        "piezas/2027-01-03/02-carrusel-6.jpg",
-        "piezas/2027-01-03/02-carrusel-7.jpg",
-        "piezas/2027-01-03/02-carrusel-8.jpg"
-      ],
-      "caption": "¿Cuánta plata necesita tu negocio para respirar?\nGastos fijos de un mes, inventario que rota y plata fiada: la cuenta paso a paso, hasta llegar a $7.000.000 de capital de trabajo.\nKentra te muestra lo que debes y lo que te deben. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #CapitalDeTrabajo",
-      "pilar": "educacion",
-      "layout": "carrusel",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2027-01-03",
-      "archivo": "02-carrusel",
-      "version": 2,
-      "formato": "capital de trabajo en cuatro pasos",
-      "gancho": "¿Cuánta plata necesita tu negocio para respirar?",
-      "primera_linea": "¿Cuánta plata necesita tu negocio para respirar?",
-      "estilo": "carrusel: portada blanco sin visual + valor navy/claro alternado + captura marfil + mascota navy",
-      "modela": {
-        "referencia": "Kame ERP, «¿Vendes y no ves la plata?»",
-        "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
-        "que_tomo": "la pregunta del dolor de caja, resuelta con una cuenta de colchón mínimo"
-      },
-      "qa_ticket": "5119ca53-3b3e-4520-b45c-cbef88aa8401"
-    },
-    {
-      "id": "2027-01-03-03-historia",
-      "fecha": "2027-01-03T19:00:00-05:00",
-      "tipo": "historia",
-      "imagenes": [
-        "piezas/2027-01-03/03-historia.jpg"
-      ],
-      "caption": "",
-      "pilar": "funcionalidades",
-      "layout": "pregunta",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2027-01-03",
-      "archivo": "03-historia",
-      "version": 2,
-      "formato": "pregunta de dónde se anotó la última venta",
-      "gancho": "¿Dónde quedó anotada tu última venta?",
-      "primera_linea": "¿Dónde quedó anotada tu última venta?",
-      "estilo": "pregunta, claro, mascota con celular",
-      "modela": {
-        "referencia": "Siigo, «Todo tu negocio en un solo lugar»",
-        "url": "https://www.facebook.com/ads/library/?id=1155808200562838",
-        "que_tomo": "la promesa de juntar todo en un solo lugar, dicha como pregunta del dolor del chat y la libreta"
-      },
-      "qa_ticket": "ade1aae1-4bc6-4c01-a10b-7bc3f428f038"
-    },
-    {
-      "id": "2027-01-03-05-post",
-      "fecha": "2027-01-03T18:00:00-05:00",
-      "tipo": "post",
-      "imagenes": [
-        "piezas/2027-01-03/05-post.jpg"
-      ],
-      "caption": "El error de enero: subir precios con miedo.\nSi tu costo por venta es $14.000, 100 ventas a $20.000 te dejan $600.000. Con el precio en $22.000 y 90 ventas, te dejan $720.000. Pierdes clientes, pero ganas más.\nHaz la cuenta de tu producto antes de decidir. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
-      "pilar": "ganancia-real",
-      "layout": "mito",
-      "destinos": [
-        "instagram",
-        "facebook"
-      ],
-      "qa": "pendiente",
-      "carpeta": "2027-01-03",
-      "archivo": "05-post",
-      "version": 2,
-      "formato": "mito vs realidad con cuenta de precio",
-      "gancho": "Si subo el precio, vendo menos y pierdo",
-      "primera_linea": "El error de enero: subir precios con miedo.",
-      "estilo": "mito, navy, dos cajas mito y realidad",
-      "modela": {
-        "referencia": "@kevinsalazarmkt en TikTok, «¿Y si subir tus precios un 10% fuera la mejor decisión para tu negocio?» (512x su mediana)",
-        "url": "https://www.tiktok.com/@kevinsalazarmkt/video/7714728321052904725",
-        "que_tomo": "la regla contraintuitiva de subir el precio, resuelta con la cuenta de cuánto queda al final"
-      },
-      "qa_ticket": "3c31b289-7d45-49e6-ab30-bdf4e57e5e97"
-    }
-  ]
+ "zona_horaria": "America/Bogota",
+ "piezas": [
+  {
+   "id": "2026-10-25-04-post",
+   "fecha": "2026-10-25T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2026-10-25/04-post.jpg"
+   ],
+   "caption": "Un jugo de $9.000 no te deja $9.000.\n\nEn el tiquete: fruta $2.400, vaso, hielo y azúcar $1.000, luz y arriendo por vaso $1.100 y tus 10 minutos $1.500. Te quedan $3.000 por jugo (33 %). Con 60 al día, $180.000 que sí son tuyos.\n\nRegistra cada venta y cada gasto y mira cuánto te queda de verdad. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Precios",
+   "pilar": "educacion",
+   "layout": "recibo",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "descartado",
+   "carpeta": "2026-10-25",
+   "archivo": "04-post",
+   "version": 2,
+   "formato": "tiquete con el desglose de un producto (recibo)",
+   "gancho": "¿Me deja dinero vender jugos?",
+   "primera_linea": "¿Me deja dinero vender jugos?",
+   "estilo": "recibo, blanco, tiquete de papel centrado con zigzag y nota debajo, sin mascota",
+   "modela": {
+    "referencia": "@rossybouchot, TikTok «¿Me deja dinero vender pizza?» (2,1M vistas, 124x su mediana)",
+    "url": "https://www.tiktok.com/@rossybouchot/video/7694688337851878677",
+    "que_tomo": "la pregunta directa de si el producto deja dinero y el desglose de costos uno por uno, aterrizado a un jugo de barrio"
+   },
+   "qa_ticket": "c68835fe-7e94-41e9-b650-ade2a40743bb",
+   "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
+  },
+  {
+   "id": "2026-10-25-02-carrusel",
+   "fecha": "2026-10-25T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2026-10-25/02-carrusel-1.jpg",
+    "piezas/2026-10-25/02-carrusel-2.jpg",
+    "piezas/2026-10-25/02-carrusel-3.jpg",
+    "piezas/2026-10-25/02-carrusel-4.jpg",
+    "piezas/2026-10-25/02-carrusel-5.jpg",
+    "piezas/2026-10-25/02-carrusel-6.jpg",
+    "piezas/2026-10-25/02-carrusel-7.jpg",
+    "piezas/2026-10-25/02-carrusel-8.jpg"
+   ],
+   "caption": "«Convertí $200.000 en $1.600.000.» ¿Seguro?\n\nEn este carrusel, la cuenta completa de un lote de fresas con chocolate: 80 cajas a $20.000 son $1.600.000 de venta, pero empaques, comisiones, gas y tus 16 horas suman $500.000 más. Quedan $900.000 (56 %): 4,5 veces lo invertido, no 8.\n\nKentra te muestra cuánto te quedó del mes, no solo cuánto entró. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Pasteleria #NegocioPropio",
+   "pilar": "educacion",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "descartado",
+   "carpeta": "2026-10-25",
+   "archivo": "02-carrusel",
+   "version": 3,
+   "formato": "tutorial paso a paso con cuenta (carrusel 8 slides)",
+   "gancho": "¿$200.000 se vuelven $1.600.000? La cuenta completa del lote",
+   "primera_linea": "¿$200.000 se vuelven $1.600.000?",
+   "estilo": "carrusel: portada marfil sin visual, slides valor navy/claro con tarjeta de cifras a 40 px, slide 6 verde con bullets, slide 7 dato claro con las tres cifras del mes, cierre mascota navy con celular de espaldas (sin pantalla)",
+   "modela": {
+    "referencia": "@frutillas.unlam, TikTok «Te enseño a convertir $20mil en 160,000» (1,2M vistas, 25x su mediana)",
+    "url": "https://www.tiktok.com/@frutillas.unlam/video/7699206775156772117",
+    "que_tomo": "el gancho de inversión a resultado con cifras y el desglose de costos; Kentra añade los costos que el video no cuenta (empaque, comisión, tus horas)"
+   },
+   "qa_ticket": "8757799d-1c12-4313-ab34-1d70758ade71",
+   "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
+  },
+  {
+   "id": "2026-10-26-02-carrusel",
+   "fecha": "2026-10-26T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2026-10-26/02-carrusel-1.jpg",
+    "piezas/2026-10-26/02-carrusel-2.jpg",
+    "piezas/2026-10-26/02-carrusel-3.jpg",
+    "piezas/2026-10-26/02-carrusel-4.jpg",
+    "piezas/2026-10-26/02-carrusel-5.jpg",
+    "piezas/2026-10-26/02-carrusel-6.jpg",
+    "piezas/2026-10-26/02-carrusel-7.jpg",
+    "piezas/2026-10-26/02-carrusel-8.jpg"
+   ],
+   "caption": "Los insumos suben. Tu carta, no. Y el que paga la diferencia eres tú.\n\nEn este carrusel, la cuenta con un plato de $28.000: con insumos 12 % más caros pasa de dejarte $4.800 a $3.450. En 1.200 platos al mes son $1.620.000 menos. Subir el plato a $29.500 (un 5 %) recupera la ganancia.\n\nRegistra ventas y gastos y Kentra te muestra cuánto te quedó en el mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #Precios",
+   "pilar": "verticales",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "descartado",
+   "carpeta": "2026-10-26",
+   "archivo": "02-carrusel",
+   "version": 3,
+   "formato": "tutorial paso a paso con cuenta (carrusel 8 slides)",
+   "gancho": "Subieron los insumos. ¿Subes el precio o aguantas?",
+   "primera_linea": "Los insumos suben. Tu carta, no. Y el que paga la diferencia eres tú.",
+   "estilo": "carrusel: portada verdeoscuro sin visual, slides valor navy/claro con tarjeta de cifras, slide 7 dato claro con las tres cifras del mes (sin pantalla), cierre mascota navy",
+   "modela": {
+    "referencia": "@andresgarzam, skit «Si me costó $1 lo vendo a $2» (1,1M vistas, 4,6x su mediana)",
+    "url": "https://www.instagram.com/reel/DeKkJTezmsk/",
+    "que_tomo": "la corrección del precio puesto por costo: la cuenta completa (insumos + otros costos + lo que debe dejar) antes de fijar el nuevo precio"
+   },
+   "qa_ticket": "c6780e40-0bad-433c-b8e4-6a564ee296c7",
+   "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
+  },
+  {
+   "id": "2026-10-27-01-historia",
+   "fecha": "2026-10-27T08:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2026-10-27/01-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "objeciones",
+   "layout": "chat",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "descartado",
+   "version": 2,
+   "formato": "pantallazo de chat con cliente difícil",
+   "gancho": "«¿Me lo dejas en $80.000?»",
+   "primera_linea": "«¿Me lo dejas en $80.000?»",
+   "estilo": "chat, menta, tarjeta de chat con cabecera navy, sin mascota",
+   "modela": {
+    "referencia": "@omarrosmen, TikTok humor del cliente que debe (789K vistas)",
+    "url": "https://www.tiktok.com/@omarrosmen/video/7695931047900417332",
+    "que_tomo": "el pantallazo de chat con el cliente difícil y la respuesta con la cuenta hecha"
+   },
+   "carpeta": "2026-10-27",
+   "archivo": "01-historia",
+   "qa_ticket": "c39144f0-0ca8-4fb3-9a49-9bf0b278d8ba",
+   "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
+  },
+  {
+   "id": "2026-10-27-04-post",
+   "fecha": "2026-10-27T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2026-10-27/04-post.jpg"
+   ],
+   "caption": "Cobrar $3.600.000 no es ganar $3.600.000.\n\nEn la barra, cómo repartió el mes un diseñador independiente: 10 % en herramientas y software, 15 % apartado para impuestos, 15 % al colchón de los meses flojos, 10 % a las cuotas del computador y 50 % de sueldo: $1.800.000.\n\nCuando cada peso tiene nombre, el sueldo deja de ser «lo que sobra». Kentra te muestra ese reparto cada mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Freelancer #NegocioPropio",
+   "pilar": "ganancia-real",
+   "layout": "reparto",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "descartado",
+   "version": 2,
+   "formato": "reparto de una cifra (barra apilada)",
+   "gancho": "Cobró $3.600.000 en octubre. ¿Cuánto fue su sueldo?",
+   "primera_linea": "Cobrar $3.600.000 no es ganar $3.600.000.",
+   "estilo": "reparto, marfil, barra apilada + leyenda, sin mascota",
+   "modela": {
+    "referencia": "@davisemprende, TikTok reparto de lo ganado en la semana (1,2M vistas)",
+    "url": "https://www.tiktok.com/@davisemprende/video/7689979728387738901",
+    "que_tomo": "el reparto real de lo que entró con una cifra concreta y el sueldo como una parte más"
+   },
+   "carpeta": "2026-10-27",
+   "archivo": "04-post",
+   "qa_ticket": "459082d0-5c65-42b8-bb55-ac587ca826c2",
+   "nota": "DEVUELTO por Karol y su hora ya pasó: no se rehace"
+  },
+  {
+   "id": "2026-10-27-02-carrusel",
+   "fecha": "2026-10-27T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2026-10-27/02-carrusel-1.jpg",
+    "piezas/2026-10-27/02-carrusel-2.jpg",
+    "piezas/2026-10-27/02-carrusel-3.jpg",
+    "piezas/2026-10-27/02-carrusel-4.jpg",
+    "piezas/2026-10-27/02-carrusel-5.jpg",
+    "piezas/2026-10-27/02-carrusel-6.jpg",
+    "piezas/2026-10-27/02-carrusel-7.jpg",
+    "piezas/2026-10-27/02-carrusel-8.jpg"
+   ],
+   "caption": "¿A cuánto lo vendes? Responde antes de deslizar.\n\n5 retos de precio con su cuenta: el costo + 25 % que no da 25 % de margen, el descuento del 15 % que se lleva el 75 % de la ganancia, la app que cobra antes que tú, el pedido grande con rebaja y la subida de precio que vende menos y gana más.\n\nEn el slide 7, la cuenta del canal: la comisión del 25 % deja $25 de ganancia. Kentra te muestra la ganancia real de cada mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios #Pymes",
+   "pilar": "educacion",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "version": 3,
+   "qa_ticket": "e579d432-b123-4984-8385-677f82c7cbc7",
+   "formato": "reto numérico con respuesta por slide",
+   "gancho": "¿A cuánto lo vendes? 5 precios a ojo",
+   "primera_linea": "¿A cuánto lo vendes? Responde antes de deslizar.",
+   "estilo": "carrusel noche/menta con retos, cierre mascota teléfono",
+   "modela": {
+    "referencia": "@raquintetips, reel reto «¿a cuánto lo vendes?»",
+    "url": "https://www.instagram.com/reel/DeSCyLjx9Zj/",
+    "que_tomo": "reto con opciones y cuenta"
+   }
+  },
+  {
+   "id": "reserva-2026-11-02-01-post",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/reserva-2026-11-02/01-post.jpg"
+   ],
+   "caption": "Un negocio funciona cuando alguien vende y alguien anota.\n\nSi eres tú solo, las dos tareas son tuyas. Kentra te muestra tu ganancia real del mes en una sola pantalla para que anotar no sea el trabajo pesado. Desde $15/mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio #Pymes",
+   "pilar": "educacion",
+   "layout": "tweet",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "aprobado",
+   "version": 3,
+   "reserva": true,
+   "formato": "tarjeta de postura (tweet): reparto de roles del dueño",
+   "gancho": "En un buen equipo uno vende y otro anota; si eres solo tú, haces los dos",
+   "primera_linea": "Un negocio funciona cuando alguien vende y alguien anota.",
+   "estilo": "tweet, navy, tarjeta blanca centrada con pie, sin mascota",
+   "modela": {
+    "referencia": "@thepartybox.usa, reel «la pareja perfecta dueños de negocio» (1,1M vistas, 290x su mediana)",
+    "url": "https://www.instagram.com/reel/De0F2YWi-dY",
+    "que_tomo": "reparto de roles entre dueños en una frase con pose; aquí vender vs anotar"
+   },
+   "carpeta": "reserva-2026-11-02",
+   "archivo": "01-post",
+   "qa_ticket": "380795ac-0dac-48f1-97b8-4e9546b7e21f"
+  },
+  {
+   "id": "2026-10-26-04-post",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2026-10-26/04-post.jpg"
+   ],
+   "caption": "Lo que ya vendiste y todavía no es tuyo tiene nombre: cuentas por cobrar.\n\nEn la pizarra, cuatro trabajos entregados y sin cobrar: $650.000, $480.000, $920.000 y $250.000, el más viejo de hace 34 días. En total $2.300.000 que salieron del negocio y aún no vuelven.\n\nKentra guarda cada cuenta por cobrar con su fecha límite, te avisa cuando vence y la registra sola cuando la marcas como cobrada.\n\nDesde $15/mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Cobros #NegocioPropio",
+   "pilar": "funcionalidades",
+   "layout": "pizarra",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "aprobado",
+   "carpeta": "2026-10-26",
+   "archivo": "04-post",
+   "version": 2,
+   "formato": "pizarra con la cuenta de lo que le deben (cuentas por cobrar)",
+   "gancho": "Le deben $2.300.000 y no lo tiene anotado",
+   "primera_linea": "Lo que ya vendiste y todavía no es tuyo tiene nombre: cuentas por cobrar.",
+   "estilo": "pizarra, marfil, pizarra blanca centrada con el total encerrado en verde, sin mascota",
+   "modela": {
+    "referencia": "@oscarfigueroa340, TikTok «Me regresaron el camión que vendí y hoy debo un millón y medio» (3,5M vistas, 5,4x su mediana)",
+    "url": "https://www.tiktok.com/@oscarfigueroa340/video/7698143038916414740",
+    "que_tomo": "abrir con la cifra de la deuda en el primer segundo (aquí: lo que le deben) y después mostrar la cuenta completa"
+   },
+   "qa_ticket": "c94db749-0c9f-4f73-a7fe-6aafd111fbf2",
+   "origen_fecha": "2026-10-26T10:00:00-05:00",
+   "reserva": true
+  },
+  {
+   "id": "2026-10-26-03-historia",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2026-10-26/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "educacion",
+   "layout": "mito",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "aprobado",
+   "carpeta": "2026-10-26",
+   "archivo": "03-historia",
+   "version": 3,
+   "formato": "mito vs realidad",
+   "gancho": "«Mucha venta = mucha ganancia»",
+   "primera_linea": "«Mucha venta = mucha ganancia.»",
+   "estilo": "mito, noche, dos cajas apiladas (mito rojo / realidad verde) sin título, sin mascota",
+   "modela": {
+    "referencia": "@alrinconoficial, «Un streamer famoso NO te va a salvar el negocio» (867K vistas, 57,9x su mediana)",
+    "url": "https://www.tiktok.com/@alrinconoficial/video/7699918929115843861",
+    "que_tomo": "la postura fuerte contra una creencia del dueño (vender más = ganar más), respondida con una cifra demo: el 9 % de $12.000.000"
+   },
+   "qa_ticket": "590038d5-189f-4eb7-9f50-48bcae18529c",
+   "origen_fecha": "2026-10-26T19:00:00-05:00",
+   "reserva": true
+  },
+  {
+   "id": "reserva-2026-11-09-01-post",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/reserva-2026-11-09/01-post.jpg"
+   ],
+   "caption": "Facturaste $2.000.000. No son $2.000.000 para ti.\n\nLa cuenta: facturaste $2.000.000, gastaste $1.740.000 en costos y gastos, y te quedan $260.000, el 13 %.\n\nMira tu ganancia real desde $15/mes. {CTA}\n\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes #NegocioPropio #Ganancia",
+   "pilar": "ganancia-real",
+   "layout": "dato",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "aprobado",
+   "version": 1,
+   "formato": "dato con la cuenta resuelta (reserva)",
+   "gancho": "Facturaste $2.000.000: cuánto es tuyo",
+   "primera_linea": "Facturaste $2.000.000. No son $2.000.000 para ti.",
+   "estilo": "dato, blanco, tres cifras, sin mascota",
+   "modela": {
+    "referencia": "@angelpintoflores, «8 series de FINANZAS» (1,5M vistas, 153x su mediana)",
+    "url": "https://www.instagram.com/reel/DewxYdmRZu0",
+    "que_tomo": "la cifra de resultado en primer plano; aquí facturado contra lo que queda"
+   },
+   "carpeta": "reserva-2026-11-09",
+   "archivo": "01-post",
+   "reserva": true,
+   "qa_ticket": "6fa09340-65b1-40c4-bbb3-2e8eff70ea10"
+  },
+  {
+   "id": "reserva-2026-11-09-02-historia",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/reserva-2026-11-09/02-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "ganancia-real",
+   "layout": "pregunta",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "aprobado",
+   "version": 1,
+   "formato": "pregunta grande (reserva)",
+   "gancho": "Cuánto te quedó este mes",
+   "primera_linea": "¿Cuánto te quedó este mes, no cuánto vendiste?",
+   "estilo": "pregunta, verde, sin mascota, botón al quiz",
+   "modela": {
+    "referencia": "@fanto.fn, frase en texto sobre fondo (912 mil vistas, 5,9x su mediana)",
+    "url": "https://www.tiktok.com/@fanto.fn/video/7698161297950641429",
+    "que_tomo": "identidad del dueño en una línea; aquí quedar contra vender"
+   },
+   "carpeta": "reserva-2026-11-09",
+   "archivo": "02-historia",
+   "reserva": true,
+   "qa_ticket": "87c54bc9-ce0a-4de4-bd2f-ede56e48ac1c"
+  },
+  {
+   "id": "2026-10-26-01-historia",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2026-10-26/01-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "ganancia-real",
+   "layout": "tweet",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "aprobado",
+   "carpeta": "2026-10-26",
+   "archivo": "01-historia",
+   "version": 3,
+   "formato": "tarjeta de postura (tweet)",
+   "gancho": "«Vendí bien el fin de semana»: la mitad ya tiene dueño",
+   "primera_linea": "«Vendí bien el fin de semana.»",
+   "estilo": "tweet, verdeoscuro, tarjeta blanca centrada con pie y @kentra.pro a 40 px, sin mascota",
+   "modela": {
+    "referencia": "@tukutukuperu, reel «feliz con la venta y recuerdo que tengo que reinvertir» (780K vistas, 1355x su mediana)",
+    "url": "https://www.instagram.com/reel/DemccisR8if",
+    "que_tomo": "el dolor relatable del dueño: la venta ya está comprometida antes de gastarla"
+   },
+   "qa_ticket": "dcacbdf9-1dab-463c-a6fe-0e6338760a01",
+   "origen_fecha": "2026-10-26T08:00:00-05:00",
+   "reserva": true
+  },
+  {
+   "id": "2026-12-30-04-post",
+   "fecha": "2026-12-30T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2026-12-30/04-post.jpg"
+   ],
+   "caption": "Terminar un precio en 900 tiene un porqué.\nEl cerebro lee 19.900 pesos más cerca de 19.000 pesos que de 20.000 pesos, y por eso tantos negocios lo usan. Pero lo que importa es lo que queda después de costos y gastos de ese precio.\nPonle precio con tu cuenta delante. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+   "pilar": "educacion",
+   "layout": "precio",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2026-12-30",
+   "archivo": "04-post",
+   "version": 3,
+   "formato": "dato curioso de precios",
+   "gancho": "El cerebro lee 19.900 pesos cerca de 19.000 pesos",
+   "primera_linea": "Terminar un precio en 900 tiene un porqué.",
+   "estilo": "precio, claro, etiqueta grande de precio sin mascota",
+   "modela": {
+    "referencia": "@starlinmys en Instagram, «Por esto los precios son 0.99 y no 1.00» (59,5x su mediana)",
+    "url": "https://www.instagram.com/reel/Dg0IpNNTdUp",
+    "que_tomo": "el dato curioso de precios cotidianos que la gente comparte"
+   },
+   "qa_ticket": "256cc82d-96f5-4852-91ee-fff4e147a2e7"
+  },
+  {
+   "id": "2026-12-31-04-post",
+   "fecha": "2026-12-31T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2026-12-31/04-post.jpg"
+   ],
+   "caption": "Diciembre casi cerrado, y se ve así.\nLa captura es de la cuenta demo de Kentra: ingresos de 6.459.000 pesos, gastos de 3.745.000 pesos y un resultado del mes de 2.714.000 pesos.\nEn Kentra la ves siempre al día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #CierreDeAño",
+   "pilar": "funcionalidades",
+   "layout": "captura",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2026-12-31",
+   "archivo": "04-post",
+   "version": 3,
+   "formato": "pantalla de la app del mes",
+   "gancho": "Diciembre: entró, salió, quedó",
+   "primera_linea": "Diciembre casi cerrado, y se ve así.",
+   "estilo": "captura real de la cuenta demo (resultados de diciembre, recorte), tema claro, sin mockup dibujado",
+   "modela": {
+    "referencia": "Chipax, «Cierra el año con todo claro»",
+    "url": "https://www.facebook.com/ads/library/?id=1678696800617746",
+    "que_tomo": "la promesa de cerrar el año con todo claro, mostrada con una pantalla real de la app"
+   },
+   "qa_ticket": "4db13d68-b442-47d0-9989-bdd9e8c8b2ad"
+  },
+  {
+   "id": "2026-12-31-05-post",
+   "fecha": "2026-12-31T18:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2026-12-31/05-post.jpg"
+   ],
+   "caption": "Cerramos 2026 con una sola idea.\nQue en 2027 sepas cada mes cuánto te quedó, no solo cuánto vendiste. Gracias por acompañarnos este año.\nFeliz año nuevo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores",
+   "pilar": "marca",
+   "layout": "mascota",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2026-12-31",
+   "archivo": "05-post",
+   "version": 3,
+   "formato": "saludo de año nuevo",
+   "gancho": "Gracias por este año",
+   "primera_linea": "Cerramos 2026 con una sola idea.",
+   "estilo": "mascota con teléfono (sin cifras), tema verde, botón con cierre",
+   "modela": {
+    "referencia": "Siigo, «Prepara tu facturación para fin de año» (anuncio activo desde el 8 dic)",
+    "url": "https://www.facebook.com/ads/library/?id=2918688185183237",
+    "que_tomo": "El mensaje de temporada que habla del cierre del año y mira hacia el siguiente; aquí en tono de agradecimiento con una sola promesa para 2027"
+   },
+   "qa_ticket": "f300c9c1-42de-4677-93e6-d65e071fa78a"
+  },
+  {
+   "id": "2027-01-01-02-carrusel",
+   "fecha": "2027-01-01T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2027-01-01/02-carrusel-1.jpg",
+    "piezas/2027-01-01/02-carrusel-2.jpg",
+    "piezas/2027-01-01/02-carrusel-3.jpg",
+    "piezas/2027-01-01/02-carrusel-4.jpg",
+    "piezas/2027-01-01/02-carrusel-5.jpg",
+    "piezas/2027-01-01/02-carrusel-6.jpg",
+    "piezas/2027-01-01/02-carrusel-7.jpg",
+    "piezas/2027-01-01/02-carrusel-8.jpg"
+   ],
+   "caption": "¿Quién paga el alza de costos?\nUn proveedor sube 8 % y, si tu precio no se mueve, la diferencia sale de tu ganancia: 400.000 pesos al mes con 100 ventas. Te mostramos la cuenta paso a paso.\nKentra te muestra tu margen cada mes para decidir a tiempo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+   "pilar": "educacion",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-01",
+   "archivo": "02-carrusel",
+   "version": 3,
+   "formato": "alza de costos de enero con la cuenta del precio",
+   "gancho": "¿Quién paga el alza de costos? Tú, si no lo calculas.",
+   "primera_linea": "¿Quién paga el alza de costos?",
+   "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + captura marfil + mascota verde",
+   "modela": {
+    "referencia": "Bind México, «¿Quién paga el alza de costos?»",
+    "url": "https://www.facebook.com/ads/library/?id=2343643756175803",
+    "que_tomo": "la pregunta de enero sobre el alza de costos, resuelta con una cuenta de precio"
+   },
+   "qa_ticket": "2b80298a-01ad-4b74-ab3f-8e4f05f2cae5"
+  },
+  {
+   "id": "2027-01-01-03-historia",
+   "fecha": "2027-01-01T19:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-01/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "funcionalidades",
+   "layout": "captura",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-01",
+   "archivo": "03-historia",
+   "version": 3,
+   "formato": "POV de emprendedor (meme) con captura real",
+   "gancho": "POV: abres el cuaderno de fiados y nada cuadra",
+   "primera_linea": "POV: abres el cuaderno de fiados",
+   "estilo": "captura, claro, celular con la pantalla real de cuentas",
+   "modela": {
+    "referencia": "@arte.boutique en TikTok, «Todos los emprendedores antes de irse a surtir» (515x su mediana, POV de emprendedor)",
+    "url": "https://www.tiktok.com/@arte.boutique/video/7716622486351236404",
+    "que_tomo": "El formato POV de emprendedor con una escena que todos reconocen; aquí el cuaderno de fiados que no cuadra"
+   },
+   "qa_ticket": "2a829b3c-3155-48e5-b42b-1941bc167544"
+  },
+  {
+   "id": "2027-01-02-03-historia",
+   "fecha": "2027-01-02T19:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-02/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "funcionalidades",
+   "layout": "captura",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-02",
+   "archivo": "03-historia",
+   "version": 3,
+   "formato": "captura real de registrar un movimiento",
+   "gancho": "Anotar una venta, sin libreta",
+   "primera_linea": "Anotar una venta, sin libreta",
+   "estilo": "captura, verde, celular con la pantalla real de Nuevo Movimiento · captura con cuenta «Cuenta principal» (sin banco real)",
+   "modela": {
+    "referencia": "@negociosconval en TikTok, «Negocios que manejan todo entre 5 aplicaciones» (204x su mediana)",
+    "url": "https://www.tiktok.com/@negociosconval/video/7716351432525483284",
+    "que_tomo": "la demo de una sola app que reemplaza la libreta, mostrada con una pantalla real"
+   },
+   "qa_ticket": "ee740424-ed96-41e0-b4e0-2f8c8a79dffd"
+  },
+  {
+   "id": "2027-01-02-04-post",
+   "fecha": "2027-01-02T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-02/04-post.jpg"
+   ],
+   "caption": "Un cliente nuevo cuesta más que uno que vuelve.\nEn publicidad, conseguir 20 clientes nuevos cuesta 240.000 pesos; escribirle a 20 que ya te compraron, 20.000 pesos. La diferencia de 220.000 pesos es lo que dejas de ganar si solo miras hacia afuera.\nAnota quién te compra y cuándo vuelve. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Clientes",
+   "pilar": "educacion",
+   "layout": "split",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-02",
+   "archivo": "04-post",
+   "version": 3,
+   "formato": "clientes nuevos contra clientes que vuelven",
+   "gancho": "Necesito clientes nuevos",
+   "primera_linea": "Un cliente nuevo cuesta más que uno que vuelve.",
+   "estilo": "split, blanco, frase arriba y cuenta abajo",
+   "modela": {
+    "referencia": "Alegra, «Tu cuenta te espera»",
+    "url": "https://www.facebook.com/ads/library/?id=1640530910653069",
+    "que_tomo": "invitar a volver a quien ya compró, con la cuenta de lo que cuesta cada camino"
+   },
+   "qa_ticket": "0fee375d-2f42-45ab-982e-0c159b9e3343"
+  },
+  {
+   "id": "2027-01-03-02-carrusel",
+   "fecha": "2027-01-03T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2027-01-03/02-carrusel-1.jpg",
+    "piezas/2027-01-03/02-carrusel-2.jpg",
+    "piezas/2027-01-03/02-carrusel-3.jpg",
+    "piezas/2027-01-03/02-carrusel-4.jpg",
+    "piezas/2027-01-03/02-carrusel-5.jpg",
+    "piezas/2027-01-03/02-carrusel-6.jpg",
+    "piezas/2027-01-03/02-carrusel-7.jpg",
+    "piezas/2027-01-03/02-carrusel-8.jpg"
+   ],
+   "caption": "¿Cuánta plata necesita tu negocio para respirar?\nGastos fijos de un mes, inventario que rota y plata fiada: la cuenta paso a paso, hasta llegar a 7.000.000 pesos de capital de trabajo.\nKentra te muestra lo que debes y lo que te deben. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #CapitalDeTrabajo",
+   "pilar": "educacion",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-03",
+   "archivo": "02-carrusel",
+   "version": 3,
+   "formato": "capital de trabajo en cuatro pasos",
+   "gancho": "¿Cuánta plata necesita tu negocio para respirar?",
+   "primera_linea": "¿Cuánta plata necesita tu negocio para respirar?",
+   "estilo": "carrusel: portada blanco sin visual + valor navy/claro alternado + captura marfil + mascota navy",
+   "modela": {
+    "referencia": "Kame ERP, «¿Vendes y no ves la plata?»",
+    "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
+    "que_tomo": "la pregunta del dolor de caja, resuelta con una cuenta de colchón mínimo"
+   },
+   "qa_ticket": "5119ca53-3b3e-4520-b45c-cbef88aa8401"
+  },
+  {
+   "id": "2027-01-03-03-historia",
+   "fecha": "2027-01-03T19:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-03/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "funcionalidades",
+   "layout": "pregunta",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-03",
+   "archivo": "03-historia",
+   "version": 3,
+   "formato": "pregunta de dónde se anotó la última venta",
+   "gancho": "¿Dónde quedó anotada tu última venta?",
+   "primera_linea": "¿Dónde quedó anotada tu última venta?",
+   "estilo": "pregunta, claro, mascota con celular",
+   "modela": {
+    "referencia": "Siigo, «Todo tu negocio en un solo lugar»",
+    "url": "https://www.facebook.com/ads/library/?id=1155808200562838",
+    "que_tomo": "la promesa de juntar todo en un solo lugar, dicha como pregunta del dolor del chat y la libreta"
+   },
+   "qa_ticket": "ade1aae1-4bc6-4c01-a10b-7bc3f428f038"
+  },
+  {
+   "id": "2027-01-03-05-post",
+   "fecha": "2027-01-03T18:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-03/05-post.jpg"
+   ],
+   "caption": "El error de enero: subir precios con miedo.\nSi tu costo por venta es 14.000 pesos, 100 ventas a 20.000 pesos te dejan 600.000 pesos. Con el precio en 22.000 pesos y 90 ventas, te dejan 720.000 pesos. Pierdes clientes, pero ganas más.\nHaz la cuenta de tu producto antes de decidir. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+   "pilar": "ganancia-real",
+   "layout": "mito",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-03",
+   "archivo": "05-post",
+   "version": 3,
+   "formato": "mito vs realidad con cuenta de precio",
+   "gancho": "Si subo el precio, vendo menos y pierdo",
+   "primera_linea": "El error de enero: subir precios con miedo.",
+   "estilo": "mito, navy, dos cajas mito y realidad",
+   "modela": {
+    "referencia": "@kevinsalazarmkt en TikTok, «¿Y si subir tus precios un 10% fuera la mejor decisión para tu negocio?» (512x su mediana)",
+    "url": "https://www.tiktok.com/@kevinsalazarmkt/video/7714728321052904725",
+    "que_tomo": "la regla contraintuitiva de subir el precio, resuelta con la cuenta de cuánto queda al final"
+   },
+   "qa_ticket": "3c31b289-7d45-49e6-ab30-bdf4e57e5e97"
+  }
+ ]
 }

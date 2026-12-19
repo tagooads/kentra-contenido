@@ -17,21 +17,21 @@
    "tema": "navy",
    "num": 1,
    "titulo": "Lo que pagabas",
-   "texto": "Un producto que te costaba $50.000 y vendías en $80.000.",
+   "texto": "Un producto que te costaba 50.000 pesos y vendías en 80.000 pesos.",
    "ejemplo": {
     "filas": [
      [
       "Precio",
-      "$80.000"
+      "80.000 pesos"
      ],
      [
       "Costo",
-      "−$50.000",
+      "−50.000 pesos",
       "rojo"
      ],
      [
       "Te quedaba",
-      "$30.000"
+      "30.000 pesos"
      ]
     ]
    }
@@ -46,12 +46,12 @@
     "filas": [
      [
       "Costo nuevo",
-      "−$54.000",
+      "−54.000 pesos",
       "rojo"
      ],
      [
       "Te queda",
-      "$26.000"
+      "26.000 pesos"
      ]
     ]
    }
@@ -66,15 +66,15 @@
     "filas": [
      [
       "Antes",
-      "$3.000.000"
+      "3.000.000 pesos"
      ],
      [
       "Ahora",
-      "$2.600.000"
+      "2.600.000 pesos"
      ],
      [
       "Pierdes",
-      "−$400.000",
+      "−400.000 pesos",
       "rojo"
      ]
     ]
@@ -85,16 +85,16 @@
    "tema": "claro",
    "num": 4,
    "titulo": "Lo que necesitas subir",
-   "texto": "Para recuperar tus $30.000 de ganancia, el precio debe llegar a $84.000.",
+   "texto": "Para recuperar tus 30.000 pesos de ganancia, el precio debe llegar a 84.000 pesos.",
    "ejemplo": {
     "filas": [
      [
       "Costo nuevo",
-      "$54.000"
+      "54.000 pesos"
      ],
      [
       "Precio para recuperar",
-      "$84.000"
+      "84.000 pesos"
      ],
      [
       "Alza al cliente",
@@ -113,11 +113,11 @@
     "filas": [
      [
       "Subir 5 %",
-      "+$400.000"
+      "+400.000 pesos"
      ],
      [
       "Otro proveedor",
-      "+$250.000"
+      "+250.000 pesos"
      ]
     ]
    }
@@ -143,7 +143,7 @@
    "mascota": "app",
    "tam": "media",
    "cta": {
-    "texto": "kentra.pro",
+    "texto": "Entra a kentra.pro y empieza hoy",
     "boton": true
    }
   }

@@ -10,25 +10,25 @@
   "play": false
  },
  "abajo": {
-  "kicker": "La cuenta de 20 ventas de $50.000",
+  "kicker": "20 ventas de 50.000 pesos",
   "filas": [
    [
-    "Costo de conseguir 20 clientes nuevos",
-    "−$240.000"
+    "Conseguir 20 clientes nuevos",
+    "−240.000 pesos"
    ],
    [
-    "Costo de que 20 vuelvan a comprar",
-    "−$20.000"
+    "Que 20 vuelvan a comprar",
+    "−20.000 pesos"
    ],
    [
     "Diferencia a tu favor",
-    "$220.000",
+    "220.000 pesos",
     "res"
    ]
   ]
  },
  "cta": {
-  "texto": "kentra.pro",
+  "texto": "Entra a kentra.pro y empieza hoy",
   "boton": false
  },
  "ajustar": true

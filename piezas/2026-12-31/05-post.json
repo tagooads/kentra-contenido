@@ -4,9 +4,9 @@
  "tema": "verde",
  "titulo": "Gracias por este año. **Que en 2027 sepas cada mes cuánto te quedó.**",
  "sub": "Feliz año nuevo de parte de todo el equipo de Kentra.",
- "mascota": "app",
+ "mascota": "telefono",
  "cta": {
-  "texto": "kentra.pro",
-  "boton": false
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": true
  }
 }
