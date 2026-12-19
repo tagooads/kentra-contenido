@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 66 piezas agendadas.
 
 
 ## Sábado 19/12
-
-**18:00 — Post** · precio · `2026-12-19-05-post`
-
-<img src="piezas/2026-12-19/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Dos negocios, dos cajas y una sola cabeza para llevar las cuentas.
-Con Kentra Business manejas hasta 3 negocios, cada uno con sus propias cuentas y su moneda, y trabajas con hasta 3 personas de tu equipo.
-US$30/mes, sin permanencia. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes #NegocioPropio
-
-</details>
 
 **19:00 — Historia** · funcionalidades · `2026-12-19-03-historia`
 
@@ -671,9 +658,9 @@ Con Kentra esas cuatro cosas ya están en pantalla. 👉 [link de la bio en Inst
 
 ## Últimas publicadas
 
+- sábado 19/12 · 18:00 · Post `2026-12-19-05-post` · IG ✓ · FB ✓
 - sábado 19/12 · 12:00 · Carrusel `2026-12-19-02-carrusel` · IG ✓ · FB ✓
 - sábado 19/12 · 10:00 · Post `2026-12-19-04-post` · IG ✓ · FB ✓
 - sábado 19/12 · 08:00 · Historia `2026-12-19-01-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 19:00 · Historia `2026-12-18-03-historia` · IG ✓ · FB ✓
 - viernes 18/12 · 18:00 · Post `2026-12-18-05-post` · IG ✓ · FB ✓
-- viernes 18/12 · 12:00 · Carrusel `2026-12-18-02-carrusel` · IG ✓ · FB ✓
