@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 72 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 71 piezas agendadas.
 
 
 ## Domingo 20/12
-
-**12:00 — Carrusel** · verticales · `2026-12-20-02-carrusel`
-
-<img src="piezas/2026-12-20/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-20/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Vendes una prenda en $89.000 y crees que te quedan $48.000. Desliza.
-En el ejemplo: costo $41.000, comisión del datáfono $2.670, bolsa y etiqueta $1.800, reserva por cambios $4.450 y publicidad $6.500 por prenda. Costos totales: $56.420. Te quedan $32.580.
-Haz esta cuenta con tu prenda más vendida. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline #NegocioPropio
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-20-05-post`
 
@@ -733,9 +720,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- domingo 20/12 · 12:00 · Carrusel `2026-12-20-02-carrusel` · IG ✓ · FB ✓
 - domingo 20/12 · 10:00 · Post `2026-12-20-04-post` · IG ✓ · FB ✓
 - domingo 20/12 · 08:00 · Historia `2026-12-20-01-historia` · IG ✓ · FB ✓
 - sábado 19/12 · 19:00 · Historia `2026-12-19-03-historia` · IG ✓ · FB ✓
 - sábado 19/12 · 18:00 · Post `2026-12-19-05-post` · IG ✓ · FB ✓
 - sábado 19/12 · 12:00 · Carrusel `2026-12-19-02-carrusel` · IG ✓ · FB ✓
-- sábado 19/12 · 10:00 · Post `2026-12-19-04-post` · IG ✓ · FB ✓
