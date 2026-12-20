@@ -1,21 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 71 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 70 piezas agendadas.
 
 
 ## Domingo 20/12
-
-**18:00 — Post** · ganancia-real · `2026-12-20-05-post`
-
-<img src="piezas/2026-12-20/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Lo que aparece en el delantal después de Navidad: bolsas, un domicilio, la tinta y un papelito que ya nadie sabe qué era.
-Son $235.000 que salieron de tu negocio y no están en ninguna cuenta. Anótalos el mismo día y en enero no hay sorpresas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Emprender
-
-</details>
 
 **19:00 — Historia** · ganancia-real · `2026-12-20-03-historia`
 
@@ -720,9 +708,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- domingo 20/12 · 18:00 · Post `2026-12-20-05-post` · IG ✓ · FB ✓
 - domingo 20/12 · 12:00 · Carrusel `2026-12-20-02-carrusel` · IG ✓ · FB ✓
 - domingo 20/12 · 10:00 · Post `2026-12-20-04-post` · IG ✓ · FB ✓
 - domingo 20/12 · 08:00 · Historia `2026-12-20-01-historia` · IG ✓ · FB ✓
 - sábado 19/12 · 19:00 · Historia `2026-12-19-03-historia` · IG ✓ · FB ✓
 - sábado 19/12 · 18:00 · Post `2026-12-19-05-post` · IG ✓ · FB ✓
-- sábado 19/12 · 12:00 · Carrusel `2026-12-19-02-carrusel` · IG ✓ · FB ✓
