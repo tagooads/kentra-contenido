@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 65 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 74 piezas agendadas.
 
 
 ## Domingo 20/12
@@ -508,6 +508,19 @@ Anota la compra el mismo día. 👉 [link de la bio en Instagram / link con UTM 
 
 <img src="piezas/2026-12-30/01-historia.jpg" width="160">
 
+**10:00 — Post** · educacion · `2026-12-30-04-post`
+
+<img src="piezas/2026-12-30/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Terminar un precio en 900 tiene un porqué.
+El cerebro lee 19.900 pesos más cerca de 19.000 pesos que de 20.000 pesos, y por eso tantos negocios lo usan. Pero lo que importa es lo que queda después de costos y gastos de ese precio.
+Ponle precio con tu cuenta delante. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Precios
+
+</details>
+
 **12:00 — Carrusel** · educacion · `2026-12-30-02-carrusel`
 
 <img src="piezas/2026-12-30/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-30/02-carrusel-8.jpg" width="220">
@@ -545,6 +558,19 @@ Conoce tu línea y vigílala cada semana. 👉 [link de la bio en Instagram / li
 
 <img src="piezas/2026-12-31/01-historia.jpg" width="160">
 
+**10:00 — Post** · funcionalidades · `2026-12-31-04-post`
+
+<img src="piezas/2026-12-31/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Diciembre casi cerrado, y se ve así.
+La captura es de la cuenta demo de Kentra: ingresos de 6.459.000 pesos, gastos de 3.745.000 pesos y un resultado del mes de 2.714.000 pesos.
+En Kentra la ves siempre al día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #CierreDeAño
+
+</details>
+
 **12:00 — Carrusel** · educacion · `2026-12-31-02-carrusel`
 
 <img src="piezas/2026-12-31/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-8.jpg" width="220">
@@ -555,6 +581,19 @@ Tu primera semana de enero en 5 pasos.
 Saldo inicial, pagos, cobros, meta del mes y revisión de los viernes, con un ejemplo en cifras de cada paso.
 Kentra lleva esas cuentas contigo desde el primer día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
 #Kentra #FinanzasParaNegocios #Emprendedores #Enero2027
+
+</details>
+
+**18:00 — Post** · marca · `2026-12-31-05-post`
+
+<img src="piezas/2026-12-31/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Cerramos 2026 con una sola idea.
+Que en 2027 sepas cada mes cuánto te quedó, no solo cuánto vendiste. Gracias por acompañarnos este año.
+Feliz año nuevo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores
 
 </details>
 
@@ -582,6 +621,19 @@ Mira tu cuenta antes de que llegue el primer pago del mes. 👉 [link de la bio 
 
 </details>
 
+**12:00 — Carrusel** · educacion · `2027-01-01-02-carrusel`
+
+<img src="piezas/2027-01-01/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+¿Quién paga el alza de costos?
+Un proveedor sube 8 % y, si tu precio no se mueve, la diferencia sale de tu ganancia: 400.000 pesos al mes con 100 ventas. Te mostramos la cuenta paso a paso.
+Kentra te muestra tu margen cada mes para decidir a tiempo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Precios
+
+</details>
+
 **18:00 — Post** · ganancia-real · `2027-01-01-05-post`
 
 <img src="piezas/2027-01-01/05-post.jpg" width="220">
@@ -595,12 +647,29 @@ Haz esta resta con cada venta del año. 👉 [link de la bio en Instagram / link
 
 </details>
 
+**19:00 — Historia** · funcionalidades · `2027-01-01-03-historia`
+
+<img src="piezas/2027-01-01/03-historia.jpg" width="160">
+
 
 ## Sábado 2/1
 
 **08:00 — Historia** · ganancia-real · `2027-01-02-01-historia`
 
 <img src="piezas/2027-01-02/01-historia.jpg" width="160">
+
+**10:00 — Post** · educacion · `2027-01-02-04-post`
+
+<img src="piezas/2027-01-02/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Un cliente nuevo cuesta más que uno que vuelve.
+En publicidad, conseguir 20 clientes nuevos cuesta 240.000 pesos; escribirle a 20 que ya te compraron, 20.000 pesos. La diferencia de 220.000 pesos es lo que dejas de ganar si solo miras hacia afuera.
+Anota quién te compra y cuándo vuelve. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Clientes
+
+</details>
 
 **12:00 — Carrusel** · educacion · `2027-01-02-02-carrusel`
 
@@ -628,6 +697,10 @@ Calcúlala con lo que de verdad te queda. 👉 [link de la bio en Instagram / li
 
 </details>
 
+**19:00 — Historia** · funcionalidades · `2027-01-02-03-historia`
+
+<img src="piezas/2027-01-02/03-historia.jpg" width="160">
+
 
 ## Domingo 3/1
 
@@ -645,6 +718,32 @@ Diez minutos el domingo cambian tu lunes.
 Revisa lo que cobraste, lo que debes pagar, el gasto que más subió y cuánto te quedó de la semana.
 Con Kentra esas cuatro cosas ya están en pantalla. 👉 [link de la bio en Instagram / link con UTM en Facebook]
 #Kentra #FinanzasParaNegocios #Emprendedores #Rutina
+
+</details>
+
+**12:00 — Carrusel** · educacion · `2027-01-03-02-carrusel`
+
+<img src="piezas/2027-01-03/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-03/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-03/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-03/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-03/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-03/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-03/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-03/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+¿Cuánta plata necesita tu negocio para respirar?
+Gastos fijos de un mes, inventario que rota y plata fiada: la cuenta paso a paso, hasta llegar a 7.000.000 pesos de capital de trabajo.
+Kentra te muestra lo que debes y lo que te deben. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #CapitalDeTrabajo
+
+</details>
+
+**18:00 — Post** · ganancia-real · `2027-01-03-05-post`
+
+<img src="piezas/2027-01-03/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+El error de enero: subir precios con miedo.
+Si tu costo por venta es 14.000 pesos, 100 ventas a 20.000 pesos te dejan 600.000 pesos. Con el precio en 22.000 pesos y 90 ventas, te dejan 720.000 pesos. Pierdes clientes, pero ganas más.
+Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Precios
 
 </details>
 
