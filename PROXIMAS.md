@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 73 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 72 piezas agendadas.
 
 
 ## Domingo 20/12
-
-**10:00 — Post** · objeciones · `2026-12-20-04-post`
-
-<img src="piezas/2026-12-20/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Muchos negocios no tienen un problema de ventas. Tienen un problema de no ver.
-Cuando cada gasto queda anotado, ves en qué se va el dinero cada semana y qué puedes cortar antes de que se acabe el mes.
-Empieza por anotar los gastos de hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **12:00 — Carrusel** · verticales · `2026-12-20-02-carrusel`
 
@@ -746,9 +733,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- domingo 20/12 · 10:00 · Post `2026-12-20-04-post` · IG ✓ · FB ✓
 - domingo 20/12 · 08:00 · Historia `2026-12-20-01-historia` · IG ✓ · FB ✓
 - sábado 19/12 · 19:00 · Historia `2026-12-19-03-historia` · IG ✓ · FB ✓
 - sábado 19/12 · 18:00 · Post `2026-12-19-05-post` · IG ✓ · FB ✓
 - sábado 19/12 · 12:00 · Carrusel `2026-12-19-02-carrusel` · IG ✓ · FB ✓
 - sábado 19/12 · 10:00 · Post `2026-12-19-04-post` · IG ✓ · FB ✓
-- sábado 19/12 · 08:00 · Historia `2026-12-19-01-historia` · IG ✓ · FB ✓
