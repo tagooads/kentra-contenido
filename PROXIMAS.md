@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 68 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
 
 
 ## Lunes 21/12
-
-**10:00 — Post** · funcionalidades · `2026-12-21-04-post`
-
-<img src="piezas/2026-12-21/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Un producto, un nombre.
-Cuando el mismo artículo aparece como «filtro», «filtro aceite» y «FA-12», el inventario se divide en tres y nunca cuadra con lo que hay en el estante.
-En Kentra Pro cada producto tiene su ficha y ves cuántas unidades te quedan. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Inventario #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-21-02-carrusel`
 
@@ -697,9 +684,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- lunes 21/12 · 10:00 · Post `2026-12-21-04-post` · IG ✓ · FB ✓
 - lunes 21/12 · 08:00 · Historia `2026-12-21-01-historia` · IG ✓ · FB ✓
 - domingo 20/12 · 19:00 · Historia `2026-12-20-03-historia` · IG ✓ · FB ✓
 - domingo 20/12 · 18:00 · Post `2026-12-20-05-post` · IG ✓ · FB ✓
 - domingo 20/12 · 12:00 · Carrusel `2026-12-20-02-carrusel` · IG ✓ · FB ✓
 - domingo 20/12 · 10:00 · Post `2026-12-20-04-post` · IG ✓ · FB ✓
-- domingo 20/12 · 08:00 · Historia `2026-12-20-01-historia` · IG ✓ · FB ✓
