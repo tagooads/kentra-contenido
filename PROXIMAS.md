@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 66 piezas agendadas.
 
 
 ## Lunes 21/12
-
-**12:00 — Carrusel** · educacion · `2026-12-21-02-carrusel`
-
-<img src="piezas/2026-12-21/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-21/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Vender más no la salvó.
-En el carrusel: un negocio de comidas que vendió $38.000.000 en el año. Margen del 35 %, fijos de $950.000 al mes y $250.000 al mes para la casa sin anotar. Resultado: −$1.100.000 y un crédito.
-El dato que lo cambiaba todo era uno: cuánto quedaba cada mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #Pymes
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-21-05-post`
 
@@ -684,9 +671,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- lunes 21/12 · 12:00 · Carrusel `2026-12-21-02-carrusel` · IG ✓ · FB ✓
 - lunes 21/12 · 10:00 · Post `2026-12-21-04-post` · IG ✓ · FB ✓
 - lunes 21/12 · 08:00 · Historia `2026-12-21-01-historia` · IG ✓ · FB ✓
 - domingo 20/12 · 19:00 · Historia `2026-12-20-03-historia` · IG ✓ · FB ✓
 - domingo 20/12 · 18:00 · Post `2026-12-20-05-post` · IG ✓ · FB ✓
 - domingo 20/12 · 12:00 · Carrusel `2026-12-20-02-carrusel` · IG ✓ · FB ✓
-- domingo 20/12 · 10:00 · Post `2026-12-20-04-post` · IG ✓ · FB ✓
