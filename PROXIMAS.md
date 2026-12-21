@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 66 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 67 piezas agendadas.
 
 
 ## Lunes 21/12
@@ -667,6 +667,10 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 #Kentra #FinanzasParaNegocios #Emprendedores #Precios
 
 </details>
+
+**19:00 — Historia** · funcionalidades · `2027-01-03-03-historia`
+
+<img src="piezas/2027-01-03/03-historia.jpg" width="160">
 
 
 ## Últimas publicadas

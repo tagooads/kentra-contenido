@@ -15542,6 +15542,35 @@
         "que_tomo": "la regla contraintuitiva de subir el precio, resuelta con la cuenta de cuánto queda al final"
       },
       "qa_ticket": "0ed2c03c-50fe-4a53-b0ae-89e0e810395e"
+    },
+    {
+      "id": "2027-01-03-03-historia",
+      "fecha": "2027-01-03T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-03/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "aprobado",
+      "carpeta": "2027-01-03",
+      "archivo": "03-historia",
+      "version": 3,
+      "formato": "pregunta de dónde se anotó la última venta",
+      "gancho": "¿Dónde quedó anotada tu última venta?",
+      "primera_linea": "¿Dónde quedó anotada tu última venta?",
+      "estilo": "pregunta, claro, mascota con celular",
+      "modela": {
+        "referencia": "Siigo, «Todo tu negocio en un solo lugar»",
+        "url": "https://www.facebook.com/ads/library/?id=1155808200562838",
+        "que_tomo": "la promesa de juntar todo en un solo lugar, dicha como pregunta del dolor del chat y la libreta"
+      },
+      "qa_ticket": "9141119b-7e0a-4a6a-b935-ee7b9974b8e3"
     }
   ]
 }
