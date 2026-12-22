@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 63 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 62 piezas agendadas.
 
 
 ## Martes 22/12
-
-**12:00 — Carrusel** · educacion · `2026-12-22-02-carrusel`
-
-<img src="piezas/2026-12-22/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-22/02-carrusel-7.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-No decidas por costumbre.
-En el carrusel: cómo saber si abrir el 31 te deja algo. Ventas esperadas de $1.600.000 con margen del 40 % = $640.000; abrir cuesta $220.000; te quedan $420.000. Si vendes $900.000, solo $140.000.
-Con tus ventas de cada día anotadas, la cuenta sale sola. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **18:00 — Post** · verticales · `2026-12-22-05-post`
 
@@ -638,9 +625,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- martes 22/12 · 12:00 · Carrusel `2026-12-22-02-carrusel` · IG ✓ · FB ✓
 - martes 22/12 · 10:00 · Post `2026-12-22-04-post` · IG ✓ · FB ✓
 - martes 22/12 · 08:00 · Historia `2026-12-22-01-historia` · IG ✓ · FB ✓
 - lunes 21/12 · 19:00 · Historia `2026-12-21-03-historia` · IG ✓ · FB ✓
 - lunes 21/12 · 18:00 · Post `2026-12-21-05-post` · IG ✓ · FB ✓
 - lunes 21/12 · 12:00 · Carrusel `2026-12-21-02-carrusel` · IG ✓ · FB ✓
-- lunes 21/12 · 10:00 · Post `2026-12-21-04-post` · IG ✓ · FB ✓
