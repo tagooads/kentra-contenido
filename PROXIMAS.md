@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 62 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 61 piezas agendadas.
 
 
 ## Martes 22/12
-
-**18:00 — Post** · verticales · `2026-12-22-05-post`
-
-<img src="piezas/2026-12-22/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Cobraste $480.000. Tuyos son $144.000.
-Una cena por encargo para 8 personas: ingredientes $240.000, empaques y envío $48.000, gas y horno $48.000. Te queda el 30 %.
-Anota cada pedido con sus costos y sabes qué encargo te conviene. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Restaurantes #NegocioPropio
-
-</details>
 
 **19:00 — Historia** · precio · `2026-12-22-03-historia`
 
@@ -625,9 +612,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- martes 22/12 · 18:00 · Post `2026-12-22-05-post` · IG ✓ · FB ✓
 - martes 22/12 · 12:00 · Carrusel `2026-12-22-02-carrusel` · IG ✓ · FB ✓
 - martes 22/12 · 10:00 · Post `2026-12-22-04-post` · IG ✓ · FB ✓
 - martes 22/12 · 08:00 · Historia `2026-12-22-01-historia` · IG ✓ · FB ✓
 - lunes 21/12 · 19:00 · Historia `2026-12-21-03-historia` · IG ✓ · FB ✓
 - lunes 21/12 · 18:00 · Post `2026-12-21-05-post` · IG ✓ · FB ✓
-- lunes 21/12 · 12:00 · Carrusel `2026-12-21-02-carrusel` · IG ✓ · FB ✓
