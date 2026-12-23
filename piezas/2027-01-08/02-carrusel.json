@@ -1,0 +1,124 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verde",
+   "kicker": "Resultados",
+   "titulo": "Cómo leer tu mes **en 2 minutos**",
+   "sub": "Tres números y un porcentaje.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Lo que entró",
+   "texto": "Suma todo lo que vendiste en el mes.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ingresos",
+      "6.459.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 2,
+   "titulo": "Lo que salió",
+   "texto": "Costos y gastos juntos, sin dejar nada por fuera.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Gastos",
+      "−3.745.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Lo que te quedó",
+   "texto": "Resta lo que salió de lo que entró.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ingresos",
+      "6.459.000 pesos"
+     ],
+     [
+      "Gastos",
+      "−3.745.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te quedó",
+      "2.714.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 4,
+   "titulo": "Tu margen",
+   "texto": "Divide lo que te quedó entre lo que entró: 2.714.000 ÷ 6.459.000.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Margen",
+      "42 %"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu mes, **ya calculado**",
+   "sub": "Ingresos, gastos y lo que te quedó, sin sumar a mano.",
+   "app": {
+    "negocio": "Café La Esquina",
+    "mes": "Mes",
+    "ingresos": "$6.459.000",
+    "gastos": "$3.745.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$2.714.000",
+    "barras": [
+     100,
+     58
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "navy",
+   "titulo": "Lee tu mes\nen dos minutos.",
+   "items": [
+    "Ingresos del mes",
+    "Gastos anotados",
+    "Tu margen"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

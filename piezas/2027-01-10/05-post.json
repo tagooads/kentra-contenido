@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "post",
+ "tema": "menta",
+ "kicker": "Oportunidad",
+ "titulo": "¿Y si lo que más vendes es lo que menos deja?",
+ "sub": "A: 60 ventas × 4.000 pesos = 240.000 pesos. B: 20 ventas × 19.000 pesos = 380.000 pesos.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

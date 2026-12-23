@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Análisis",
+ "titulo": "Tu saldo, lo que te deben **y lo que debes**",
+ "sub": "Saldo actual, por cobrar, por pagar y proyectado.",
+ "captura": "movil-analisis-dic.png",
+ "recorte": "560px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

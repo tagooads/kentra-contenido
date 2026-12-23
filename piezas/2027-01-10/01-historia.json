@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "navy",
+ "kicker": "Encuesta",
+ "titulo": "¿Revisas tus números **el domingo**?",
+ "opciones": [
+  "Sí, cada domingo",
+  "Cuando me acuerdo",
+  "Casi nunca"
+ ],
+ "nota": "10 minutos el domingo te ahorran sorpresas el lunes.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

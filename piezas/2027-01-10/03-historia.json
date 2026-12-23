@@ -1,0 +1,13 @@
+{
+ "layout": "frase",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Cierre de semana",
+ "frase": "Una semana ordenada vale más que **un mes de memoria.**",
+ "porque": "Anota hoy y el lunes empiezas sabiendo dónde estás.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ },
+ "tamFrase": 84
+}

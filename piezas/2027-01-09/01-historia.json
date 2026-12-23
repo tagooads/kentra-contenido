@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Pregunta de un seguidor",
+ "titulo": "«¿Cuánto debo pagarme yo?»",
+ "sub": "Si el negocio deja 4.200.000 pesos al mes, págate 1.800.000 pesos y deja el resto en la caja.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

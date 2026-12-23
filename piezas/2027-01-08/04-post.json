@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Mito o realidad",
+ "mito": "«Si subo 5 % el precio, pierdo clientes.»",
+ "realidad": "Con 100 clientes a 20.000 pesos, subir a 21.000 pesos y perder 3 deja 37.000 pesos más al mes.",
+ "nota": "100 × 20.000 = 2.000.000 pesos. 97 × 21.000 = 2.037.000 pesos.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

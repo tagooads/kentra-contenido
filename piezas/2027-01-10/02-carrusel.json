@@ -1,0 +1,125 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "marfil",
+   "kicker": "Primera semana",
+   "titulo": "Tu primera semana de 2027 **en una cuenta**",
+   "sub": "De lo que vendiste a lo que de verdad quedó.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que vendiste",
+   "texto": "Todo lo que entró del 4 al 10 de enero.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "3.100.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Lo que costó lo vendido",
+   "texto": "Mercancía y materiales de esas ventas.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Costo",
+      "−1.650.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Tus gastos de la semana",
+   "texto": "Arriendo, servicios y transporte.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Gastos",
+      "−580.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Lo que quedó",
+   "texto": "Ventas menos costo y gastos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "3.100.000 pesos"
+     ],
+     [
+      "Costo y gastos",
+      "−2.230.000 pesos",
+      "rojo"
+     ],
+     [
+      "Quedó (28 %)",
+      "870.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu semana, **sin sumar a mano**",
+   "sub": "Ventas, gastos y lo que quedó en una pantalla.",
+   "app": {
+    "negocio": "Estudio Luna",
+    "mes": "Semana 1",
+    "ingresos": "$3.100.000",
+    "gastos": "$2.230.000",
+    "etiqueta": "Quedó",
+    "ganancia": "$870.000",
+    "barras": [
+     100,
+     72
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Empieza el año\ncon tus cuentas.",
+   "items": [
+    "Ventas de cada semana",
+    "Gastos anotados",
+    "Tu margen"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

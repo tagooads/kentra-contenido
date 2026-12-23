@@ -1,0 +1,30 @@
+{
+ "layout": "recibo",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Una semana",
+ "titulo": "Tu semana, **en un recibo**",
+ "negocio": "Semana de ventas",
+ "items": [
+  [
+   "Ventas",
+   "2.300.000 pesos"
+  ],
+  [
+   "Costo",
+   "−1.280.000 pesos"
+  ],
+  [
+   "Gastos",
+   "−520.000 pesos"
+  ]
+ ],
+ "total": [
+  "Te quedó",
+  "500.000 pesos"
+ ],
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Reto",
+ "titulo": "Un pan se vende a 2.000 pesos. Harina, mantequilla y gas suman 1.100 pesos. **¿Cuánto deja?**",
+ "opciones": [
+  {
+   "texto": "1.100 pesos"
+  },
+  {
+   "texto": "900 pesos",
+   "ok": true
+  },
+  {
+   "texto": "2.000 pesos"
+  }
+ ],
+ "nota": "2.000 − 1.100 = 900 pesos, antes de arriendo y sueldo.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

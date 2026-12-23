@@ -1,0 +1,272 @@
+[
+ {
+  "fecha": "2027-01-08",
+  "archivo": "01-historia",
+  "pilar": "funcionalidades",
+  "formato": "pregunta de dolor: inventario contra estante",
+  "gancho": "¿Tu inventario dice lo mismo que tu estante?",
+  "primera_linea": "¿Tu inventario dice lo mismo",
+  "estilo": "pregunta, menta, titular y diferencia de unidades",
+  "modela": {
+   "referencia": "Anuncio de Alegra, pregunta de un dolor muy concreto",
+   "url": "https://www.facebook.com/ads/library/?id=1415350130672911",
+   "que_tomo": "una pregunta corta sobre un dolor concreto, con la cifra que lo prueba"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "pregunta",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-08",
+  "archivo": "04-post",
+  "pilar": "objeciones",
+  "formato": "mito vs realidad: subir el precio 5 %",
+  "gancho": "«Si subo 5 % el precio, pierdo clientes»",
+  "primera_linea": "«Si subo 5 % el precio",
+  "estilo": "mito, blanco, mito y realidad con la cuenta abajo",
+  "modela": {
+   "referencia": "@fernysuplements1 en TikTok, precio en pantalla con la cuenta que retiene",
+   "url": "https://www.tiktok.com/@fernysuplements1/video/7717802857138851092",
+   "que_tomo": "el precio y la cuenta en pantalla desde el primer segundo"
+  },
+  "caption": "«Si subo 5 % el precio, pierdo clientes.»\nCon 100 clientes a 20.000 pesos entran 2.000.000 pesos. Si subes a 21.000 pesos y se van 3, entran 2.037.000 pesos: 37.000 pesos más.\nHaz tu cuenta antes de decidir. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+  "tipo": "post",
+  "layout": "mito",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-08",
+  "archivo": "02-carrusel",
+  "pilar": "funcionalidades",
+  "formato": "tutorial: cómo leer Resultados en 4 pasos",
+  "gancho": "Cómo leer tu mes en 2 minutos",
+  "primera_linea": "Cómo leer tu mes en 2 minutos",
+  "estilo": "carrusel: portada verde sin visual + valor claro/blanco + ui marfil + mascota navy",
+  "modela": {
+   "referencia": "Anuncio de asistente que explica tus números",
+   "url": "https://www.facebook.com/ads/library/?id=4536972789848009",
+   "que_tomo": "explicar los números del negocio paso a paso"
+  },
+  "caption": "Cómo leer tu mes en 2 minutos.\nIngresos 6.459.000 pesos, gastos 3.745.000 pesos, te quedaron 2.714.000 pesos: un margen del 42 %.\nKentra te hace esta cuenta sola. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Margen",
+  "tipo": "carrusel",
+  "layout": "carrusel",
+  "n_slides": 7
+ },
+ {
+  "fecha": "2027-01-08",
+  "archivo": "05-post",
+  "pilar": "ganancia-real",
+  "formato": "recibo de lo que queda de una semana",
+  "gancho": "Tu semana, en un recibo",
+  "primera_linea": "Tu semana, en un recibo",
+  "estilo": "recibo, navy, tres filas y total",
+  "modela": {
+   "referencia": "Anuncio de cuenta de lo que de verdad queda",
+   "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
+   "que_tomo": "una cuenta corta que termina en lo que de verdad queda"
+  },
+  "caption": "Tu semana, en un recibo.\nVentas 2.300.000 pesos, costo 1.280.000 pesos, gastos 520.000 pesos: te quedaron 500.000 pesos.\nHazlo cada viernes. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal",
+  "tipo": "post",
+  "layout": "recibo",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-08",
+  "archivo": "03-historia",
+  "pilar": "verticales",
+  "formato": "reto de oficio: cuánto deja cada pan",
+  "gancho": "¿Cuánto deja cada pan de 2.000 pesos?",
+  "primera_linea": "Un pan se vende a 2.000 pesos.",
+  "estilo": "reto, verde, tres opciones con respuesta en la nota",
+  "modela": {
+   "referencia": "@econom_ice en TikTok, cifras de un producto cotidiano",
+   "url": "https://www.tiktok.com/@econom_ice/video/7718128014466288916",
+   "que_tomo": "las cifras de un producto del día a día contadas en pantalla"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "reto",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-09",
+  "archivo": "01-historia",
+  "pilar": "educacion",
+  "formato": "respuesta a una pregunta de seguidor: sueldo del dueño",
+  "gancho": "«¿Cuánto debo pagarme yo?»",
+  "primera_linea": "«¿Cuánto debo pagarme yo?»",
+  "estilo": "pregunta, claro, pregunta entre comillas y regla simple",
+  "modela": {
+   "referencia": "@elmedicodetusfinanzas en TikTok, regla simple de caja",
+   "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+   "que_tomo": "una regla simple con cifras que responde una duda frecuente"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "pregunta",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-09",
+  "archivo": "04-post",
+  "pilar": "kentra-vs-excel",
+  "formato": "comparativa libreta contra Kentra con tiempos",
+  "gancho": "Libreta: 20 minutos. Kentra: 2 minutos.",
+  "primera_linea": "Libreta: 20 minutos.",
+  "estilo": "versus, marfil, dos columnas libreta y Kentra",
+  "modela": {
+   "referencia": "Anuncio de asistente 24/7",
+   "url": "https://www.facebook.com/ads/library/?id=4536972789848009",
+   "que_tomo": "la comparación directa de tiempo y esfuerzo"
+  },
+  "caption": "Libreta: 20 minutos. Kentra: 2 minutos.\nCerrar el día a mano toma un rato y deja cifras que no cuadran. Con Kentra cada venta ya está anotada y el cierre sale solo.\nPruébalo hoy. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Productividad",
+  "tipo": "post",
+  "layout": "versus",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-09",
+  "archivo": "02-carrusel",
+  "pilar": "habitos",
+  "formato": "lista de 5 preguntas para el sábado",
+  "gancho": "5 preguntas para tu sábado de cuentas",
+  "primera_linea": "5 preguntas para tu sábado",
+  "estilo": "carrusel: portada noche sin visual + valor claro/blanco + ui marfil + mascota verde",
+  "modela": {
+   "referencia": "Anuncio de Alegra, «Tu cuenta te espera»",
+   "url": "https://www.facebook.com/ads/library/?id=1640530910653069",
+   "que_tomo": "una línea corta que invita a volver a revisar lo pendiente"
+  },
+  "caption": "5 preguntas para tu sábado de cuentas.\n¿Cuánto entró? ¿Cuánto salió? ¿Cuánto me debieron? ¿Cuánto debo? ¿Cuánto queda? Cada una con su cifra.\nResponde las cinco en menos de 15 minutos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
+  "tipo": "carrusel",
+  "layout": "carrusel",
+  "n_slides": 8
+ },
+ {
+  "fecha": "2027-01-09",
+  "archivo": "05-post",
+  "pilar": "marca",
+  "formato": "meme de dos paneles: cuenta mental contra cuenta real",
+  "gancho": "Cuenta mental: «me fue bien»",
+  "primera_linea": "Cuenta mental: «me fue",
+  "estilo": "meme2, blanco, dos paneles cuenta mental y cuenta real",
+  "modela": {
+   "referencia": "Reel de humor de calma contra caos",
+   "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
+   "que_tomo": "el contraste entre lo que se cree y lo que pasa, con una cifra"
+  },
+  "caption": "Cuenta mental: «me fue bien». Cuenta real: ventas de 5.000.000 pesos y gastos de 5.300.000 pesos.\nLa diferencia se ve cuando anotas todo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Humor",
+  "tipo": "post",
+  "layout": "meme2",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-09",
+  "archivo": "03-historia",
+  "pilar": "funcionalidades",
+  "formato": "captura real de Análisis: saldo proyectado",
+  "gancho": "Tu saldo, lo que te deben y lo que debes",
+  "primera_linea": "Tu saldo, lo que te deben",
+  "estilo": "captura, verde, celular con la pantalla real de Análisis",
+  "modela": {
+   "referencia": "Anuncio de Alegra, pregunta de un dolor concreto",
+   "url": "https://www.facebook.com/ads/library/?id=1415350130672911",
+   "que_tomo": "ordenar lo que importa en una sola pantalla"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "captura",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-10",
+  "archivo": "01-historia",
+  "pilar": "habitos",
+  "formato": "encuesta de domingo",
+  "gancho": "¿Revisas tus números el domingo?",
+  "primera_linea": "¿Revisas tus números el domingo?",
+  "estilo": "encuesta, navy, tres opciones",
+  "modela": {
+   "referencia": "Anuncio de cuenta de lo que de verdad queda",
+   "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
+   "que_tomo": "la pregunta del dolor con opciones para responder"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "encuesta",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-10",
+  "archivo": "04-post",
+  "pilar": "habitos",
+  "formato": "lista del domingo con 3 números",
+  "gancho": "Antes de la semana: 3 números que mirar",
+  "primera_linea": "Antes de la semana: 3 números",
+  "estilo": "pizarra, claro, tres líneas con cifras",
+  "modela": {
+   "referencia": "@elmedicodetusfinanzas en TikTok, lección aplicable en 3 pasos",
+   "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+   "que_tomo": "una lección en tres pasos que se puede hacer hoy"
+  },
+  "caption": "Antes de la semana: 3 números que mirar.\nLo que vendiste (2.800.000 pesos), lo que gastaste (2.050.000 pesos) y lo que te deben (600.000 pesos).\nTe toma 10 minutos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
+  "tipo": "post",
+  "layout": "pizarra",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-10",
+  "archivo": "02-carrusel",
+  "pilar": "ganancia-real",
+  "formato": "balance de la primera semana del año con cifras",
+  "gancho": "Tu primera semana de 2027 en una cuenta",
+  "primera_linea": "Tu primera semana de 2027",
+  "estilo": "carrusel: portada marfil sin visual + valor navy/claro + ui marfil + mascota verde",
+  "modela": {
+   "referencia": "Reel de desglose con cifras visibles",
+   "url": "https://www.instagram.com/reel/Dgq4sQqRtO7",
+   "que_tomo": "un desglose paso a paso con cada cifra a la vista"
+  },
+  "caption": "Tu primera semana de 2027 en una cuenta.\nVendiste 3.100.000 pesos, el costo fue 1.650.000 pesos y los gastos 580.000 pesos: quedaron 870.000 pesos, un 28 %.\nHaz la tuya. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal",
+  "tipo": "carrusel",
+  "layout": "carrusel",
+  "n_slides": 7
+ },
+ {
+  "fecha": "2027-01-10",
+  "archivo": "05-post",
+  "pilar": "educacion",
+  "formato": "pregunta de oportunidad: vender más contra dejar más",
+  "gancho": "¿Y si lo que más vendes es lo que menos deja?",
+  "primera_linea": "¿Y si lo que más vendes",
+  "estilo": "pregunta, menta, titular y dos productos comparados",
+  "modela": {
+   "referencia": "@fernysuplements1 en TikTok, precio en pantalla que retiene",
+   "url": "https://www.tiktok.com/@fernysuplements1/video/7717802857138851092",
+   "que_tomo": "las cifras de dos productos en pantalla para comparar"
+  },
+  "caption": "¿Y si lo que más vendes es lo que menos deja?\nEl producto A vende 60 y deja 4.000 pesos cada uno: 240.000 pesos. El B vende 20 y deja 19.000 pesos cada uno: 380.000 pesos.\nMira el margen de cada producto. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Margen",
+  "tipo": "post",
+  "layout": "pregunta",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-10",
+  "archivo": "03-historia",
+  "pilar": "marca",
+  "formato": "frase de cierre de semana",
+  "gancho": "Una semana ordenada vale más que un mes de memoria",
+  "primera_linea": "Una semana ordenada vale",
+  "estilo": "frase, noche, frase grande con cierre",
+  "modela": {
+   "referencia": "Reel de cierre con cifra y loop",
+   "url": "https://www.instagram.com/reel/Dgps4BZpiH7",
+   "que_tomo": "un cierre corto que invita a volver la semana siguiente"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "frase",
+  "n_slides": 1
+ }
+]

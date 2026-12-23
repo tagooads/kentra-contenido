@@ -1,0 +1,23 @@
+{
+ "layout": "meme2",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Fin de semana",
+ "arriba": {
+  "texto": "Cuenta mental: «me fue bien»",
+  "globo": "Vendí harto",
+  "objeto": "billetera",
+  "figura": "telefono"
+ },
+ "abajo": {
+  "texto": "Cuenta real: ventas 5.000.000 pesos, gastos 5.300.000 pesos",
+  "globo": "¿Y la plata?",
+  "objeto": "bolsa",
+  "figura": "telefono",
+  "confuso": true
+ },
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "noche",
+   "kicker": "Sábado",
+   "titulo": "5 preguntas **para tu sábado de cuentas**",
+   "sub": "Con una cifra cada una.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "¿Cuánto entró?",
+   "texto": "Suma las ventas de la semana.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "5.800.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 2,
+   "titulo": "¿Cuánto salió?",
+   "texto": "Costos, arriendo y gastos de la semana.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Gastos",
+      "−4.100.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "¿Cuánto me debieron?",
+   "texto": "Lo vendido a crédito que aún no llega.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Por cobrar",
+      "900.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 4,
+   "titulo": "¿Cuánto debo?",
+   "texto": "Lo que tienes que pagar pronto.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Por pagar",
+      "−1.300.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "¿Cuánto queda?",
+   "texto": "Entró menos salió.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Entró",
+      "5.800.000 pesos"
+     ],
+     [
+      "Salió",
+      "−4.100.000 pesos",
+      "rojo"
+     ],
+     [
+      "Queda",
+      "1.700.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Las 5 respuestas, **en una pantalla**",
+   "sub": "Lo que entró, lo que salió y lo que queda.",
+   "app": {
+    "negocio": "Tienda Nube Verde",
+    "mes": "Semana",
+    "ingresos": "$5.800.000",
+    "gastos": "$4.100.000",
+    "etiqueta": "Queda",
+    "ganancia": "$1.700.000",
+    "barras": [
+     100,
+     71
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Haz tus cuentas\nen minutos.",
+   "items": [
+    "Ventas de la semana",
+    "Lo que te deben",
+    "Lo que debes"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

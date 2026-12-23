@@ -1,0 +1,27 @@
+{
+ "layout": "pizarra",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Domingo",
+ "titulo": "Antes de la semana: **3 números** que mirar",
+ "lineas": [
+  [
+   "Lo que vendiste",
+   "2.800.000 pesos"
+  ],
+  [
+   "Lo que gastaste",
+   "−2.050.000 pesos"
+  ],
+  [
+   "Lo que te deben",
+   "600.000 pesos",
+   "res"
+  ]
+ ],
+ "nota": "Con los tres sabes\nsi la semana cierra con caja.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

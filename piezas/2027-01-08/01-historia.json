@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Inventario",
+ "titulo": "¿Tu inventario dice lo mismo que tu estante?",
+ "sub": "El sistema dice 48 unidades. En el estante hay 41. Esas 7 unidades ya se pagaron y no están.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "layout": "versus",
+ "formato": "post",
+ "tema": "marfil",
+ "titulo": "Libreta: 20 minutos. **Kentra: 2 minutos.**",
+ "izq": {
+  "titulo": "Libreta",
+  "items": [
+   "Suma a mano",
+   "No cuadra",
+   "Cierre tarde"
+  ]
+ },
+ "der": {
+  "titulo": "Kentra",
+  "items": [
+   "Todo sumado",
+   "Venta anotada",
+   "Cierre rápido"
+  ]
+ },
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}
