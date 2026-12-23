@@ -1,0 +1,29 @@
+{
+ "layout": "ui",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "POV de dueño",
+ "titulo": "POV: cierras el día **sin abrir una hoja de cálculo**",
+ "sub": "Lo que vendiste, lo que gastaste y lo que te quedó, ya sumado.",
+ "app": {
+  "negocio": "Café La Esquina",
+  "mes": "Hoy",
+  "ingresos": "$1.250.000",
+  "gastos": "$830.000",
+  "etiqueta": "Te quedó",
+  "ganancia": "$420.000",
+  "barras": [
+   45,
+   60,
+   38,
+   72,
+   55,
+   90,
+   100
+  ]
+ },
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

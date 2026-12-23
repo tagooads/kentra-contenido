@@ -1,0 +1,129 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Caso de dueño",
+   "titulo": "Abrió un segundo local y **se quedó sin caja**",
+   "sub": "La cuenta que no hizo antes de firmar.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que tenía",
+   "texto": "El primer local iba bien y ahorró para el segundo.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Caja inicial",
+      "4.000.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Lo que costó abrir",
+   "texto": "Antes de vender el primer día ya tenía que pagar.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Arriendo",
+      "2.400.000 pesos"
+     ],
+     [
+      "Dotación",
+      "3.000.000 pesos"
+     ],
+     [
+      "Total",
+      "5.400.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "La diferencia",
+   "texto": "Firmó sin poner las dos cifras lado a lado.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Caja inicial",
+      "4.000.000 pesos"
+     ],
+     [
+      "Lo que necesitaba",
+      "−5.400.000 pesos",
+      "rojo"
+     ],
+     [
+      "Faltan",
+      "1.400.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Cómo evitarlo",
+   "texto": "Antes de abrir, haz esta cuenta.",
+   "bullets": [
+    "Suma lo que sale antes de la primera venta",
+    "Compárala con la caja que tienes",
+    "Deja un colchón de un mes de gastos"
+   ]
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "El saldo, **antes de que sea tarde**",
+   "sub": "Anota el aporte y los gastos de apertura y mira cuánto falta.",
+   "app": {
+    "negocio": "Local 2",
+    "mes": "Apertura",
+    "ingresos": "$4.000.000",
+    "gastos": "$5.400.000",
+    "etiqueta": "Saldo",
+    "ganancia": "−$1.400.000",
+    "barras": [
+     100,
+     35
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Haz la cuenta\nantes de abrir.",
+   "items": [
+    "Lo que sale primero",
+    "Lo que tienes en caja",
+    "Lo que te falta"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

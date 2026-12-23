@@ -474,6 +474,157 @@
     "que_tomo": "la cuenta en pantalla con la cifra final al terminar"
    },
    "qa_ticket": "b2565777-3c51-4c4a-adc7-ab9f7b83ad5f"
+  },
+  {
+   "id": "2027-01-07-01-historia",
+   "fecha": "2027-01-07T08:00:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-07/01-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "funcionalidades",
+   "layout": "ui",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-07",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "POV de dueño con la pantalla del día",
+   "gancho": "POV: cierras el día sin abrir una hoja de cálculo",
+   "primera_linea": "POV: cierras el día sin abrir",
+   "estilo": "ui, claro, pantalla del día con lo que te quedó",
+   "modela": {
+    "referencia": "Reel de humor que contradice una idea común",
+    "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
+    "que_tomo": "el formato POV de relatabilidad, resuelto con la pantalla del día"
+   },
+   "qa_ticket": null
+  },
+  {
+   "id": "2027-01-07-04-post",
+   "fecha": "2027-01-07T10:00:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-07/04-post.jpg"
+   ],
+   "caption": "¿Cuánto deja un corte de verdad?\nCobras 25.000 pesos y el producto cuesta 4.000: quedan 21.000 pesos por 40 minutos de trabajo.\nSaber lo que deja cada servicio te dice cuáles vale la pena ofrecer. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Peluquerias",
+   "pilar": "verticales",
+   "layout": "pregunta",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-07",
+   "archivo": "post",
+   "version": 1,
+   "formato": "pregunta por oficio: peluquería",
+   "gancho": "¿Cuánto deja un corte, descontando el tiempo?",
+   "primera_linea": "¿Cuánto deja un corte, descontando",
+   "estilo": "pregunta, navy, titular enorme con cuenta corta",
+   "modela": {
+    "referencia": "@econom_ice en TikTok, negocio paso a paso con cifras",
+    "url": "https://www.tiktok.com/@econom_ice/video/7718128014466288916",
+    "que_tomo": "la pregunta de un servicio cotidiano con cifras pequeñas y el resultado al final"
+   },
+   "qa_ticket": null
+  },
+  {
+   "id": "2027-01-07-02-carrusel",
+   "fecha": "2027-01-07T12:00:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2027-01-07/02-carrusel-1.jpg",
+    "piezas/2027-01-07/02-carrusel-2.jpg",
+    "piezas/2027-01-07/02-carrusel-3.jpg",
+    "piezas/2027-01-07/02-carrusel-4.jpg",
+    "piezas/2027-01-07/02-carrusel-5.jpg",
+    "piezas/2027-01-07/02-carrusel-6.jpg",
+    "piezas/2027-01-07/02-carrusel-7.jpg"
+   ],
+   "caption": "Abrió un segundo local y se quedó sin caja.\nEl arriendo y la dotación sumaron 5.400.000 pesos y tenía 4.000.000: faltaron 1.400.000. Desliza para ver la cuenta y cómo hacerla antes de abrir.\nAnota lo que sale y lo que tienes y mira el saldo a tiempo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio",
+   "pilar": "educacion",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-07",
+   "archivo": "carrusel",
+   "version": 1,
+   "formato": "historia de un tropiezo con cifras",
+   "gancho": "Abrió un segundo local y se quedó sin caja",
+   "primera_linea": "Abrió un segundo local y se quedó",
+   "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + pantalla app marfil + mascota verde",
+   "modela": {
+    "referencia": "Reel de desglose paso a paso con cifras visibles",
+    "url": "https://www.instagram.com/reel/Dgq4sQqRtO7",
+    "que_tomo": "el desglose de una inversión paso a paso hasta la cifra que faltó"
+   },
+   "qa_ticket": null
+  },
+  {
+   "id": "2027-01-07-05-post",
+   "fecha": "2027-01-07T18:00:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-07/05-post.jpg"
+   ],
+   "caption": "Carta a mi yo de diciembre: anota todo, no solo las ventas.\nLo que gastas también cuenta, y en enero se ve lo que diciembre no anotó.\nEmpieza hoy y no te toma por sorpresa el próximo cierre. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Enero",
+   "pilar": "marca",
+   "layout": "frase",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-07",
+   "archivo": "post",
+   "version": 1,
+   "formato": "carta a mi yo de diciembre (texto)",
+   "gancho": "Carta a mi yo de diciembre: anota todo, no solo las ventas",
+   "primera_linea": "Carta a mi yo de diciembre",
+   "estilo": "frase, marfil, tarjeta blanca con frase y línea de apoyo",
+   "modela": {
+    "referencia": "Reel de humor que contradice una idea común",
+    "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
+    "que_tomo": "el formato de carta con humor de relatabilidad"
+   },
+   "qa_ticket": null
+  },
+  {
+   "id": "2027-01-07-03-historia",
+   "fecha": "2027-01-07T19:00:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-07/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "habitos",
+   "layout": "dato",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-07",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "cuenta regresiva a fin de mes con simulación",
+   "gancho": "Faltan 24 días: ¿cuánto necesitas vender?",
+   "primera_linea": "Faltan 24 días: ¿cuánto necesitas",
+   "estilo": "dato, noche, tres filas con el total en verde",
+   "modela": {
+    "referencia": "Reel de pantalla dividida con cifra final",
+    "url": "https://www.instagram.com/reel/Dgps4BZpiH7",
+    "que_tomo": "la simulación que termina en una cifra final destacada"
+   },
+   "qa_ticket": null
   }
  ]
 }

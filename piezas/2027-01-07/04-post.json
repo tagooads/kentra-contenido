@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Peluquería",
+ "titulo": "¿Cuánto deja un corte, **descontando el tiempo?**",
+ "sub": "Cobras 25.000 pesos y gastas 4.000 en producto. Quedan 21.000 pesos por 40 minutos de trabajo.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}
