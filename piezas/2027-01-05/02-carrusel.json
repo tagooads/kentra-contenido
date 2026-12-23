@@ -95,13 +95,26 @@
    }
   },
   {
-   "layout": "captura",
+   "layout": "ui",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
    "titulo": "Tu mes, **sin sumar a mano**",
-   "sub": "Ingresos, gastos y lo que te quedó en una pantalla.",
-   "captura": "movil-resultados-dic.png",
-   "recorte": "90px"
+   "sub": "Ingresos, gastos y lo que te queda, calculados solos.",
+   "app": {
+    "negocio": "Estudio Luna",
+    "mes": "Enero",
+    "ingresos": "$8.500.000",
+    "gastos": "$6.850.000",
+    "etiqueta": "Te quedó",
+    "ganancia": "$1.650.000",
+    "barras": [
+     40,
+     55,
+     70,
+     85
+    ],
+    "rojo": []
+   }
   },
   {
    "layout": "mascota",

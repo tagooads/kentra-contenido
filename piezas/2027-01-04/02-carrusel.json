@@ -100,13 +100,27 @@
    }
   },
   {
-   "layout": "captura",
+   "layout": "ui",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
    "titulo": "Tus meses, **uno junto al otro**",
-   "sub": "Ingresos, gastos y ganancia de cada mes en una pantalla.",
-   "captura": "movil-resultados-nov.png",
-   "recorte": "0"
+   "sub": "Ingresos, gastos y lo que te quedó en una pantalla.",
+   "app": {
+    "negocio": "Tienda Nube Verde",
+    "mes": "Diciembre",
+    "ingresos": "$12.000.000",
+    "gastos": "$10.500.000",
+    "etiqueta": "Te quedó",
+    "ganancia": "$1.500.000",
+    "barras": [
+     55,
+     60,
+     48,
+     62,
+     100
+    ],
+    "rojo": []
+   }
   },
   {
    "layout": "mascota",

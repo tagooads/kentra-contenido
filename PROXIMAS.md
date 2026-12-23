@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 57 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 69 piezas agendadas.
 
 
 ## Miércoles 23/12
@@ -571,6 +571,117 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 **19:00 — Historia** · funcionalidades · `2027-01-03-03-historia`
 
 <img src="piezas/2027-01-03/03-historia.jpg" width="160">
+
+
+## Lunes 4/1
+
+**08:00 — Historia** · ganancia-real · `2027-01-04-01-historia`
+
+<img src="piezas/2027-01-04/01-historia.jpg" width="160">
+
+**10:00 — Post** · educacion · `2027-01-04-04-post`
+
+<img src="piezas/2027-01-04/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+¿Cuánto ganaste de verdad con esta venta?
+Compraste a 100.000 pesos, vendiste a 150.000 y pagaste 18.000 pesos de flete y empaque. No ganaste 50.000 pesos: ganaste 32.000 pesos, el 21 % de lo que cobraste.
+Haz esta resta con cada venta. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Precios
+
+</details>
+
+**18:00 — Post** · marca · `2027-01-04-05-post`
+
+<img src="piezas/2027-01-04/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+El 3 de enero todo está bajo control. El 4, la libreta ya tiene tachones.
+Una anotación a la mano se pierde rápido; una anotación en Kentra se queda ordenada.
+Empieza el año con las cuentas en un solo lugar. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Humor
+
+</details>
+
+**19:00 — Historia** · verticales · `2027-01-04-03-historia`
+
+<img src="piezas/2027-01-04/03-historia.jpg" width="160">
+
+
+## Martes 5/1
+
+**08:00 — Historia** · ganancia-real · `2027-01-05-01-historia`
+
+<img src="piezas/2027-01-05/01-historia.jpg" width="160">
+
+**10:00 — Post** · habitos · `2027-01-05-04-post`
+
+<img src="piezas/2027-01-05/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+3 gastos de enero que no están en tu cuenta.
+El seguro del local, la renovación de un permiso y un arreglo que se aplazó: 120.000 pesos, 85.000 pesos y 200.000 pesos que llegan juntos.
+Anótalos hoy y no te sorprenden el día de pagar. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Enero
+
+</details>
+
+**18:00 — Post** · marca · `2027-01-05-05-post`
+
+<img src="piezas/2027-01-05/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Mi negocio no está quebrado. Solo no sé cuánto me queda.
+Lo dicen muchos dueños: venden, pagan y no saben si el mes cerró en positivo. Saberlo es cuestión de anotar, no de adivinar.
+Empieza por anotar hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
+
+**19:00 — Historia** · funcionalidades · `2027-01-05-03-historia`
+
+<img src="piezas/2027-01-05/03-historia.jpg" width="160">
+
+
+## Miércoles 6/1
+
+**08:00 — Historia** · objeciones · `2027-01-06-01-historia`
+
+<img src="piezas/2027-01-06/01-historia.jpg" width="160">
+
+**10:00 — Post** · ganancia-real · `2027-01-06-04-post`
+
+<img src="piezas/2027-01-06/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+De «creo que gané» a una cifra exacta.
+Con la libreta: recibos que faltan y un total que no cuadra. Con Kentra: ventas de 3.100.000 pesos, gastos de 2.460.000 pesos y 640.000 pesos de ganancia en la semana.
+Anota una semana y compara. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Orden
+
+</details>
+
+**12:00 — Carrusel** · educacion · `2027-01-06-02-carrusel`
+
+<img src="piezas/2027-01-06/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-06/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-06/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-06/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-06/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-06/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-06/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+4 errores de caja que te cuestan el mes.
+Mezclar tu plata con la del negocio, fiar sin fecha, comprar de más y gastar antes de pagar lo fijo, cada uno con su cuenta en pesos.
+Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #FlujoDeCaja
+
+</details>
+
+**19:00 — Historia** · ganancia-real · `2027-01-06-03-historia`
+
+<img src="piezas/2027-01-06/03-historia.jpg" width="160">
 
 
 ## Últimas publicadas
