@@ -1,13 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 61 piezas agendadas.
-
-
-## Martes 22/12
-
-**19:00 — Historia** · precio · `2026-12-22-03-historia`
-
-<img src="piezas/2026-12-22/03-historia.jpg" width="160">
+Se actualiza sola cada hora. Hora de Bogotá. 60 piezas agendadas.
 
 
 ## Miércoles 23/12
@@ -612,9 +605,9 @@ Haz la cuenta de tu producto antes de decidir. 👉 [link de la bio en Instagram
 
 ## Últimas publicadas
 
+- martes 22/12 · 19:00 · Historia `2026-12-22-03-historia` · IG ✓ · FB ✓
 - martes 22/12 · 18:00 · Post `2026-12-22-05-post` · IG ✓ · FB ✓
 - martes 22/12 · 12:00 · Carrusel `2026-12-22-02-carrusel` · IG ✓ · FB ✓
 - martes 22/12 · 10:00 · Post `2026-12-22-04-post` · IG ✓ · FB ✓
 - martes 22/12 · 08:00 · Historia `2026-12-22-01-historia` · IG ✓ · FB ✓
 - lunes 21/12 · 19:00 · Historia `2026-12-21-03-historia` · IG ✓ · FB ✓
-- lunes 21/12 · 18:00 · Post `2026-12-21-05-post` · IG ✓ · FB ✓
