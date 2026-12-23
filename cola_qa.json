@@ -502,7 +502,7 @@
     "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
     "que_tomo": "el formato POV de relatabilidad, resuelto con la pantalla del día"
    },
-   "qa_ticket": null
+   "qa_ticket": "2b768f28-3bf7-4008-b1cc-d096bef9e121"
   },
   {
    "id": "2027-01-07-04-post",
@@ -531,7 +531,7 @@
     "url": "https://www.tiktok.com/@econom_ice/video/7718128014466288916",
     "que_tomo": "la pregunta de un servicio cotidiano con cifras pequeñas y el resultado al final"
    },
-   "qa_ticket": null
+   "qa_ticket": "ebb80c64-372b-4e57-88f8-cd132bf006cb"
   },
   {
    "id": "2027-01-07-02-carrusel",
@@ -566,7 +566,7 @@
     "url": "https://www.instagram.com/reel/Dgq4sQqRtO7",
     "que_tomo": "el desglose de una inversión paso a paso hasta la cifra que faltó"
    },
-   "qa_ticket": null
+   "qa_ticket": "bab94dc3-6e00-4a6c-b613-289e3c7e6824"
   },
   {
    "id": "2027-01-07-05-post",
@@ -595,7 +595,7 @@
     "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
     "que_tomo": "el formato de carta con humor de relatabilidad"
    },
-   "qa_ticket": null
+   "qa_ticket": "f9961874-7a00-42dc-89ab-7928c7c5cd3a"
   },
   {
    "id": "2027-01-07-03-historia",
@@ -624,7 +624,7 @@
     "url": "https://www.instagram.com/reel/Dgps4BZpiH7",
     "que_tomo": "la simulación que termina en una cifra final destacada"
    },
-   "qa_ticket": null
+   "qa_ticket": "66d9dccc-beab-4bcb-a7bc-ff9844b271aa"
   }
  ]
 }
