@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Ferretería",
+ "titulo": "¿Tu ferretería sabe cuánto deja **cada tornillo?**",
+ "sub": "Cuesta 210 pesos, lo vendes a 350: deja 140 pesos, el 40 %.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

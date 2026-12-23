@@ -1,0 +1,123 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Primer mes",
+   "titulo": "Tu primer mes del año **en 4 cuentas**",
+   "sub": "Ventas, costo, gastos fijos y lo que queda.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que vendiste",
+   "texto": "Todo lo que cobraste en el mes, sin restar nada.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas del mes",
+      "8.500.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Lo que costó vender",
+   "texto": "La mercancía o los insumos de lo que vendiste.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "8.500.000 pesos"
+     ],
+     [
+      "Costo de la mercancía",
+      "−4.250.000 pesos",
+      "rojo"
+     ],
+     [
+      "Quedan",
+      "4.250.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Lo que pagas aunque no vendas",
+   "texto": "Arriendo, servicios y ayuda: los gastos fijos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Quedan",
+      "4.250.000 pesos"
+     ],
+     [
+      "Gastos fijos",
+      "−2.600.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "1.650.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Lo que de verdad es tuyo",
+   "texto": "De cada 100.000 pesos que vendiste, te quedaron unos 19.400 pesos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ganancia",
+      "1.650.000 pesos"
+     ],
+     [
+      "Sobre tus ventas",
+      "19 %"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu mes, **sin sumar a mano**",
+   "sub": "Ingresos, gastos y lo que te quedó en una pantalla.",
+   "captura": "movil-resultados-dic.png",
+   "recorte": "90px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cierra tu primer mes\ncon la cuenta.",
+   "items": [
+    "Ventas del mes",
+    "Gastos fijos",
+    "Lo que te quedó"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

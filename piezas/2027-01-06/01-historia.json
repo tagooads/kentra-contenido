@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Mito o realidad",
+ "mito": "«Mi negocio es muy chico para llevar cuentas.»",
+ "realidad": "Una tienda que vende 4.000.000 de pesos al mes puede perder 400.000 pesos sin darse cuenta.",
+ "nota": "Entre más pequeño, más duele cada peso.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

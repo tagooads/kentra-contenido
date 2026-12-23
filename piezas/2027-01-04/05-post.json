@@ -1,0 +1,23 @@
+{
+ "layout": "meme2",
+ "formato": "post",
+ "tema": "menta",
+ "kicker": "4 de enero",
+ "arriba": {
+  "texto": "Dueño de negocio, 3 de enero: «Este año todo queda anotado.»",
+  "globo": "Ya lo tengo resuelto",
+  "objeto": "billetera",
+  "figura": "telefono"
+ },
+ "abajo": {
+  "texto": "Su libreta, 4 de enero:",
+  "globo": "¿Esto qué era?",
+  "objeto": "bolsa",
+  "figura": "telefono",
+  "confuso": true
+ },
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

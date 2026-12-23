@@ -1,0 +1,24 @@
+{
+ "layout": "reto",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Reto",
+ "titulo": "Vendes 1.000.000 de pesos. Costo 55 %, gastos fijos 25 %, comisión 3 %. **¿Cuánto te queda?**",
+ "opciones": [
+  {
+   "texto": "450.000 pesos"
+  },
+  {
+   "texto": "170.000 pesos",
+   "ok": true
+  },
+  {
+   "texto": "250.000 pesos"
+  }
+ ],
+ "nota": "55 + 25 + 3 = 83 %. Te queda el 17 %.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

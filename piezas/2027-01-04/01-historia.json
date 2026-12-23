@@ -1,0 +1,36 @@
+{
+ "layout": "split",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Enero",
+ "arriba": {
+  "kicker": "1 de enero",
+  "texto": "«Este año sí voy a llevar las cuentas.»",
+  "tam": 62,
+  "play": false
+ },
+ "abajo": {
+  "kicker": "31 de enero, la cuenta",
+  "filas": [
+   [
+    "Entraron",
+    "9.000.000 pesos"
+   ],
+   [
+    "Salieron",
+    "−7.800.000 pesos",
+    "rojo"
+   ],
+   [
+    "Quedaron",
+    "1.200.000 pesos",
+    "res"
+   ]
+  ]
+ },
+ "nota": "Enero empieza igual para todos. El 31 se nota quién anotó.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

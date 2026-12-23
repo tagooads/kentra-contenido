@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "blanco",
+ "kicker": "Encuesta",
+ "titulo": "¿Qué día vendes más? **¿Y cuál deja más?**",
+ "opciones": [
+  "El que más vendo",
+  "El que más me deja",
+  "No sé cuál es cuál"
+ ],
+ "nota": "Un sábado vende 2.100.000 pesos y deja 210.000 pesos; un martes vende 900.000 y deja 270.000.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

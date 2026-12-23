@@ -1,0 +1,17 @@
+{
+ "layout": "lista",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Enero",
+ "titulo": "3 gastos de enero **que no están en tu cuenta**",
+ "items": [
+  "Seguro del local: 120.000 pesos",
+  "Licencia o permiso: 85.000 pesos",
+  "Arreglo del local: 200.000 pesos"
+ ],
+ "cierre": "Suman 405.000 pesos que nadie te avisó.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

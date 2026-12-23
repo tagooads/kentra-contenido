@@ -1,0 +1,29 @@
+{
+ "layout": "dato",
+ "formato": "post",
+ "tema": "verde",
+ "kicker": "Tu margen",
+ "titulo": "De cada 100.000 pesos que vendes, **¿cuánto es tuyo?**",
+ "filas": [
+  {
+   "label": "Vendes",
+   "valor": "100.000 pesos",
+   "color": "gris"
+  },
+  {
+   "label": "Costo",
+   "valor": "−58.000 pesos",
+   "color": "rojo"
+  },
+  {
+   "label": "Fijos",
+   "valor": "−24.000 pesos",
+   "color": "rojo"
+  }
+ ],
+ "cierre": "Tuyos: **18.000 pesos**. El 18 %.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

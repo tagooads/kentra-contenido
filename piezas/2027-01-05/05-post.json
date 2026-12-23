@@ -1,0 +1,12 @@
+{
+ "layout": "cita",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Entre dueños",
+ "titulo": "«Mi negocio no está quebrado. **Solo no sé cuánto me queda.**»",
+ "sub": "La mayoría no tiene un problema de ventas. Tiene un problema de cuentas.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

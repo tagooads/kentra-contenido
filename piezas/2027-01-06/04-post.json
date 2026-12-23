@@ -1,0 +1,27 @@
+{
+ "layout": "antes",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Tu semana",
+ "titulo": "La libreta de la semana **contra Kentra**",
+ "antes": {
+  "titulo": "Con libreta",
+  "items": [
+   "«Creo que gané»",
+   "Faltan recibos",
+   "El total no cuadra"
+  ]
+ },
+ "despues": {
+  "titulo": "Con Kentra",
+  "items": [
+   "Vendiste 3.100.000 pesos",
+   "Gastaste 2.460.000 pesos",
+   "Te quedan 640.000 pesos"
+  ]
+ },
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

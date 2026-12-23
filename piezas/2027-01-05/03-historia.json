@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "navy",
+ "kicker": "Cuentas por cobrar",
+ "titulo": "Quién te debe, **a la vista**",
+ "sub": "Cada cuenta con su monto y su fecha de vencimiento.",
+ "captura": "movil-cuentas-lista-dic.png",
+ "recorte": "60px",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "noche",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "noche",
+   "kicker": "Caja",
+   "titulo": "4 errores de caja **que te cuestan el mes**",
+   "sub": "Pasan en negocios que sí venden.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Mezclar tu plata con la del negocio",
+   "texto": "Retiras sin anotar y el mes parece mejor de lo que fue.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ganancia que ves",
+      "2.000.000 pesos"
+     ],
+     [
+      "Retiros sin anotar",
+      "−1.400.000 pesos",
+      "rojo"
+     ],
+     [
+      "Ganancia real",
+      "600.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Fiar sin fecha de cobro",
+   "texto": "Lo fiado cuenta como venta, pero no como plata.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Vendiste",
+      "3.000.000 pesos"
+     ],
+     [
+      "Sin cobrar hace 40 días",
+      "−900.000 pesos",
+      "rojo"
+     ],
+     [
+      "En caja",
+      "2.100.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Comprar de más",
+   "texto": "Mercancía parada es plata quieta.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Compraste",
+      "2.000.000 pesos"
+     ],
+     [
+      "Vendiste",
+      "800.000 pesos"
+     ],
+     [
+      "Parado en estante",
+      "1.200.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Gastar antes de pagar lo fijo",
+   "texto": "Si usas la venta del día, el arriendo llega sin plata.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Arriendo y servicios",
+      "2.500.000 pesos"
+     ],
+     [
+      "Apartado",
+      "1.800.000 pesos"
+     ],
+     [
+      "Te faltan",
+      "700.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Cada venta, **anotada al momento**",
+   "sub": "Eliges categoría, cuenta y monto.",
+   "captura": "movil-registrar-venta-cuenta-principal.png",
+   "recorte": "520px"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cuida tu caja\ncon la cuenta.",
+   "items": [
+    "Retiros anotados",
+    "Lo que te deben",
+    "Lo fijo del mes"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

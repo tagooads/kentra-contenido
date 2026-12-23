@@ -1,0 +1,128 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "navy",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "navy",
+   "kicker": "Diciembre",
+   "titulo": "Vendiste el doble en diciembre. **¿Ganaste el doble?**",
+   "sub": "La cuenta de dos meses, lado a lado.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Noviembre",
+   "texto": "Un mes normal para el negocio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "6.000.000 pesos"
+     ],
+     [
+      "Costos y gastos",
+      "−4.900.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te quedó",
+      "1.100.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 2,
+   "titulo": "Diciembre",
+   "texto": "Vendiste el doble, pero también gastaste más.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "12.000.000 pesos"
+     ],
+     [
+      "Costos y gastos",
+      "−10.500.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te quedó",
+      "1.500.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Lo que cambió",
+   "texto": "Las ventas subieron 100 %. La ganancia, solo 36 %.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "+100 %"
+     ],
+     [
+      "Ganancia",
+      "+36 %"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 4,
+   "titulo": "Por cada 100.000 pesos",
+   "texto": "Mira cuánto se quedó contigo cada peso que vendiste.",
+   "ejemplo": {
+    "filas": [
+     [
+      "En noviembre",
+      "18.300 pesos"
+     ],
+     [
+      "En diciembre",
+      "12.500 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "captura",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tus meses, **uno junto al otro**",
+   "sub": "Ingresos, gastos y ganancia de cada mes en una pantalla.",
+   "captura": "movil-resultados-nov.png",
+   "recorte": "0"
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Compara tus meses\ncon la cuenta.",
+   "items": [
+    "Ventas por mes",
+    "Gastos anotados",
+    "Lo que queda"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

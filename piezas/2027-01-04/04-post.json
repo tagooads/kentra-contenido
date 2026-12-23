@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Una venta",
+ "titulo": "¿Cuánto ganaste **de verdad** con esta venta?",
+ "sub": "Compras a 100.000 pesos, vendes a 150.000 y pagas 18.000 de flete y empaque. Ganas 32.000 pesos: el 21 %.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

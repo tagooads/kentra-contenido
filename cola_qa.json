@@ -375,6 +375,459 @@
       "qa_ticket": "dcacbdf9-1dab-463c-a6fe-0e6338760a01",
       "origen_fecha": "2026-10-26T08:00:00-05:00",
       "reserva": true
+    },
+    {
+      "id": "2027-01-04-01-historia",
+      "fecha": "2027-01-04T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-04/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "split",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-04",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "pantalla dividida: enero 1 contra enero 31",
+      "gancho": "Enero empieza igual para todos; el 31 no",
+      "primera_linea": "Este año sí voy a llevar las cuentas",
+      "estilo": "split, noche, promesa arriba y cuenta abajo",
+      "modela": {
+        "referencia": "Reel de pantalla dividida con cifra final",
+        "url": "https://www.instagram.com/reel/Dgps4BZpiH7",
+        "que_tomo": "la pantalla dividida con la cifra final revelada abajo"
+      },
+      "qa_ticket": "6ac30daa-f49b-4a72-8390-81ccef11a215"
+    },
+    {
+      "id": "2027-01-04-04-post",
+      "fecha": "2027-01-04T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-04/04-post.jpg"
+      ],
+      "caption": "¿Cuánto ganaste de verdad con esta venta?\nCompraste a 100.000 pesos, vendiste a 150.000 y pagaste 18.000 pesos de flete y empaque. No ganaste 50.000 pesos: ganaste 32.000 pesos, el 21 % de lo que cobraste.\nHaz esta resta con cada venta. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+      "pilar": "educacion",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-04",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "pregunta de margen con respuesta contraintuitiva",
+      "gancho": "¿Cuánto ganaste de verdad con esta venta?",
+      "primera_linea": "¿Cuánto ganaste de verdad con esta venta?",
+      "estilo": "pregunta, blanco, titular enorme con cuenta corta",
+      "modela": {
+        "referencia": "@elmedicodetusfinanzas en TikTok, caso de caja convertido en lección",
+        "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+        "que_tomo": "la pregunta de margen con una respuesta que sorprende"
+      },
+      "qa_ticket": "e453c135-8dfe-449e-b752-4bf350d6efa6"
+    },
+    {
+      "id": "2027-01-04-02-carrusel",
+      "fecha": "2027-01-04T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2027-01-04/02-carrusel-1.jpg",
+        "piezas/2027-01-04/02-carrusel-2.jpg",
+        "piezas/2027-01-04/02-carrusel-3.jpg",
+        "piezas/2027-01-04/02-carrusel-4.jpg",
+        "piezas/2027-01-04/02-carrusel-5.jpg",
+        "piezas/2027-01-04/02-carrusel-6.jpg",
+        "piezas/2027-01-04/02-carrusel-7.jpg"
+      ],
+      "caption": "Vendiste el doble en diciembre. ¿Ganaste el doble?\nVentas de 6.000.000 pesos contra 12.000.000 pesos, pero la ganancia pasó de 1.100.000 pesos a 1.500.000 pesos. Desliza y mira dónde se fue la diferencia.\nKentra te muestra tus meses juntos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Ventas",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-04",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "mito vs realidad en siete láminas: vender más no es ganar más",
+      "gancho": "Vendiste el doble en diciembre. ¿Ganaste el doble?",
+      "primera_linea": "Vendiste el doble en diciembre.",
+      "estilo": "carrusel: portada navy sin visual + valor claro/navy alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "Kame ERP, «¿Vendes y no ves la plata?»",
+        "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
+        "que_tomo": "la pregunta del dolor de vender y no ver la plata, resuelta con la cuenta de dos meses"
+      },
+      "qa_ticket": "86ce5a1f-4e6c-49e0-b75b-81d362fb61f1"
+    },
+    {
+      "id": "2027-01-04-05-post",
+      "fecha": "2027-01-04T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-04/05-post.jpg"
+      ],
+      "caption": "El 3 de enero todo está bajo control. El 4, la libreta ya tiene tachones.\nUna anotación a la mano se pierde rápido; una anotación en Kentra se queda ordenada.\nEmpieza el año con las cuentas en un solo lugar. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Humor",
+      "pilar": "marca",
+      "layout": "meme2",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-04",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "meme de calma contra caos",
+      "gancho": "Dueño de negocio: «ya tengo todo resuelto»",
+      "primera_linea": "Dueño de negocio, 3 de enero",
+      "estilo": "meme2, menta, dos paneles calma y caos",
+      "modela": {
+        "referencia": "Reel de humor de calma contra caos",
+        "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
+        "que_tomo": "el contraste de dos escenas: lo que se dice y lo que pasa"
+      },
+      "qa_ticket": "14b55034-0b23-4078-8cb1-cc2e75936cba"
+    },
+    {
+      "id": "2027-01-04-03-historia",
+      "fecha": "2027-01-04T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-04/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "verticales",
+      "layout": "pregunta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-04",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "pregunta de oficio: ferretería",
+      "gancho": "¿Tu ferretería sabe cuánto deja cada tornillo?",
+      "primera_linea": "¿Tu ferretería sabe cuánto deja cada tornillo?",
+      "estilo": "pregunta, verde, titular enorme con cuenta corta",
+      "modela": {
+        "referencia": "Anuncio de Kame, titular por oficio",
+        "url": "https://www.facebook.com/ads/library/?id=1415350130672911",
+        "que_tomo": "el titular que le habla a un oficio concreto con su producto de todos los días"
+      },
+      "qa_ticket": "1fff4a3d-8459-4f83-aa3b-76c9d8b60c7a"
+    },
+    {
+      "id": "2027-01-05-01-historia",
+      "fecha": "2027-01-05T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-05/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "reto",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-05",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "reto: adivina cuánto te queda",
+      "gancho": "¿Cuánto te queda de 1.000.000 de pesos en ventas?",
+      "primera_linea": "Vendes 1.000.000 de pesos.",
+      "estilo": "reto, claro, tres opciones con respuesta en la nota",
+      "modela": {
+        "referencia": "@fernysuplements1 en TikTok, precio y cifra grande en el primer segundo",
+        "url": "https://www.tiktok.com/@fernysuplements1/video/7717802857138851092",
+        "que_tomo": "la cifra grande al inicio y la respuesta al final"
+      },
+      "qa_ticket": "e8403c73-c6be-451c-bd41-2078423292e7"
+    },
+    {
+      "id": "2027-01-05-04-post",
+      "fecha": "2027-01-05T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-05/04-post.jpg"
+      ],
+      "caption": "3 gastos de enero que no están en tu cuenta.\nEl seguro del local, la renovación de un permiso y un arreglo que se aplazó: 120.000 pesos, 85.000 pesos y 200.000 pesos que llegan juntos.\nAnótalos hoy y no te sorprenden el día de pagar. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Enero",
+      "pilar": "habitos",
+      "layout": "lista",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-05",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "lista de gastos que se olvidan en enero",
+      "gancho": "3 gastos de enero que no están en tu cuenta",
+      "primera_linea": "3 gastos de enero que no están en tu cuenta",
+      "estilo": "lista, marfil, tres filas con cifra y cierre",
+      "modela": {
+        "referencia": "Reel de desglose paso a paso con cifras visibles",
+        "url": "https://www.instagram.com/reel/Dgq4sQqRtO7",
+        "que_tomo": "el desglose de una cuenta con cada cifra a la vista"
+      },
+      "qa_ticket": "7e7bb916-1339-4f5e-ba17-c946ae319e25"
+    },
+    {
+      "id": "2027-01-05-02-carrusel",
+      "fecha": "2027-01-05T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2027-01-05/02-carrusel-1.jpg",
+        "piezas/2027-01-05/02-carrusel-2.jpg",
+        "piezas/2027-01-05/02-carrusel-3.jpg",
+        "piezas/2027-01-05/02-carrusel-4.jpg",
+        "piezas/2027-01-05/02-carrusel-5.jpg",
+        "piezas/2027-01-05/02-carrusel-6.jpg",
+        "piezas/2027-01-05/02-carrusel-7.jpg"
+      ],
+      "caption": "Tu primer mes del año en 4 cuentas.\nVentas de 8.500.000 pesos, costo de 4.250.000 pesos y gastos fijos de 2.600.000 pesos: te quedan 1.650.000 pesos. Desliza y hazlo con tus números.\nKentra hace estas cuatro cuentas por ti. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #PrimerMes",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-05",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "tutorial paso a paso: la cuenta del primer mes",
+      "gancho": "Tu primer mes del año en 4 cuentas",
+      "primera_linea": "Tu primer mes del año en 4 cuentas",
+      "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "@econom_ice en TikTok, negocio paso a paso con cifras",
+        "url": "https://www.tiktok.com/@econom_ice/video/7718128014466288916",
+        "que_tomo": "la cuenta de un negocio explicada paso a paso, cifra por cifra"
+      },
+      "qa_ticket": "28a2f103-342d-4b4b-b954-51855472ca76"
+    },
+    {
+      "id": "2027-01-05-05-post",
+      "fecha": "2027-01-05T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-05/05-post.jpg"
+      ],
+      "caption": "Mi negocio no está quebrado. Solo no sé cuánto me queda.\nLo dicen muchos dueños: venden, pagan y no saben si el mes cerró en positivo. Saberlo es cuestión de anotar, no de adivinar.\nEmpieza por anotar hoy. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+      "pilar": "marca",
+      "layout": "cita",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-05",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "tweet de dueño con la frase que todos piensan",
+      "gancho": "«Mi negocio no está quebrado. Solo no sé cuánto me queda.»",
+      "primera_linea": "Mi negocio no está quebrado.",
+      "estilo": "cita, blanco, frase enorme con una línea de apoyo",
+      "modela": {
+        "referencia": "@elmedicodetusfinanzas en TikTok, caso de caja convertido en lección",
+        "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+        "que_tomo": "la frase de un dueño que identifica en una línea y abre una lección"
+      },
+      "qa_ticket": "d1856528-3b5c-43c2-8dc1-f7c0b1d1ae3c"
+    },
+    {
+      "id": "2027-01-05-03-historia",
+      "fecha": "2027-01-05T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-05/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "funcionalidades",
+      "layout": "captura",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-05",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "captura real de Cuentas por cobrar",
+      "gancho": "Quién te debe, a la vista",
+      "primera_linea": "Quién te debe, a la vista",
+      "estilo": "captura, navy, celular con la pantalla real de cuentas",
+      "modela": {
+        "referencia": "Anuncio de Alegra, «Tu cuenta te espera»",
+        "url": "https://www.facebook.com/ads/library/?id=1640530910653069",
+        "que_tomo": "la línea corta que invita a volver a mirar lo pendiente"
+      },
+      "qa_ticket": "91b7c14d-c9e6-4091-9f29-3c93dcc2b443"
+    },
+    {
+      "id": "2027-01-06-01-historia",
+      "fecha": "2027-01-06T08:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-06/01-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "objeciones",
+      "layout": "mito",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-06",
+      "archivo": "01-historia",
+      "version": 1,
+      "formato": "mito en una línea: soy muy chico",
+      "gancho": "«Mi negocio es muy chico para llevar cuentas»",
+      "primera_linea": "«Mi negocio es muy chico",
+      "estilo": "mito, menta, dos bloques mito y realidad",
+      "modela": {
+        "referencia": "Reel de humor que contradice una idea común",
+        "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
+        "que_tomo": "la frase común que se desmiente con una cifra"
+      },
+      "qa_ticket": "f1d5f8df-63b7-4be0-ba1c-d294861e04d9"
+    },
+    {
+      "id": "2027-01-06-04-post",
+      "fecha": "2027-01-06T10:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-06/04-post.jpg"
+      ],
+      "caption": "De «creo que gané» a una cifra exacta.\nCon la libreta: recibos que faltan y un total que no cuadra. Con Kentra: ventas de 3.100.000 pesos, gastos de 2.460.000 pesos y 640.000 pesos de ganancia en la semana.\nAnota una semana y compara. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Orden",
+      "pilar": "ganancia-real",
+      "layout": "antes",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-06",
+      "archivo": "04-post",
+      "version": 1,
+      "formato": "comparativa antes y después de anotar",
+      "gancho": "Libreta de la semana contra Kentra de la semana",
+      "primera_linea": "La libreta de la semana contra Kentra",
+      "estilo": "antes, marfil, dos bloques apilados",
+      "modela": {
+        "referencia": "Anuncio de Kame, asistente que interpreta los números",
+        "url": "https://www.facebook.com/ads/library/?id=4536972789848009",
+        "que_tomo": "pasar de una sensación a una cifra clara de la semana"
+      },
+      "qa_ticket": "bda8ada8-608a-41ea-bc74-9ac042a4039a"
+    },
+    {
+      "id": "2027-01-06-02-carrusel",
+      "fecha": "2027-01-06T12:00:00-05:00",
+      "tipo": "carrusel",
+      "imagenes": [
+        "piezas/2027-01-06/02-carrusel-1.jpg",
+        "piezas/2027-01-06/02-carrusel-2.jpg",
+        "piezas/2027-01-06/02-carrusel-3.jpg",
+        "piezas/2027-01-06/02-carrusel-4.jpg",
+        "piezas/2027-01-06/02-carrusel-5.jpg",
+        "piezas/2027-01-06/02-carrusel-6.jpg",
+        "piezas/2027-01-06/02-carrusel-7.jpg"
+      ],
+      "caption": "4 errores de caja que te cuestan el mes.\nMezclar tu plata con la del negocio, fiar sin fecha, comprar de más y gastar antes de pagar lo fijo, cada uno con su cuenta en pesos.\nKentra te muestra tu caja día a día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #FlujoDeCaja",
+      "pilar": "educacion",
+      "layout": "carrusel",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-06",
+      "archivo": "02-carrusel",
+      "version": 1,
+      "formato": "lista de 4 errores de caja con cifras",
+      "gancho": "4 errores de caja que te cuestan el mes",
+      "primera_linea": "4 errores de caja que te cuestan el mes",
+      "estilo": "carrusel: portada noche sin visual + valor claro/navy alternado + captura marfil + mascota verde",
+      "modela": {
+        "referencia": "@elmedicodetusfinanzas en TikTok, errores de caja aplicables a cualquier negocio",
+        "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+        "que_tomo": "errores de caja contados con una cifra cada uno"
+      },
+      "qa_ticket": "278bb162-3178-47a7-b49e-94a249a2f076"
+    },
+    {
+      "id": "2027-01-06-05-post",
+      "fecha": "2027-01-06T18:00:00-05:00",
+      "tipo": "post",
+      "imagenes": [
+        "piezas/2027-01-06/05-post.jpg"
+      ],
+      "caption": "De cada 100.000 pesos que vendes, ¿cuánto es tuyo?\nSi la mercancía cuesta 58.000 pesos y los gastos fijos 24.000 pesos, te quedan 18.000 pesos. El 18 % es tu ganancia real.\nCalcula la tuya con tus propios números. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Margen",
+      "pilar": "ganancia-real",
+      "layout": "dato",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-06",
+      "archivo": "05-post",
+      "version": 1,
+      "formato": "dato grande con una cuenta y cifra final",
+      "gancho": "De cada 100.000 pesos que vendes, ¿cuánto es tuyo?",
+      "primera_linea": "De cada 100.000 pesos que vendes",
+      "estilo": "dato, verde, tres filas y cifra final",
+      "modela": {
+        "referencia": "Reel de cifra final revelada al cierre",
+        "url": "https://www.instagram.com/reel/Dgps4BZpiH7",
+        "que_tomo": "la cuenta en pantalla con la cifra final al terminar"
+      },
+      "qa_ticket": "e45c53cc-465c-4d71-befb-f5e8acd35622"
+    },
+    {
+      "id": "2027-01-06-03-historia",
+      "fecha": "2027-01-06T19:00:00-05:00",
+      "tipo": "historia",
+      "imagenes": [
+        "piezas/2027-01-06/03-historia.jpg"
+      ],
+      "caption": "",
+      "pilar": "ganancia-real",
+      "layout": "encuesta",
+      "destinos": [
+        "instagram",
+        "facebook"
+      ],
+      "qa": "pendiente",
+      "carpeta": "2027-01-06",
+      "archivo": "03-historia",
+      "version": 1,
+      "formato": "encuesta de ventas contra ganancia por día",
+      "gancho": "¿Qué día vendes más? ¿Y cuál deja más?",
+      "primera_linea": "¿Qué día vendes más?",
+      "estilo": "encuesta, blanco, tres opciones con dato abajo",
+      "modela": {
+        "referencia": "@fernysuplements1 en TikTok, dato inesperado en el primer segundo",
+        "url": "https://www.tiktok.com/@fernysuplements1/video/7717802857138851092",
+        "que_tomo": "el dato que sorprende desde el inicio y se explica abajo"
+      },
+      "qa_ticket": "bf5d7816-4c47-4b77-9b99-f1274eed2ce3"
     }
   ]
 }
