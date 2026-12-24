@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 65 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 64 piezas agendadas.
 
 
 ## Jueves 24/12
-
-**12:00 — Carrusel** · educacion · `2026-12-24-02-carrusel`
-
-<img src="piezas/2026-12-24/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-24/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Sacar «lo que se pueda» no es un sueldo.
-Con $2.400.000 de promedio: $480.000 de reserva, $1.440.000 de sueldo y $480.000 para crecer. Si un mes viene flojo, la reserva completa tu sueldo.
-En Kentra tu sueldo queda como gasto fijo y ves lo que queda después. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #SueldoDelDueño
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-24-05-post`
 
@@ -649,9 +636,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- jueves 24/12 · 12:00 · Carrusel `2026-12-24-02-carrusel` · IG ✓ · FB ✓
 - jueves 24/12 · 10:00 · Post `2026-12-24-04-post` · IG ✓ · FB ✓
 - jueves 24/12 · 08:00 · Historia `2026-12-24-01-historia` · IG ✓ · FB ✓
 - miércoles 23/12 · 19:00 · Historia `2026-12-23-03-historia` · IG ✓ · FB ✓
 - miércoles 23/12 · 18:00 · Post `2026-12-23-05-post` · IG ✓ · FB ✓
 - miércoles 23/12 · 12:00 · Carrusel `2026-12-23-02-carrusel` · IG ✓ · FB ✓
-- miércoles 23/12 · 10:00 · Post `2026-12-23-04-post` · IG ✓ · FB ✓
