@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 61 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 60 piezas agendadas.
 
 
 ## Viernes 25/12
-
-**10:00 — Post** · funcionalidades · `2026-12-25-04-post`
-
-<img src="piezas/2026-12-25/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Revisar el mes no debería costarte una tarde.
-Antes: sumar cuadernos, buscar recibos y llegar a un total que no cuadra. Con Kentra: abres la app y ves el resultado del mes, cada gasto en su categoría y lo que quedó.
-Empieza con lo de esta semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Productividad
-
-</details>
 
 **12:00 — Carrusel** · funcionalidades · `2026-12-25-02-carrusel`
 
@@ -612,9 +599,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- viernes 25/12 · 10:00 · Post `2026-12-25-04-post` · IG ✓ · FB ✓
 - viernes 25/12 · 08:00 · Historia `2026-12-25-01-historia` · IG ✓ · FB ✓
 - jueves 24/12 · 19:00 · Historia `2026-12-24-03-historia` · IG ✓ · FB ✓
 - jueves 24/12 · 18:00 · Post `2026-12-24-05-post` · IG ✓ · FB ✓
 - jueves 24/12 · 12:00 · Carrusel `2026-12-24-02-carrusel` · IG ✓ · FB ✓
 - jueves 24/12 · 10:00 · Post `2026-12-24-04-post` · IG ✓ · FB ✓
-- jueves 24/12 · 08:00 · Historia `2026-12-24-01-historia` · IG ✓ · FB ✓
