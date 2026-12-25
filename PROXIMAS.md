@@ -2,10 +2,6 @@
 
 Se actualiza sola cada hora. Hora de Bogotá. 59 piezas agendadas.
 
-## ⚠️ Con error
-
-- **viernes 25/12 · 12:00** Carrusel `2026-12-25-02-carrusel`: FB: 956335110897891/photos: Missing or invalid image file
-
 
 ## Viernes 25/12
 
@@ -590,9 +586,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- viernes 25/12 · 12:00 · Carrusel `2026-12-25-02-carrusel` · IG ✓ · FB ✓
 - viernes 25/12 · 10:00 · Post `2026-12-25-04-post` · IG ✓ · FB ✓
 - viernes 25/12 · 08:00 · Historia `2026-12-25-01-historia` · IG ✓ · FB ✓
 - jueves 24/12 · 19:00 · Historia `2026-12-24-03-historia` · IG ✓ · FB ✓
 - jueves 24/12 · 18:00 · Post `2026-12-24-05-post` · IG ✓ · FB ✓
 - jueves 24/12 · 12:00 · Carrusel `2026-12-24-02-carrusel` · IG ✓ · FB ✓
-- jueves 24/12 · 10:00 · Post `2026-12-24-04-post` · IG ✓ · FB ✓

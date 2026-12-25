@@ -14262,7 +14262,10 @@
       "media_id": "17990864021892111",
       "publicado_ig": true,
       "intentos": 1,
-      "error": "FB: 956335110897891/photos: Missing or invalid image file"
+      "fb_post_id": "956335110897891_122151762321213382",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2026-12-25T17:03:48.275Z"
     },
     {
       "id": "2026-12-25-05-post",
