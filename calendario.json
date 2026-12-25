@@ -14258,7 +14258,11 @@
         "url": "https://www.facebook.com/ads/library/?id=1134414779350389",
         "que_tomo": "presentar las funciones con IA una por una, con beneficio concreto"
       },
-      "qa_ticket": "4c80fb13-69df-4361-9c11-5ed700d115a5"
+      "qa_ticket": "4c80fb13-69df-4361-9c11-5ed700d115a5",
+      "media_id": "17990864021892111",
+      "publicado_ig": true,
+      "intentos": 1,
+      "error": "FB: 956335110897891/photos: Missing or invalid image file"
     },
     {
       "id": "2026-12-25-05-post",

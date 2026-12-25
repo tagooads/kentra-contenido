@@ -1,22 +1,13 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 60 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 59 piezas agendadas.
+
+## ⚠️ Con error
+
+- **viernes 25/12 · 12:00** Carrusel `2026-12-25-02-carrusel`: FB: 956335110897891/photos: Missing or invalid image file
 
 
 ## Viernes 25/12
-
-**12:00 — Carrusel** · funcionalidades · `2026-12-25-02-carrusel`
-
-<img src="piezas/2026-12-25/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-25/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Cinco cosas que hace Pro por ti.
-Importación de extractos (CSV o Excel) y facturas con IA, reglas automáticas de categorías, créditos y cuotas, inventario y hasta 2 negocios con sus propias cuentas. KentrAI está incluido.
-Kentra Pro: US$20/mes, sin permanencia. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **18:00 — Post** · verticales · `2026-12-25-05-post`
 
