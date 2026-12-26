@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 55 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 54 piezas agendadas.
 
 
 ## Sábado 26/12
-
-**12:00 — Carrusel** · verticales · `2026-12-26-02-carrusel`
-
-<img src="piezas/2026-12-26/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-26/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-El servicio cuesta $30.000. Tuyos no son $26.000.
-Materiales $4.000, comisión del 40 % $12.000, local $5.000 por cita y lavandería $1.500: son 4 costos por cita. Al dueño del salón le quedan $7.500 por cita.
-Con cada servicio y comisión anotados, ves tu margen real del mes. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #SalonDeBelleza #Uñas
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-26-05-post`
 
@@ -549,9 +536,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- sábado 26/12 · 12:00 · Carrusel `2026-12-26-02-carrusel` · IG ✓ · FB ✓
 - sábado 26/12 · 10:00 · Post `2026-12-26-04-post` · IG ✓ · FB ✓
 - sábado 26/12 · 08:00 · Historia `2026-12-26-01-historia` · IG ✓ · FB ✓
 - viernes 25/12 · 19:00 · Historia `2026-12-25-03-historia` · IG ✓ · FB ✓
 - viernes 25/12 · 18:00 · Post `2026-12-25-05-post` · IG ✓ · FB ✓
 - viernes 25/12 · 12:00 · Carrusel `2026-12-25-02-carrusel` · IG ✓ · FB ✓
-- viernes 25/12 · 10:00 · Post `2026-12-25-04-post` · IG ✓ · FB ✓
