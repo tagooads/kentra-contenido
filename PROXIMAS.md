@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 54 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 53 piezas agendadas.
 
 
 ## Sábado 26/12
-
-**18:00 — Post** · ganancia-real · `2026-12-26-05-post`
-
-<img src="piezas/2026-12-26/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Diciembre paga parte de enero.
-Si en diciembre vendiste $8.000.000 y enero cae 35 %, vendes $5.200.000. El arriendo y la nómina siguen en $3.200.000.
-Con tus fijos anotados en Kentra sabes cuánto guardar hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **19:00 — Historia** · educacion · `2026-12-26-03-historia`
 
@@ -536,9 +523,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- sábado 26/12 · 18:00 · Post `2026-12-26-05-post` · IG ✓ · FB ✓
 - sábado 26/12 · 12:00 · Carrusel `2026-12-26-02-carrusel` · IG ✓ · FB ✓
 - sábado 26/12 · 10:00 · Post `2026-12-26-04-post` · IG ✓ · FB ✓
 - sábado 26/12 · 08:00 · Historia `2026-12-26-01-historia` · IG ✓ · FB ✓
 - viernes 25/12 · 19:00 · Historia `2026-12-25-03-historia` · IG ✓ · FB ✓
 - viernes 25/12 · 18:00 · Post `2026-12-25-05-post` · IG ✓ · FB ✓
-- viernes 25/12 · 12:00 · Carrusel `2026-12-25-02-carrusel` · IG ✓ · FB ✓
