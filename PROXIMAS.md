@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 56 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 55 piezas agendadas.
 
 
 ## Sábado 26/12
-
-**10:00 — Post** · educacion · `2026-12-26-04-post`
-
-<img src="piezas/2026-12-26/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Tu meta de ventas sale de una cuenta.
-Si quieres que te queden $2.000.000 y tus fijos son $1.200.000, suma $3.200.000 y divide entre tu margen (40 %): necesitas vender $8.000.000 en enero.
-Con tu margen real en Kentra, la meta es tuya, no un número al aire. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Metas
-
-</details>
 
 **12:00 — Carrusel** · verticales · `2026-12-26-02-carrusel`
 
@@ -562,9 +549,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- sábado 26/12 · 10:00 · Post `2026-12-26-04-post` · IG ✓ · FB ✓
 - sábado 26/12 · 08:00 · Historia `2026-12-26-01-historia` · IG ✓ · FB ✓
 - viernes 25/12 · 19:00 · Historia `2026-12-25-03-historia` · IG ✓ · FB ✓
 - viernes 25/12 · 18:00 · Post `2026-12-25-05-post` · IG ✓ · FB ✓
 - viernes 25/12 · 12:00 · Carrusel `2026-12-25-02-carrusel` · IG ✓ · FB ✓
 - viernes 25/12 · 10:00 · Post `2026-12-25-04-post` · IG ✓ · FB ✓
-- viernes 25/12 · 08:00 · Historia `2026-12-25-01-historia` · IG ✓ · FB ✓
