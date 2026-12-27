@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 49 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 48 piezas agendadas.
 
 
 ## Domingo 27/12
-
-**18:00 — Post** · educacion · `2026-12-27-05-post`
-
-<img src="piezas/2026-12-27/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-En enero cada peso que te deben cuenta.
-Tres hábitos: anticipo al tomar el pedido, fecha de pago en cada cuenta por cobrar y un recordatorio un día antes de que venza.
-En Kentra cada cuenta por cobrar tiene su fecha y su saldo pendiente. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Cobranza
-
-</details>
 
 **19:00 — Historia** · funcionalidades · `2026-12-27-03-historia`
 
@@ -486,9 +473,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- domingo 27/12 · 18:00 · Post `2026-12-27-05-post` · IG ✓ · FB ✓
 - domingo 27/12 · 12:00 · Carrusel `2026-12-27-02-carrusel` · IG ✓ · FB ✓
 - domingo 27/12 · 10:00 · Post `2026-12-27-04-post` · IG ✓ · FB ✓
 - domingo 27/12 · 08:00 · Historia `2026-12-27-01-historia` · IG ✓ · FB ✓
 - sábado 26/12 · 19:00 · Historia `2026-12-26-03-historia` · IG ✓ · FB ✓
 - sábado 26/12 · 18:00 · Post `2026-12-26-05-post` · IG ✓ · FB ✓
-- sábado 26/12 · 12:00 · Carrusel `2026-12-26-02-carrusel` · IG ✓ · FB ✓
