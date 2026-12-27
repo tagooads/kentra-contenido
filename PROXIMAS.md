@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 50 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 49 piezas agendadas.
 
 
 ## Domingo 27/12
-
-**12:00 — Carrusel** · educacion · `2026-12-27-02-carrusel`
-
-<img src="piezas/2026-12-27/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-27/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Ninguno parece grande.
-Domicilios que absorbes ($300.000), empaques ($180.000), recargas ($60.000), café y almuerzo de la caja ($312.000) y apps sin usar ($48.000): juntos, $900.000 al mes.
-En Kentra cada gasto va a su categoría y ves cuánto suma cada una. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #GastosHormiga
-
-</details>
 
 **18:00 — Post** · educacion · `2026-12-27-05-post`
 
@@ -499,9 +486,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- domingo 27/12 · 12:00 · Carrusel `2026-12-27-02-carrusel` · IG ✓ · FB ✓
 - domingo 27/12 · 10:00 · Post `2026-12-27-04-post` · IG ✓ · FB ✓
 - domingo 27/12 · 08:00 · Historia `2026-12-27-01-historia` · IG ✓ · FB ✓
 - sábado 26/12 · 19:00 · Historia `2026-12-26-03-historia` · IG ✓ · FB ✓
 - sábado 26/12 · 18:00 · Post `2026-12-26-05-post` · IG ✓ · FB ✓
 - sábado 26/12 · 12:00 · Carrusel `2026-12-26-02-carrusel` · IG ✓ · FB ✓
-- sábado 26/12 · 10:00 · Post `2026-12-26-04-post` · IG ✓ · FB ✓
