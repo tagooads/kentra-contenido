@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 44 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 43 piezas agendadas.
 
 
 ## Lunes 28/12
-
-**18:00 — Post** · objeciones · `2026-12-28-05-post`
-
-<img src="piezas/2026-12-28/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Vender cada día no es lo mismo que ganar.
-Un negocio puede tener caja movida todos los días y terminar el mes sin nada, porque el arriendo, los costos y los retiros se llevan lo que entró.
-Mira el número del final, no solo el del principio. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **19:00 — Historia** · ganancia-real · `2026-12-28-03-historia`
 
@@ -436,9 +423,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- lunes 28/12 · 18:00 · Post `2026-12-28-05-post` · IG ✓ · FB ✓
 - lunes 28/12 · 12:00 · Carrusel `2026-12-28-02-carrusel` · IG ✓ · FB ✓
 - lunes 28/12 · 10:00 · Post `2026-12-28-04-post` · IG ✓ · FB ✓
 - lunes 28/12 · 08:00 · Historia `2026-12-28-01-historia` · IG ✓ · FB ✓
 - domingo 27/12 · 19:00 · Historia `2026-12-27-03-historia` · IG ✓ · FB ✓
 - domingo 27/12 · 18:00 · Post `2026-12-27-05-post` · IG ✓ · FB ✓
-- domingo 27/12 · 12:00 · Carrusel `2026-12-27-02-carrusel` · IG ✓ · FB ✓
