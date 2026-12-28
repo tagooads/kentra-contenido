@@ -1,0 +1,5 @@
+{"layout":"dato","formato":"post","tema":"navy","kicker":"Contratar en 2027",
+ "titulo":"Una persona cuesta más que su sueldo",
+ "filas":[{"label":"Sueldo","valor":"$1.800.000","color":"gris"},{"label":"Aportes","valor":"+ $900.000","color":"rojo"},{"label":"Te cuesta","valor":"$2.700.000","color":"verde","grande":true}],
+ "cierre":"Recalcula lo que te queda por venta. Cifras demo.",
+ "cta":{"texto":"kentra.pro","boton":false}}

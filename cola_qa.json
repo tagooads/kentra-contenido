@@ -1079,6 +1079,68 @@
     "que_tomo": "un cierre corto que invita a volver la semana siguiente"
    },
    "qa_ticket": "1a7a6f48-f18d-42d3-9f1b-057cbe130762"
+  },
+  {
+   "id": "urgente-2026-12-31-18",
+   "fecha": "2026-12-31T18:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/urgente-2026-12-28/01-post.jpg"
+   ],
+   "caption": "Contratar en enero cuesta más de lo que dice el sueldo.\nEn el ejemplo (cifras demo): sueldo de 1.800.000 pesos, aportes de 900.000 pesos, costo real de 2.700.000 pesos.\nRecalcula cuánto te queda por cada venta antes de mover tu nómina. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Nomina",
+   "pilar": "educacion",
+   "layout": "dato",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "urgente-2026-12-28",
+   "archivo": "01-post",
+   "version": 1,
+   "formato": "dato con la cuenta de contratar",
+   "gancho": "Una persona cuesta más que su sueldo",
+   "primera_linea": "Contratar en enero cuesta más de lo que dice el sueldo.",
+   "estilo": "layout dato, tema navy, cifras demo, sin mascota",
+   "modela": {
+    "referencia": "TikTok @libertank, costo real de contratar con el salario mínimo 2027",
+    "url": "https://www.tiktok.com/@libertank/video/7719680335482572039",
+    "que_tomo": "mostrar cuánto de la ganancia se va en nómina"
+   },
+   "qa_ticket": "e0965031-160d-42bc-8feb-20c4f1e8c2f5",
+   "urgente": true,
+   "reemplaza_fecha": "2026-12-31T18:00"
+  },
+  {
+   "id": "urgente-2027-01-01-10",
+   "fecha": "2027-01-01T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/urgente-2026-12-28/02-post.jpg"
+   ],
+   "caption": "Este enero, en vez de prometer ahorrar, mira lo que sí te queda.\nReto de 4 semanas: anota ventas y gastos, separa lo fijo, resta y aparta con ese número real. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #RetoDeEnero",
+   "pilar": "educacion",
+   "layout": "lista",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "urgente-2026-12-28",
+   "archivo": "02-post",
+   "version": 1,
+   "formato": "reto de 4 semanas",
+   "gancho": "4 semanas: cuánto te queda de verdad",
+   "primera_linea": "Este enero, en vez de prometer ahorrar, mira lo que sí te queda.",
+   "estilo": "layout lista, tema verde, sin mascota",
+   "modela": {
+    "referencia": "reel @josemaochoae, reto de ahorro 2027 (884K vistas)",
+    "url": "https://www.instagram.com/reel/DhJPCqbTrkO",
+    "que_tomo": "reto de 4 semanas con el giro al revés: lo que te queda, no lo que ahorras"
+   },
+   "qa_ticket": "4d01bbfd-041c-49af-89c0-a0d1e18b4d11",
+   "urgente": true,
+   "reemplaza_fecha": "2027-01-01T10:00"
   }
  ]
 }
