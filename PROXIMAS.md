@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 46 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 45 piezas agendadas.
 
 
 ## Lunes 28/12
-
-**10:00 — Post** · educacion · `2026-12-28-04-post`
-
-<img src="piezas/2026-12-28/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Ganas $50, pero sobre lo que cobras es el 33 %.
-La cuenta: compraste en $100 y vendiste en $150. Tu margen es $50 ÷ $150 = 33 %, y de ahí todavía salen arriendo, empaques y domicilios.
-Saber tu margen real es la mitad de ponerle bien el precio. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Precios
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-28-02-carrusel`
 
@@ -462,9 +449,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- lunes 28/12 · 10:00 · Post `2026-12-28-04-post` · IG ✓ · FB ✓
 - lunes 28/12 · 08:00 · Historia `2026-12-28-01-historia` · IG ✓ · FB ✓
 - domingo 27/12 · 19:00 · Historia `2026-12-27-03-historia` · IG ✓ · FB ✓
 - domingo 27/12 · 18:00 · Post `2026-12-27-05-post` · IG ✓ · FB ✓
 - domingo 27/12 · 12:00 · Carrusel `2026-12-27-02-carrusel` · IG ✓ · FB ✓
 - domingo 27/12 · 10:00 · Post `2026-12-27-04-post` · IG ✓ · FB ✓
-- domingo 27/12 · 08:00 · Historia `2026-12-27-01-historia` · IG ✓ · FB ✓
