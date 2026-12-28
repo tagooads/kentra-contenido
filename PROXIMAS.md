@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 45 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 44 piezas agendadas.
 
 
 ## Lunes 28/12
-
-**12:00 — Carrusel** · educacion · `2026-12-28-02-carrusel`
-
-<img src="piezas/2026-12-28/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-28/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-28/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-28/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-28/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-28/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-28/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-28/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Vendes lo mismo por $100.000.
-Tienda propia: te quedan $37.000. Mayoreo: $22.000. Plataforma de ventas, con comisión y envío: $12.000. Mismo producto, tres resultados.
-En Kentra anotas cada venta y cada gasto y ves lo que de verdad te queda. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #TiendaOnline
-
-</details>
 
 **18:00 — Post** · objeciones · `2026-12-28-05-post`
 
@@ -449,9 +436,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- lunes 28/12 · 12:00 · Carrusel `2026-12-28-02-carrusel` · IG ✓ · FB ✓
 - lunes 28/12 · 10:00 · Post `2026-12-28-04-post` · IG ✓ · FB ✓
 - lunes 28/12 · 08:00 · Historia `2026-12-28-01-historia` · IG ✓ · FB ✓
 - domingo 27/12 · 19:00 · Historia `2026-12-27-03-historia` · IG ✓ · FB ✓
 - domingo 27/12 · 18:00 · Post `2026-12-27-05-post` · IG ✓ · FB ✓
 - domingo 27/12 · 12:00 · Carrusel `2026-12-27-02-carrusel` · IG ✓ · FB ✓
-- domingo 27/12 · 10:00 · Post `2026-12-27-04-post` · IG ✓ · FB ✓
