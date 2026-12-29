@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 41 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 40 piezas agendadas.
 
 
 ## Martes 29/12
-
-**10:00 — Post** · educacion · `2026-12-29-04-post`
-
-<img src="piezas/2026-12-29/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-¿Te alcanza la caja para el 5 de enero?
-Suma lo que vas a pagar (arriendo y luz, sueldos y proveedores) y réstalo a lo que tienes hoy. Si falta, cobra primero lo que te deben de diciembre.
-Haz la cuenta antes de que llegue la fecha. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-29-02-carrusel`
 
@@ -412,9 +399,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- martes 29/12 · 10:00 · Post `2026-12-29-04-post` · IG ✓ · FB ✓
 - martes 29/12 · 08:00 · Historia `2026-12-29-01-historia` · IG ✓ · FB ✓
 - lunes 28/12 · 19:00 · Historia `2026-12-28-03-historia` · IG ✓ · FB ✓
 - lunes 28/12 · 18:00 · Post `2026-12-28-05-post` · IG ✓ · FB ✓
 - lunes 28/12 · 12:00 · Carrusel `2026-12-28-02-carrusel` · IG ✓ · FB ✓
 - lunes 28/12 · 10:00 · Post `2026-12-28-04-post` · IG ✓ · FB ✓
-- lunes 28/12 · 08:00 · Historia `2026-12-28-01-historia` · IG ✓ · FB ✓
