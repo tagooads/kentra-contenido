@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 40 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 39 piezas agendadas.
 
 
 ## Martes 29/12
-
-**12:00 — Carrusel** · educacion · `2026-12-29-02-carrusel`
-
-<img src="piezas/2026-12-29/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-29/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Lee tu mes en 5 líneas.
-Vendiste $6.000.000, producirlo costó $3.300.000 y tener abierto otros $1.500.000. Te quedaron $1.200.000: el 20 % de lo que vendes.
-Kentra arma ese resultado solo con lo que anotas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2026-12-29-05-post`
 
@@ -399,9 +386,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- martes 29/12 · 12:00 · Carrusel `2026-12-29-02-carrusel` · IG ✓ · FB ✓
 - martes 29/12 · 10:00 · Post `2026-12-29-04-post` · IG ✓ · FB ✓
 - martes 29/12 · 08:00 · Historia `2026-12-29-01-historia` · IG ✓ · FB ✓
 - lunes 28/12 · 19:00 · Historia `2026-12-28-03-historia` · IG ✓ · FB ✓
 - lunes 28/12 · 18:00 · Post `2026-12-28-05-post` · IG ✓ · FB ✓
 - lunes 28/12 · 12:00 · Carrusel `2026-12-28-02-carrusel` · IG ✓ · FB ✓
-- lunes 28/12 · 10:00 · Post `2026-12-28-04-post` · IG ✓ · FB ✓
