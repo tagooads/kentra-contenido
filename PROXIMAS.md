@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 39 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 38 piezas agendadas.
 
 
 ## Martes 29/12
-
-**18:00 — Post** · ganancia-real · `2026-12-29-05-post`
-
-<img src="piezas/2026-12-29/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-La billetera va y viene; la cuenta, no.
-Surtir es de las compras más grandes del mes, y es la que más se queda sin anotar. Sin ese número no sabes cuánto costó de verdad lo que vendes.
-Anota la compra el mismo día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
-
-</details>
 
 **19:00 — Historia** · ganancia-real · `2026-12-29-03-historia`
 
@@ -386,9 +373,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- martes 29/12 · 18:00 · Post `2026-12-29-05-post` · IG ✓ · FB ✓
 - martes 29/12 · 12:00 · Carrusel `2026-12-29-02-carrusel` · IG ✓ · FB ✓
 - martes 29/12 · 10:00 · Post `2026-12-29-04-post` · IG ✓ · FB ✓
 - martes 29/12 · 08:00 · Historia `2026-12-29-01-historia` · IG ✓ · FB ✓
 - lunes 28/12 · 19:00 · Historia `2026-12-28-03-historia` · IG ✓ · FB ✓
 - lunes 28/12 · 18:00 · Post `2026-12-28-05-post` · IG ✓ · FB ✓
-- lunes 28/12 · 12:00 · Carrusel `2026-12-28-02-carrusel` · IG ✓ · FB ✓
