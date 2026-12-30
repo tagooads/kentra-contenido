@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 36 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 35 piezas agendadas.
 
 
 ## Miércoles 30/12
-
-**10:00 — Post** · educacion · `2026-12-30-04-post`
-
-<img src="piezas/2026-12-30/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Terminar un precio en 900 tiene un porqué.
-El cerebro lee 19.900 pesos más cerca de 19.000 pesos que de 20.000 pesos, y por eso tantos negocios lo usan. Pero lo que importa es lo que queda después de costos y gastos de ese precio.
-Ponle precio con tu cuenta delante. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Precios
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-30-02-carrusel`
 
@@ -362,9 +349,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- miércoles 30/12 · 10:00 · Post `2026-12-30-04-post` · IG ✓ · FB ✓
 - miércoles 30/12 · 08:00 · Historia `2026-12-30-01-historia` · IG ✓ · FB ✓
 - martes 29/12 · 19:00 · Historia `2026-12-29-03-historia` · IG ✓ · FB ✓
 - martes 29/12 · 18:00 · Post `2026-12-29-05-post` · IG ✓ · FB ✓
 - martes 29/12 · 12:00 · Carrusel `2026-12-29-02-carrusel` · IG ✓ · FB ✓
 - martes 29/12 · 10:00 · Post `2026-12-29-04-post` · IG ✓ · FB ✓
-- martes 29/12 · 08:00 · Historia `2026-12-29-01-historia` · IG ✓ · FB ✓
