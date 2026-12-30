@@ -1749,6 +1749,462 @@
     "que_tomo": "preguntar a un dueño de oficio con una cuenta que puede resolver"
    },
    "qa_ticket": "dc5f8020-3659-4063-8727-ca729b9962e3"
+  },
+  {
+   "id": "2027-01-15-01-historia",
+   "fecha": "2027-01-15T08:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-15/01-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "funcionalidades",
+   "layout": "pregunta",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-15",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "pregunta de dolor con cifra pendiente",
+   "gancho": "¿Sabes qué te deben hoy?",
+   "primera_linea": "¿Sabes qué te deben",
+   "estilo": "pregunta, blanco, pregunta de dolor con cierre de quiz",
+   "modela": {
+    "referencia": "@harveyrengifo en TikTok, «¿Sabes calcular si tu negocio es negocio?»",
+    "url": "https://www.tiktok.com/@harveyrengifo/video/7716021065490746645",
+    "que_tomo": "abrir con una pregunta directa que el dueño no sabe responder con una cifra"
+   },
+   "qa_ticket": "2a1cc69a-7e1c-48b8-a1f5-afd67d5a6a77"
+  },
+  {
+   "id": "2027-01-15-04-post",
+   "fecha": "2027-01-15T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-15/04-post.jpg"
+   ],
+   "caption": "Antes de cerrar la semana, revisa cuánto vendiste, cuánto pagaste, cuánto te deben y cuánto debes.\nCon esas cuatro cifras sabes si el lunes empiezas con caja o con deudas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
+   "pilar": "habitos",
+   "layout": "pizarra",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-15",
+   "archivo": "post",
+   "version": 1,
+   "formato": "lista de viernes con cuatro cuentas de cierre",
+   "gancho": "4 cuentas antes de cerrar la semana",
+   "primera_linea": "4 cuentas antes de",
+   "estilo": "pizarra, verde, cuatro líneas con nota",
+   "modela": {
+    "referencia": "Reel «5 pasos para ser estúpidamente bueno con tu dinero» en Instagram",
+    "url": "https://www.instagram.com/reel/Dha1oHjyVeQ",
+    "que_tomo": "ordenar un hábito en pasos numerados y cortos"
+   },
+   "qa_ticket": "091da461-128b-4ef3-ac1b-083ac7d0dcfe"
+  },
+  {
+   "id": "2027-01-15-02-carrusel",
+   "fecha": "2027-01-15T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2027-01-15/02-carrusel-1.jpg",
+    "piezas/2027-01-15/02-carrusel-2.jpg",
+    "piezas/2027-01-15/02-carrusel-3.jpg",
+    "piezas/2027-01-15/02-carrusel-4.jpg",
+    "piezas/2027-01-15/02-carrusel-5.jpg",
+    "piezas/2027-01-15/02-carrusel-6.jpg",
+    "piezas/2027-01-15/02-carrusel-7.jpg",
+    "piezas/2027-01-15/02-carrusel-8.jpg"
+   ],
+   "caption": "Un negocio que vende 1.040.000 pesos al mes y gasta 780.000 pesos deja 260.000 pesos.\nSi olvidas 6.000 pesos de gastos cada día, pierdes 156.000 pesos: el 60 % de lo que te queda.\nNo hay negocio demasiado chico para ver sus cuentas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+   "pilar": "objeciones",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-15",
+   "archivo": "carrusel",
+   "version": 1,
+   "formato": "mito contra realidad con una cuenta de un negocio chico",
+   "gancho": "Mi negocio es muy chico para llevar cuentas",
+   "primera_linea": "«Mi negocio es muy",
+   "estilo": "carrusel: portada claro sin visual + valor navy/claro + ui claro + mascota verde",
+   "modela": {
+    "referencia": "@eltriunfocorp en TikTok, «Conozco dueños de negocio que ganan mucho… y no tienen nada»",
+    "url": "https://www.tiktok.com/@eltriunfocorp/video/7722254399132912927",
+    "que_tomo": "contradecir una idea común del dueño con una cuenta que lo demuestra"
+   },
+   "qa_ticket": "21176447-020e-4e85-8057-f4a2d2ee102c"
+  },
+  {
+   "id": "2027-01-15-05-post",
+   "fecha": "2027-01-15T18:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-15/05-post.jpg"
+   ],
+   "caption": "«Mañana lo anoto» suena inocente. Al día siguiente son 14 ventas y 9 gastos que ya no recuerdas.\nAnota hoy lo de hoy. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores",
+   "pilar": "marca",
+   "layout": "tweet",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-15",
+   "archivo": "post",
+   "version": 1,
+   "formato": "tuit de humor de dueño que deja las cuentas para mañana",
+   "gancho": "Dueño de negocio: «mañana lo anoto»",
+   "primera_linea": "Dueño de negocio: «mañana",
+   "estilo": "tweet, claro, frase corta con pie",
+   "modela": {
+    "referencia": "Reel «Empezar un negocio es prender una fogata con leña mojada» en Instagram",
+    "url": "https://www.instagram.com/reel/DhEWXxFgodN",
+    "que_tomo": "una frase corta de dueño con humor que se reconoce al instante"
+   },
+   "qa_ticket": "f9560bf3-6573-4872-8dc3-df9480b45d8a"
+  },
+  {
+   "id": "2027-01-15-03-historia",
+   "fecha": "2027-01-15T19:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-15/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "habitos",
+   "layout": "encuesta",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-15",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "encuesta abierta al dueño sobre cuándo hace sus cuentas",
+   "gancho": "¿Cuándo haces tus cuentas?",
+   "primera_linea": "¿Cuándo haces tus cuentas?",
+   "estilo": "encuesta, marfil, tres opciones con nota",
+   "modela": {
+    "referencia": "@smartmenu en TikTok, «¿POR QUÉ NO VUELVEN?»",
+    "url": "https://www.tiktok.com/@smartmenu/video/7719243183447608577",
+    "que_tomo": "abrir con una pregunta corta que el dueño responde por dentro"
+   },
+   "qa_ticket": "e31bf356-50e7-49cb-aad9-645d74e5e42e"
+  },
+  {
+   "id": "2027-01-16-01-historia",
+   "fecha": "2027-01-16T08:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-16/01-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "marca",
+   "layout": "frase",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-16",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "frase corta con cierre de cifra al día",
+   "gancho": "Una cifra al día vale más que un balance al año",
+   "primera_linea": "Una cifra al día",
+   "estilo": "frase, verde, frase grande con razón",
+   "modela": {
+    "referencia": "Reel «LA TRAMPA DE SER AUTOEMPLEADO» en Instagram",
+    "url": "https://www.instagram.com/reel/Dg_DzQcxogn",
+    "que_tomo": "una frase fuerte en texto grande que se entiende sin sonido"
+   },
+   "qa_ticket": "1d68697e-1a41-49d0-b5d3-6b0d67cb8c1f"
+  },
+  {
+   "id": "2027-01-16-04-post",
+   "fecha": "2027-01-16T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-16/04-post.jpg"
+   ],
+   "caption": "Una hoja de cálculo sirve hasta que una fórmula se rompe o se te pasa copiar la hoja del mes.\nEn Kentra anotas y la ganancia se ve sola. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Excel",
+   "pilar": "kentra-vs-excel",
+   "layout": "versus",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-16",
+   "archivo": "post",
+   "version": 1,
+   "formato": "comparativa lado a lado hoja de cálculo contra Kentra",
+   "gancho": "Hoja de cálculo o Kentra",
+   "primera_linea": "Hoja de cálculo o",
+   "estilo": "versus, navy, dos columnas con tres puntos",
+   "modela": {
+    "referencia": "Anuncio «Mira cuánto te queda cada mes» en la biblioteca de anuncios",
+    "url": "https://www.facebook.com/ads/library/?id=1621824091003823",
+    "que_tomo": "poner el titular de ganancia a la vista contra el método anterior"
+   },
+   "qa_ticket": "7a526a03-43c2-4c86-9a2c-44c0a48a3745"
+  },
+  {
+   "id": "2027-01-16-02-carrusel",
+   "fecha": "2027-01-16T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2027-01-16/02-carrusel-1.jpg",
+    "piezas/2027-01-16/02-carrusel-2.jpg",
+    "piezas/2027-01-16/02-carrusel-3.jpg",
+    "piezas/2027-01-16/02-carrusel-4.jpg",
+    "piezas/2027-01-16/02-carrusel-5.jpg",
+    "piezas/2027-01-16/02-carrusel-6.jpg",
+    "piezas/2027-01-16/02-carrusel-7.jpg",
+    "piezas/2027-01-16/02-carrusel-8.jpg"
+   ],
+   "caption": "Cinco minutos el sábado bastan para empezar el lunes sabiendo dónde estás.\nSuma lo vendido, resta lo gastado, mira lo que te deben, aparta tu sueldo y elige una meta con número. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
+   "pilar": "habitos",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-16",
+   "archivo": "carrusel",
+   "version": 1,
+   "formato": "molde de lista guardable de cinco pasos de cierre semanal",
+   "gancho": "5 minutos de sábado que cambian tu lunes",
+   "primera_linea": "5 minutos de sábado",
+   "estilo": "carrusel: portada noche sin visual + valor claro/blanco + ui marfil + mascota navy",
+   "modela": {
+    "referencia": "@elmedicodetusfinanzas en TikTok, «3 errores que no debes cometer»",
+    "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
+    "que_tomo": "ordenar una lista guardable de pasos concretos con cifras"
+   },
+   "qa_ticket": "d65731d8-f385-4aca-b82d-4dc610058d77"
+  },
+  {
+   "id": "2027-01-16-05-post",
+   "fecha": "2027-01-16T18:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-16/05-post.jpg"
+   ],
+   "caption": "Vender 8.000.000 de pesos no significa ganar 8.000.000 de pesos.\nLa mercancía se lleva la mitad y, con todos los gastos, quedan 1.600.000 pesos: el 20 %.\nMira a dónde se va cada parte. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Margen",
+   "pilar": "ganancia-real",
+   "layout": "reparto",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-16",
+   "archivo": "post",
+   "version": 1,
+   "formato": "reparto de un mes de ventas por tipo de gasto",
+   "gancho": "Un mes de 8.000.000 de pesos: ¿en qué se va?",
+   "primera_linea": "Un mes de 8.000.000",
+   "estilo": "reparto, claro, cuatro partes con porcentajes",
+   "modela": {
+    "referencia": "Reel «LAVADERO BARATO / LAVADERO PRO» en Instagram, dos negocios y su ganancia del día",
+    "url": "https://www.instagram.com/reel/Dgps4BZpiH7",
+    "que_tomo": "repartir lo que entra hasta mostrar la parte que queda"
+   },
+   "qa_ticket": "89070a16-6f67-4a3f-a31f-665d14200596"
+  },
+  {
+   "id": "2027-01-16-03-historia",
+   "fecha": "2027-01-16T19:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-16/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "funcionalidades",
+   "layout": "captura",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-16",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "captura real de cuentas por cobrar con titular",
+   "gancho": "Lo que te deben, sin libreta",
+   "primera_linea": "Lo que te deben, sin",
+   "estilo": "captura, navy, pantalla de cuentas por cobrar",
+   "modela": {
+    "referencia": "@publikalotips en TikTok, tutorial de cobro a clientes con la pantalla",
+    "url": "https://www.tiktok.com/@publikalotips/video/7720063453506850068",
+    "que_tomo": "mostrar la pantalla real que resuelve el cobro sin explicación larga"
+   },
+   "qa_ticket": "fb927b22-cdf0-42ce-a266-58724e160b06"
+  },
+  {
+   "id": "2027-01-17-01-historia",
+   "fecha": "2027-01-17T08:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-17/01-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "habitos",
+   "layout": "pregunta",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-17",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "pregunta abierta de domingo sobre el primer número del lunes",
+   "gancho": "¿Qué número miras primero el lunes?",
+   "primera_linea": "¿Qué número miras primero",
+   "estilo": "pregunta, menta, pregunta abierta con cierre de quiz",
+   "modela": {
+    "referencia": "@nestor.arranz en TikTok, entrevista a cámara con pregunta directa",
+    "url": "https://www.tiktok.com/@nestor.arranz/video/7717398326521400584",
+    "que_tomo": "preguntar al dueño algo concreto y esperar su respuesta"
+   },
+   "qa_ticket": "8cc72890-9d07-455e-994c-e718406e6389"
+  },
+  {
+   "id": "2027-01-17-04-post",
+   "fecha": "2027-01-17T10:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-17/04-post.jpg"
+   ],
+   "caption": "Antes de empezar la semana, calcula cuánto necesitas vender.\nCon 600.000 pesos por pagar y 400.000 pesos que quieres ganar, la meta es 1.000.000 de pesos: 166.667 pesos cada día de seis. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Metas",
+   "pilar": "habitos",
+   "layout": "lista",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-17",
+   "archivo": "post",
+   "version": 1,
+   "formato": "lista de tres pasos para fijar la meta de ventas de la semana",
+   "gancho": "Cuánto vender esta semana, en 3 pasos",
+   "primera_linea": "Cuánto vender esta semana,",
+   "estilo": "lista, blanco, tres pasos con cifra final",
+   "modela": {
+    "referencia": "Reel «¿20 gallinas para un negocio?» en Instagram, reel de cálculo paso a paso",
+    "url": "https://www.instagram.com/reel/DhHM4jwuOnI",
+    "que_tomo": "llegar a una meta con una cuenta corta que se puede repetir"
+   },
+   "qa_ticket": "4f500505-fbd5-4c02-b068-402f6707b963"
+  },
+  {
+   "id": "2027-01-17-02-carrusel",
+   "fecha": "2027-01-17T12:00:00-05:00",
+   "tipo": "carrusel",
+   "imagenes": [
+    "piezas/2027-01-17/02-carrusel-1.jpg",
+    "piezas/2027-01-17/02-carrusel-2.jpg",
+    "piezas/2027-01-17/02-carrusel-3.jpg",
+    "piezas/2027-01-17/02-carrusel-4.jpg",
+    "piezas/2027-01-17/02-carrusel-5.jpg",
+    "piezas/2027-01-17/02-carrusel-6.jpg",
+    "piezas/2027-01-17/02-carrusel-7.jpg",
+    "piezas/2027-01-17/02-carrusel-8.jpg"
+   ],
+   "caption": "Una semana de 2.800.000 pesos en ventas deja 850.000 pesos cuando los gastos suman 1.950.000 pesos.\nY de esa semana, 400.000 pesos aún están por cobrar: la caja de hoy es otra cifra.\nCierra tu semana con la cuenta hecha. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+   "pilar": "ganancia-real",
+   "layout": "carrusel",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-17",
+   "archivo": "carrusel",
+   "version": 1,
+   "formato": "desglose de una semana de ventas hasta la ganancia",
+   "gancho": "Tu semana 2 de 2027 en una cuenta",
+   "primera_linea": "Tu semana 2 de",
+   "estilo": "carrusel: portada verde sin visual + valor navy/claro + ui claro + mascota verde",
+   "modela": {
+    "referencia": "Reel «¿Cuánto tiene que facturar Mostaza para no perder esto?» en Instagram",
+    "url": "https://www.instagram.com/reel/DhdKQwQNkPY",
+    "que_tomo": "ordenar una cuenta del negocio por pasos hasta la cifra final"
+   },
+   "qa_ticket": "be857677-4f6a-4b2d-b5c7-f54f41f80037"
+  },
+  {
+   "id": "2027-01-17-05-post",
+   "fecha": "2027-01-17T18:00:00-05:00",
+   "tipo": "post",
+   "imagenes": [
+    "piezas/2027-01-17/05-post.jpg"
+   ],
+   "caption": "Anotar una venta toma 15 segundos.\nBuscar un recibo perdido cuando cierras toma 15 minutos.\nEl tiempo se pierde cuando no anotas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores",
+   "pilar": "objeciones",
+   "layout": "mito",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-17",
+   "archivo": "post",
+   "version": 1,
+   "formato": "mito contra realidad con tiempos",
+   "gancho": "Si anoto todo pierdo tiempo",
+   "primera_linea": "«Si anoto todo, pierdo",
+   "estilo": "mito, claro, mito y realidad con tiempos",
+   "modela": {
+    "referencia": "Reel «Si de verdad tuvieras hambre de hacerte rico…» en Instagram",
+    "url": "https://www.instagram.com/reel/DhB4wK4xTxS",
+    "que_tomo": "contradecir una excusa común con una frase directa"
+   },
+   "qa_ticket": "1606cbaa-976f-4b6d-8690-0defb46684ec"
+  },
+  {
+   "id": "2027-01-17-03-historia",
+   "fecha": "2027-01-17T19:00:00-05:00",
+   "tipo": "historia",
+   "imagenes": [
+    "piezas/2027-01-17/03-historia.jpg"
+   ],
+   "caption": "",
+   "pilar": "marca",
+   "layout": "mascota",
+   "destinos": [
+    "instagram",
+    "facebook"
+   ],
+   "qa": "pendiente",
+   "carpeta": "2027-01-17",
+   "archivo": "historia",
+   "version": 1,
+   "formato": "cierre de domingo con invitación y tres ideas",
+   "gancho": "Empieza con la cuenta clara",
+   "primera_linea": "Empieza con la cuenta",
+   "estilo": "mascota, noche, titular con tres ideas",
+   "modela": {
+    "referencia": "Anuncio «Tu stock real, sin contar cajas» en la biblioteca de anuncios",
+    "url": "https://www.facebook.com/ads/library/?id=2185435292104119",
+    "que_tomo": "decir lo que ves de golpe con una promesa corta y visible"
+   },
+   "qa_ticket": "45af2034-8281-4bc0-9969-a3b1adf99e28"
   }
  ]
 }

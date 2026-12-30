@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Mito o realidad",
+ "mito": "«Si anoto todo, pierdo tiempo.»",
+ "realidad": "Anotar una venta toma 15 segundos. Buscar un recibo perdido al cierre toma 15 minutos.",
+ "nota": "El tiempo se pierde sin anotar.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

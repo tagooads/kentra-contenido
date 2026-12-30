@@ -1,0 +1,17 @@
+{
+ "layout": "lista",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Domingo",
+ "titulo": "Cuánto vender **esta semana**, en 3 pasos",
+ "items": [
+  "Suma lo que pagas: 600.000 pesos",
+  "Suma lo que quieres ganar: 400.000 pesos",
+  "Divide entre 6 días: 166.667 pesos al día"
+ ],
+ "cierre": "Tu meta del día: 166.667 pesos.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

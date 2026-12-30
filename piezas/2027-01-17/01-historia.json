@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Domingo",
+ "titulo": "¿Qué número miras **primero el lunes?**",
+ "sub": "Ventas, gastos o lo que te queda: el que elijas dice qué tan claro ves tu negocio.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

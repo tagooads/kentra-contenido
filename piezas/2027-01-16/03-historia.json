@@ -1,0 +1,15 @@
+{
+ "layout": "captura",
+ "formato": "historia",
+ "tema": "navy",
+ "kicker": "Cuentas por cobrar",
+ "titulo": "Lo que te deben, **sin libreta**",
+ "sub": "Cada monto con su fecha de vencimiento.",
+ "captura": "movil-cuentas-lista-dic.png",
+ "recorte": "0",
+ "anchoCel": 800,
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": true
+ }
+}

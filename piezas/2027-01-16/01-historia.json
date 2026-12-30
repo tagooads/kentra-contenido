@@ -1,0 +1,13 @@
+{
+ "layout": "frase",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Una cifra",
+ "frase": "Una cifra al día vale más que **un balance al año.**",
+ "porque": "Si anotas cada día, el cierre del mes ya está hecho.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ },
+ "tamFrase": 84
+}

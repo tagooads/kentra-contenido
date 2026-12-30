@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "blanco",
+ "kicker": "Cobros",
+ "titulo": "¿Sabes qué te **deben hoy?**",
+ "sub": "Fiados, abonos y facturas sin cobrar: sin una cifra a la vista, el dinero se queda en la calle.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

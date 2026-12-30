@@ -1,0 +1,153 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verde",
+   "kicker": "Domingo",
+   "titulo": "Tu semana 2 de 2027 **en una cuenta**",
+   "sub": "Un negocio de ejemplo con 2.800.000 pesos de ventas.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que entró",
+   "texto": "Todas las ventas de la semana.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "2.800.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Lo que salió",
+   "texto": "Mercancía, arriendo, envíos y comisiones.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Mercancía",
+      "−1.500.000 pesos",
+      "rojo"
+     ],
+     [
+      "Arriendo y servicios",
+      "−300.000 pesos",
+      "rojo"
+     ],
+     [
+      "Envíos y comisiones",
+      "−150.000 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Lo que quedó",
+   "texto": "Ventas menos gastos: lo que de verdad ganaste.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "2.800.000 pesos"
+     ],
+     [
+      "Gastos",
+      "−1.950.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "850.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Lo que aún no tienes",
+   "texto": "Una parte de lo vendido está por cobrar.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Por cobrar",
+      "400.000 pesos"
+     ],
+     [
+      "En caja hoy",
+      "450.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "Lo que haces con esto",
+   "texto": "Una decisión con número para la semana 3.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Meta de la semana 3",
+      "3.000.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "claro",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu semana, **en una pantalla**",
+   "sub": "Lo que entró, lo que salió y lo que quedó.",
+   "app": {
+    "negocio": "Tienda Semana Dos",
+    "mes": "Una semana",
+    "ingresos": "$2.800.000",
+    "gastos": "$1.950.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$850.000",
+    "barras": [
+     100,
+     70
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Cierra la semana\ncon la cuenta hecha.",
+   "items": [
+    "Lo que entró",
+    "Lo que salió",
+    "Lo que quedó"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

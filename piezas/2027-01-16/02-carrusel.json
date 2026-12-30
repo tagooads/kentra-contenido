@@ -1,0 +1,143 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "noche",
+   "kicker": "Sábado",
+   "titulo": "5 minutos de sábado que **cambian tu lunes**",
+   "sub": "Una semana de 2.450.000 pesos en ventas, paso a paso.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Suma lo que vendiste",
+   "texto": "Todas las ventas de la semana, en una cifra.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas de la semana",
+      "2.450.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 2,
+   "titulo": "Resta lo que gastaste",
+   "texto": "Mercancía, arriendo, envíos y comisiones.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Gastos de la semana",
+      "−1.760.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "690.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Revisa lo que te deben",
+   "texto": "Una venta fiada aún no es plata en tu caja.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Por cobrar",
+      "320.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 4,
+   "titulo": "Aparta tu sueldo",
+   "texto": "Lo primero que sale de lo que quedó es lo tuyo.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Te queda",
+      "690.000 pesos"
+     ],
+     [
+      "Tu sueldo",
+      "−300.000 pesos",
+      "rojo"
+     ],
+     [
+      "Para el negocio",
+      "390.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Escribe una meta para el lunes",
+   "texto": "Una sola, con número.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Cobrar",
+      "320.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu semana, **ya sumada**",
+   "sub": "Ventas, gastos y ganancia sin armar la cuenta a mano.",
+   "app": {
+    "negocio": "Tienda Sábado",
+    "mes": "Una semana",
+    "ingresos": "$2.450.000",
+    "gastos": "$1.760.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$690.000",
+    "barras": [
+     100,
+     72
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "navy",
+   "titulo": "Cierra el sábado\ny empieza el lunes claro.",
+   "items": [
+    "Ventas sumadas",
+    "Gastos a la vista",
+    "Tu ganancia"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

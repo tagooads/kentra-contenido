@@ -1,0 +1,18 @@
+{
+ "layout": "mascota",
+ "formato": "historia",
+ "tema": "noche",
+ "kicker": "Domingo",
+ "titulo": "Empieza con **la cuenta clara.**",
+ "items": [
+  "Lo que entró",
+  "Lo que salió",
+  "Lo que queda"
+ ],
+ "mascota": "telefono",
+ "tam": "media",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": true
+ }
+}

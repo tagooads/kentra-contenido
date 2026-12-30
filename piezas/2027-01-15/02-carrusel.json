@@ -1,0 +1,156 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Mito o realidad",
+   "titulo": "«Mi negocio es **muy chico** para llevar cuentas»",
+   "sub": "Con un mes de 1.040.000 pesos de ventas, cada gasto pesa.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "El mito",
+   "texto": "«Vendo poco, no vale la pena anotar.»",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas del mes",
+      "1.040.000 pesos"
+     ],
+     [
+      "Gastos",
+      "−780.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te queda",
+      "260.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "La realidad: lo pequeño pesa más",
+   "texto": "Seis mil pesos de gastos que olvidas cada día son un golpe grande.",
+   "ejemplo": {
+    "filas": [
+     [
+      "6.000 pesos × 26 días",
+      "156.000 pesos",
+      "rojo"
+     ],
+     [
+      "Parte de lo que te queda",
+      "60 %"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "El tamaño no cambia la cuenta",
+   "texto": "Entró, salió y quedó: los tres números son los mismos en cualquier negocio.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Entró",
+      "1.040.000 pesos"
+     ],
+     [
+      "Salió",
+      "780.000 pesos"
+     ],
+     [
+      "Quedó",
+      "260.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Un error pesa más",
+   "texto": "Un olvido de 100.000 pesos en un mes de 1.040.000 pesos es casi el 10 %.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Olvido de 100.000 pesos",
+      "10 % de tus ventas",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "Empezar toma poco",
+   "texto": "Anotar una venta toma unos segundos y el cierre del mes ya queda hecho.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Una venta",
+      "15 segundos"
+     ],
+     [
+      "Cierre del mes",
+      "Sin sorpresas"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "claro",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu negocio chico, **con cuentas claras**",
+   "sub": "Entró, salió y te quedó, en una sola pantalla.",
+   "app": {
+    "negocio": "Tienda Esquina Chica",
+    "mes": "Un mes",
+    "ingresos": "$1.040.000",
+    "gastos": "$780.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$260.000",
+    "barras": [
+     100,
+     75
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Chico o grande,\ntus cuentas cuentan.",
+   "items": [
+    "Cada venta anotada",
+    "Cada gasto visible",
+    "Tu ganancia clara"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

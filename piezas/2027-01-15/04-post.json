@@ -1,0 +1,31 @@
+{
+ "layout": "pizarra",
+ "formato": "post",
+ "tema": "verde",
+ "kicker": "Viernes",
+ "titulo": "4 cuentas **antes de cerrar** la semana",
+ "lineas": [
+  [
+   "Ventas",
+   "3.150.000 pesos"
+  ],
+  [
+   "Gastos",
+   "−2.300.000 pesos"
+  ],
+  [
+   "Te deben",
+   "450.000 pesos",
+   "res"
+  ],
+  [
+   "Debes pagar",
+   "−600.000 pesos"
+  ]
+ ],
+ "nota": "Con estas cuatro sabes\nsi la caja aguanta el lunes.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

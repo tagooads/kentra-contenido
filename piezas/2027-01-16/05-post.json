@@ -1,0 +1,35 @@
+{
+ "layout": "reparto",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Mes de ejemplo",
+ "titulo": "Un mes de 8.000.000 de pesos: **¿en qué se va?**",
+ "total": "8.000.000 pesos",
+ "partes": [
+  [
+   "Te queda",
+   "1.600.000 pesos",
+   20
+  ],
+  [
+   "Mercancía",
+   "4.000.000 pesos",
+   50
+  ],
+  [
+   "Arriendo",
+   "1.200.000 pesos",
+   15
+  ],
+  [
+   "Envíos y otros",
+   "1.200.000 pesos",
+   15
+  ]
+ ],
+ "cierre": "De 8.000.000 de pesos, 1.600.000 son tuyos.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

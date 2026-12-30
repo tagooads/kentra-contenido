@@ -1,0 +1,27 @@
+{
+ "layout": "versus",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Comparativa",
+ "titulo": "Hoja de cálculo o **Kentra**",
+ "izq": {
+  "titulo": "Hoja de cálculo",
+  "items": [
+   "Fórmulas que fallan",
+   "Una hoja por mes",
+   "Ganancia al final"
+  ]
+ },
+ "der": {
+  "titulo": "Kentra",
+  "items": [
+   "Todo se suma solo",
+   "Un solo lugar",
+   "Ganancia a la vista"
+  ]
+ },
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

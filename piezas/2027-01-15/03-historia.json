@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "marfil",
+ "kicker": "Encuesta",
+ "titulo": "¿Cuándo haces **tus cuentas?**",
+ "opciones": [
+  "Cada día",
+  "Una vez por semana",
+  "Cuando me acuerdo"
+ ],
+ "nota": "Sea cuando sea, anotar a tiempo evita adivinar.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

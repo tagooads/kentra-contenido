@@ -1,0 +1,11 @@
+{
+ "layout": "tweet",
+ "formato": "post",
+ "tema": "claro",
+ "texto": "Dueño de negocio: **«mañana lo anoto».**",
+ "pie": "Mañana son 14 ventas y 9 gastos que ya no recuerdas.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}
