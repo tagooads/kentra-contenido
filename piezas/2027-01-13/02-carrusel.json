@@ -1,0 +1,147 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "marfil",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "marfil",
+   "kicker": "Margen",
+   "titulo": "5 gastos pequeños que **se comen tu margen**",
+   "sub": "Una venta de 20.000 pesos, sin rodeos.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "El empaque",
+   "texto": "Bolsa, caja y cinta: casi nadie lo anota.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Venta",
+      "20.000 pesos"
+     ],
+     [
+      "Costo del producto",
+      "−11.000 pesos",
+      "rojo"
+     ],
+     [
+      "Empaque",
+      "−900 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "La comisión de pago",
+   "texto": "Cada pago con tarjeta o enlace cobra un porcentaje.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Comisión del 3,5 %",
+      "−700 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "El mensaje que atrae la venta",
+   "texto": "La publicidad también se reparte entre las ventas.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Publicidad por venta",
+      "−1.200 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Las devoluciones",
+   "texto": "Una de cada diez vuelve: su costo se reparte.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Devoluciones por venta",
+      "−600 pesos",
+      "rojo"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "El transporte del surtido",
+   "texto": "Llevar la mercancía al local también cuesta.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Transporte por venta",
+      "−800 pesos",
+      "rojo"
+     ],
+     [
+      "Margen que te queda",
+      "4.800 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "claro",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Cada gasto pequeño, **a la vista**",
+   "sub": "100 ventas: lo que entró, lo que salió y lo que quedó.",
+   "app": {
+    "negocio": "Tienda Esquina Nova",
+    "mes": "100 ventas",
+    "ingresos": "$2.000.000",
+    "gastos": "$1.520.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$480.000",
+    "barras": [
+     100,
+     76
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Que ningún gasto\npequeño se te pase.",
+   "items": [
+    "Cada gasto anotado",
+    "Tu margen real",
+    "Tu ganancia"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

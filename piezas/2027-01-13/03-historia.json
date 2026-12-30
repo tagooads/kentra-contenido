@@ -1,0 +1,12 @@
+{
+ "layout": "pregunta",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Restaurantes",
+ "titulo": "¿Cuánto deja **un almuerzo de 18.000 pesos?**",
+ "sub": "Producto, gas, ayudante y empaque: súmalos y mira lo que queda.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

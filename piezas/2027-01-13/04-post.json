@@ -1,0 +1,34 @@
+{
+ "layout": "recibo",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Una venta",
+ "titulo": "Una camiseta de 45.000 pesos, **en un recibo**",
+ "negocio": "Venta",
+ "items": [
+  [
+   "Precio",
+   "45.000 pesos"
+  ],
+  [
+   "Prenda",
+   "−22.000 pesos"
+  ],
+  [
+   "Empaque y pago",
+   "−3.100 pesos"
+  ],
+  [
+   "Envío",
+   "−6.000 pesos"
+  ]
+ ],
+ "total": [
+  "Te queda",
+  "13.900 pesos"
+ ],
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "verde",
+   "kicker": "Precios",
+   "titulo": "Cómo poner precio **sin adivinar**",
+   "sub": "Cuatro pasos con un producto de 10.000 pesos de costo.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Suma lo que te cuesta",
+   "texto": "Producto, empaque y envío en una sola cifra.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Producto",
+      "8.000 pesos"
+     ],
+     [
+      "Empaque",
+      "700 pesos"
+     ],
+     [
+      "Envío",
+      "1.300 pesos"
+     ],
+     [
+      "Costo total",
+      "10.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 2,
+   "titulo": "Decide lo que debe quedarte",
+   "texto": "Un porcentaje del precio final, no del costo.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Quieres que te quede",
+      "30 % del precio"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Divide, no sumes",
+   "texto": "Costo entre 0,70: 10.000 ÷ 0,70.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Precio",
+      "14.300 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 4,
+   "titulo": "La trampa de sumar 30 %",
+   "texto": "Si le sumas 30 % al costo, el precio es 13.000 pesos y te quedan 3.000 pesos: solo el 23 % de lo que cobras.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Precio sumando 30 %",
+      "13.000 pesos"
+     ],
+     [
+      "Te queda",
+      "23 %"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Pruébalo con un descuento",
+   "texto": "Con 10 % de descuento sobre 14.300 pesos.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Cobras",
+      "12.870 pesos"
+     ],
+     [
+      "Te queda",
+      "2.870 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu precio, **con su ganancia**",
+   "sub": "100 ventas a 14.300 pesos: lo que entró y lo que quedó.",
+   "app": {
+    "negocio": "Tienda Pasos",
+    "mes": "100 ventas",
+    "ingresos": "$1.430.000",
+    "gastos": "$1.000.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$430.000",
+    "barras": [
+     100,
+     70
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "navy",
+   "titulo": "Pon precio\ncon la cuenta hecha.",
+   "items": [
+    "Costo total",
+    "Tu porcentaje",
+    "Tu ganancia"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

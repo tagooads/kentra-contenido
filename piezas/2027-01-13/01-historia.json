@@ -1,0 +1,13 @@
+{
+ "layout": "mito",
+ "formato": "historia",
+ "tema": "menta",
+ "kicker": "Mito o realidad",
+ "mito": "«Para llevar mis cuentas necesito saber de finanzas.»",
+ "realidad": "Con tres números ya las llevas: lo que entró, lo que salió y lo que te quedó. Eso lo sabes hoy.",
+ "nota": "Empezar es más simple que aprender.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": true
+ }
+}

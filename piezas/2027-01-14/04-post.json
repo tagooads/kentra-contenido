@@ -1,0 +1,27 @@
+{
+ "layout": "antes",
+ "formato": "post",
+ "tema": "blanco",
+ "kicker": "Cierre del día",
+ "titulo": "Cierre del día: **40 minutos / 4 minutos**",
+ "antes": {
+  "titulo": "Con libreta",
+  "items": [
+   "Sumas ventas a mano",
+   "Buscas el recibo perdido",
+   "Dudas del total"
+  ]
+ },
+ "despues": {
+  "titulo": "Con Kentra",
+  "items": [
+   "Todo anotado en el día",
+   "El total, a la vista",
+   "Cierras y te vas"
+  ]
+ },
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

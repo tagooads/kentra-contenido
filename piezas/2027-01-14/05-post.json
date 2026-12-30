@@ -1,0 +1,29 @@
+{
+ "layout": "dato",
+ "formato": "post",
+ "tema": "navy",
+ "kicker": "Descuentos",
+ "titulo": "100.000 pesos con descuento: **¿cuánto queda?**",
+ "filas": [
+  {
+   "label": "Vendes",
+   "valor": "100.000 pesos",
+   "color": "gris"
+  },
+  {
+   "label": "Costos",
+   "valor": "−70.000 pesos",
+   "color": "rojo"
+  },
+  {
+   "label": "Rebaja",
+   "valor": "−15.000 pesos",
+   "color": "rojo"
+  }
+ ],
+ "cierre": "Quedan **15.000 pesos**: la mitad.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

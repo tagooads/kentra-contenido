@@ -1,0 +1,182 @@
+[
+ {
+  "fecha": "2027-01-13",
+  "archivo": "01-historia",
+  "pilar": "objeciones",
+  "formato": "mito en una línea contra una idea común",
+  "gancho": "Para llevar cuentas necesito saber de finanzas",
+  "primera_linea": "«Para llevar mis cuentas",
+  "estilo": "mito, menta, mito y realidad con cierre",
+  "modela": {
+   "referencia": "@mister_krax en TikTok, hablarle al dueño con su duda en el primer segundo",
+   "url": "https://www.tiktok.com/@mister_krax/video/7721250841377656072",
+   "que_tomo": "abrir con la duda exacta del dueño y contestarla sin tecnicismos"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "mito",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-13",
+  "archivo": "04-post",
+  "pilar": "ganancia-real",
+  "formato": "recibo de una venta con resta hasta la cifra final",
+  "gancho": "Una camiseta de 45.000 pesos, en un recibo",
+  "primera_linea": "Una camiseta de 45.000 pesos",
+  "estilo": "recibo, marfil, cinco filas y total",
+  "modela": {
+   "referencia": "@nolosabias2 en Instagram, el caso del flete que resta gastos uno a uno",
+   "url": "https://www.instagram.com/reel/DhRCyJuzu0t",
+   "que_tomo": "restar cada gasto hasta mostrar lo que de verdad queda"
+  },
+  "caption": "Una camiseta de 45.000 pesos no te deja 45.000 pesos.\nDescuenta la prenda, el empaque, la comisión de pago y el envío: te quedan 13.900 pesos, un 31 %.\nMira cada venta así. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Margen",
+  "tipo": "post",
+  "layout": "recibo",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-13",
+  "archivo": "02-carrusel",
+  "pilar": "educacion",
+  "formato": "cinco gastos pequeños que reducen el margen de una venta",
+  "gancho": "5 gastos pequeños que se comen tu margen",
+  "primera_linea": "5 gastos pequeños que",
+  "estilo": "carrusel: portada marfil sin visual + valor navy/claro + ui claro + mascota verde",
+  "modela": {
+   "referencia": "@mundoinexplika en Instagram, cuenta apilada con la cifra visible desde el segundo 0",
+   "url": "https://www.instagram.com/reel/DhRTMMPhSJN",
+   "que_tomo": "apilar cada costo pequeño hasta la cifra que queda"
+  },
+  "caption": "Una venta de 20.000 pesos con un producto de 11.000 pesos parece dejar 9.000 pesos.\nPero el empaque, la comisión de pago, la publicidad, las devoluciones y el transporte suman 4.200 pesos: el margen real es 4.800 pesos.\nAnota cada gasto pequeño. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Margen",
+  "tipo": "carrusel",
+  "layout": "carrusel",
+  "n_slides": 8
+ },
+ {
+  "fecha": "2027-01-13",
+  "archivo": "05-post",
+  "pilar": "marca",
+  "formato": "meme de dos paneles: el plan de enero contra los recibos sin anotar",
+  "gancho": "Lo que planeé en enero, lo que anoté",
+  "primera_linea": "Yo, el 2 de enero,",
+  "estilo": "meme2, navy, dos paneles billetera y bolsa",
+  "modela": {
+   "referencia": "Anuncio de test de inventario de Bind México, entrada con humor de caos contra orden",
+   "url": "https://www.facebook.com/ads/library/?id=1207096221767281",
+   "que_tomo": "contrastar el plan ordenado con el caos real en dos escenas"
+  },
+  "caption": "El 2 de enero todos anotamos todo. En la tercera semana, la bolsa de recibos ya manda.\nUna cifra al día basta para no perder el hilo. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores",
+  "tipo": "post",
+  "layout": "meme2",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-13",
+  "archivo": "03-historia",
+  "pilar": "verticales",
+  "formato": "pregunta de oficio con un producto cotidiano",
+  "gancho": "¿Cuánto deja un almuerzo de 18.000 pesos?",
+  "primera_linea": "¿Cuánto deja un almuerzo",
+  "estilo": "pregunta, verde, pregunta de oficio con cuatro costos",
+  "modela": {
+   "referencia": "@juradonegocios en TikTok, tema de cuánto cobrar y cuánto te queda",
+   "url": "https://www.tiktok.com/@juradonegocios/video/7721525678201425165",
+   "que_tomo": "poner el precio de un producto de barrio frente a lo que de verdad deja"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "pregunta",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-14",
+  "archivo": "01-historia",
+  "pilar": "funcionalidades",
+  "formato": "pantalla real de Resultados como prueba",
+  "gancho": "Tu mes en una pantalla",
+  "primera_linea": "Tu mes en una",
+  "estilo": "captura, claro, pantalla de Resultados con titular",
+  "modela": {
+   "referencia": "Anuncio de asistente que interpreta números, panel que resume el mes",
+   "url": "https://www.facebook.com/ads/library/?id=4536972789848009",
+   "que_tomo": "mostrar una pantalla que resume el mes sin explicación larga"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "captura",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-14",
+  "archivo": "04-post",
+  "pilar": "ganancia-real",
+  "formato": "comparativa de tiempo en el cierre del día",
+  "gancho": "Cierre del día: 40 minutos / 4 minutos",
+  "primera_linea": "Cierre del día: 40",
+  "estilo": "antes, blanco, dos columnas con tres puntos",
+  "modela": {
+   "referencia": "@mundoinexplika en Instagram, contraste de dos escalas con tiempos visibles",
+   "url": "https://www.instagram.com/reel/DhRTMMPhSJN",
+   "que_tomo": "contrastar dos tiempos con la misma tarea"
+  },
+  "caption": "Cerrar el día con libreta puede tomar 40 minutos. Con las ventas anotadas en el día, el cierre toma 4 minutos.\nMira lo que queda y sigue con tu noche. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores",
+  "tipo": "post",
+  "layout": "antes",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-14",
+  "archivo": "02-carrusel",
+  "pilar": "educacion",
+  "formato": "pasos para poner precio con un porcentaje de ganancia sobre el precio",
+  "gancho": "Cómo poner precio sin adivinar",
+  "primera_linea": "Cómo poner precio sin",
+  "estilo": "carrusel: portada verde sin visual + valor claro/blanco + ui marfil + mascota navy",
+  "modela": {
+   "referencia": "@capazeroo en TikTok, tabla de precios que hace trampa",
+   "url": "https://www.tiktok.com/@capazeroo/video/7721525839736737031",
+   "que_tomo": "mostrar la trampa de sumar un porcentaje al costo con una tabla"
+  },
+  "caption": "Un producto de 10.000 pesos de costo no se cobra a 13.000 pesos si quieres que te quede el 30 %.\nSi divides el costo entre 0,70 el precio es 14.300 pesos y la ganancia sí queda en 30 %.\nHaz la cuenta con tus productos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+  "tipo": "carrusel",
+  "layout": "carrusel",
+  "n_slides": 8
+ },
+ {
+  "fecha": "2027-01-14",
+  "archivo": "05-post",
+  "pilar": "educacion",
+  "formato": "dato grande con cifra al cierre sobre el efecto de un descuento",
+  "gancho": "100.000 pesos con descuento: ¿cuánto queda?",
+  "primera_linea": "100.000 pesos con descuento:",
+  "estilo": "dato, navy, tres filas y cifra final",
+  "modela": {
+   "referencia": "@juradonegocios en TikTok, prohibición sobre el precio con tensión social",
+   "url": "https://www.tiktok.com/@juradonegocios/video/7721525678201425165",
+   "que_tomo": "mostrar el costo escondido de ceder en el precio"
+  },
+  "caption": "Un descuento de 15 % parece pequeño, pero si tus costos son 70.000 pesos de cada 100.000 pesos, pasas de ganar 30.000 pesos a ganar 15.000 pesos.\nAntes de dar un descuento, haz la cuenta. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+  "tipo": "post",
+  "layout": "dato",
+  "n_slides": 1
+ },
+ {
+  "fecha": "2027-01-14",
+  "archivo": "03-historia",
+  "pilar": "verticales",
+  "formato": "reto de oficio con cifras de un servicio cotidiano",
+  "gancho": "¿Cuánto deja un tinte de 90.000 pesos?",
+  "primera_linea": "Un tinte de 90.000 pesos",
+  "estilo": "reto, menta, tres opciones con respuesta",
+  "modela": {
+   "referencia": "@mister_krax en TikTok, pregunta directa al dueño del oficio",
+   "url": "https://www.tiktok.com/@mister_krax/video/7721250841377656072",
+   "que_tomo": "preguntar a un dueño de oficio con una cuenta que puede resolver"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "reto",
+  "n_slides": 1
+ }
+]
