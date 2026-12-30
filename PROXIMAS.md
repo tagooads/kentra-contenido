@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 34 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 33 piezas agendadas.
 
 
 ## Miércoles 30/12
-
-**18:00 — Post** · educacion · `2026-12-30-05-post`
-
-<img src="piezas/2026-12-30/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Hay una línea debajo de la cual pierdes.
-Con $3.000.000 de gastos fijos y $400 que te quedan por cada $1.000 vendidos, necesitas vender $7.500.000 al mes, unos $250.000 diarios, solo para quedar en cero.
-Conoce tu línea y vigílala cada semana. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #PuntoDeEquilibrio
-
-</details>
 
 **19:00 — Historia** · funcionalidades · `2026-12-30-03-historia`
 
@@ -336,9 +323,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- miércoles 30/12 · 18:00 · Post `2026-12-30-05-post` · IG ✓ · FB ✓
 - miércoles 30/12 · 12:00 · Carrusel `2026-12-30-02-carrusel` · IG ✓ · FB ✓
 - miércoles 30/12 · 10:00 · Post `2026-12-30-04-post` · IG ✓ · FB ✓
 - miércoles 30/12 · 08:00 · Historia `2026-12-30-01-historia` · IG ✓ · FB ✓
 - martes 29/12 · 19:00 · Historia `2026-12-29-03-historia` · IG ✓ · FB ✓
 - martes 29/12 · 18:00 · Post `2026-12-29-05-post` · IG ✓ · FB ✓
-- martes 29/12 · 12:00 · Carrusel `2026-12-29-02-carrusel` · IG ✓ · FB ✓
