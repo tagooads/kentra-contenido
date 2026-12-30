@@ -1,0 +1,12 @@
+{
+ "layout": "cita",
+ "formato": "post",
+ "tema": "verde",
+ "titulo": "Si diciembre fue duro, **enero no se gana adivinando.**",
+ "sub": "Anota esta semana lo que entra y lo que sale. En siete días ya sabes dónde estás.",
+ "mascota": "none",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

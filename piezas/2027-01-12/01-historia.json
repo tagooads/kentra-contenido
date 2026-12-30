@@ -1,0 +1,36 @@
+{
+ "layout": "split",
+ "formato": "historia",
+ "tema": "verde",
+ "kicker": "Ventas",
+ "arriba": {
+  "kicker": "Lo que dice la cabeza",
+  "texto": "«Vendí 10.000.000 de pesos este mes.»",
+  "tam": 62,
+  "play": false
+ },
+ "abajo": {
+  "kicker": "Lo que dice la cuenta",
+  "filas": [
+   [
+    "Entraron",
+    "10.000.000 pesos"
+   ],
+   [
+    "Salieron",
+    "−9.200.000 pesos",
+    "rojo"
+   ],
+   [
+    "Quedaron",
+    "800.000 pesos",
+    "res"
+   ]
+  ]
+ },
+ "nota": "Vender mucho no es lo mismo que ganar mucho.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

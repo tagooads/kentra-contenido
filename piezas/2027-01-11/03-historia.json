@@ -1,0 +1,17 @@
+{
+ "layout": "encuesta",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Encuesta",
+ "titulo": "¿Cuánto le **subiste al precio** en enero?",
+ "opciones": [
+  "Nada todavía",
+  "Entre 1 % y 5 %",
+  "Más de 5 %"
+ ],
+ "nota": "Antes de decidir, haz la cuenta de cuánto te queda.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

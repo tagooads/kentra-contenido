@@ -1,0 +1,155 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "claro",
+   "kicker": "Inversión",
+   "titulo": "Compraste 600.000 pesos de mercancía. **¿Cuándo la recuperas?**",
+   "sub": "Una cuenta en 5 pasos.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 1,
+   "titulo": "Lo que pagaste",
+   "texto": "100 unidades compradas antes de vender la primera.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Mercancía",
+      "600.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 2,
+   "titulo": "Lo que deja cada unidad",
+   "texto": "Precio de venta menos lo que te costó.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Vendes a",
+      "10.000 pesos"
+     ],
+     [
+      "Te costó",
+      "−6.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te deja",
+      "4.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 3,
+   "titulo": "Cuándo recuperas lo pagado",
+   "texto": "Cuando las ventas igualan la inversión: 600.000 ÷ 10.000.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Unidades vendidas",
+      "60"
+     ],
+     [
+      "Ventas",
+      "600.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 4,
+   "titulo": "Cuántos días toma",
+   "texto": "Divide las unidades entre lo que vendes al día.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Vendes al día",
+      "5 unidades"
+     ],
+     [
+      "Días para recuperar",
+      "12 días"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "navy",
+   "num": 5,
+   "titulo": "Lo que queda al vender todo",
+   "texto": "Desde la unidad 61, lo que entra es ganancia.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas",
+      "1.000.000 pesos"
+     ],
+     [
+      "Inversión",
+      "−600.000 pesos",
+      "rojo"
+     ],
+     [
+      "Ganancia",
+      "400.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu inversión, **ya calculada**",
+   "sub": "Ventas, costo y lo que quedó en una pantalla.",
+   "app": {
+    "negocio": "Tienda Nube Verde",
+    "mes": "Lote",
+    "ingresos": "$1.000.000",
+    "gastos": "$600.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$400.000",
+    "barras": [
+     100,
+     60
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "verde",
+   "titulo": "Sabe cuándo\nrecuperas lo que invertiste.",
+   "items": [
+    "Ventas de cada lote",
+    "Costo anotado",
+    "Tu ganancia"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

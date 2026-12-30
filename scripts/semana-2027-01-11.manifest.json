@@ -1,0 +1,182 @@
+[
+ {
+  "fecha": "2027-01-11",
+  "archivo": "01-historia",
+  "pilar": "funcionalidades",
+  "formato": "conversación con el asistente sobre la semana",
+  "gancho": "Pregúntale a tu semana",
+  "primera_linea": "Pregúntale a tu semana",
+  "estilo": "chat, claro, conversación con KentrAI sobre ventas y lo que queda",
+  "modela": {
+   "referencia": "Anuncio de asistente que interpreta tus números",
+   "url": "https://www.facebook.com/ads/library/?id=4536972789848009",
+   "que_tomo": "un asistente que responde con la cifra exacta en pocas líneas"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "chat",
+  "n_slides": 0
+ },
+ {
+  "fecha": "2027-01-11",
+  "archivo": "04-post",
+  "pilar": "ganancia-real",
+  "formato": "resta de costos uno a uno hasta la cifra final",
+  "gancho": "Un domicilio de 12.000 pesos: ¿cuánto te queda?",
+  "primera_linea": "Un domicilio de 12.000 pesos",
+  "estilo": "dato, claro, tres filas y cifra final",
+  "modela": {
+   "referencia": "@nolosabias2 en Instagram, el caso del flete que resta gastos uno a uno",
+   "url": "https://www.instagram.com/reel/DhRCyJuzu0t",
+   "que_tomo": "restar cada gasto en pantalla hasta llegar a lo que de verdad queda"
+  },
+  "caption": "Un domicilio de 12.000 pesos no deja 12.000 pesos.\nCobras 12.000 pesos, el producto cuesta 5.200 pesos y el envío con el empaque 3.700 pesos: te quedan 3.100 pesos, un 26 %.\nCalcula lo que deja cada venta. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Margen",
+  "tipo": "post",
+  "layout": "dato",
+  "n_slides": 0
+ },
+ {
+  "fecha": "2027-01-11",
+  "archivo": "02-carrusel",
+  "pilar": "educacion",
+  "formato": "cuenta de recuperación de una inversión en 5 pasos",
+  "gancho": "Compraste 600.000 pesos de mercancía. ¿Cuándo la recuperas?",
+  "primera_linea": "Compraste 600.000 pesos de mercancía.",
+  "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + ui marfil + mascota verde",
+  "modela": {
+   "referencia": "@mundoinexplika en Instagram, explainer con la cifra de inversión en el segundo 0",
+   "url": "https://www.instagram.com/reel/DhRTMMPhSJN",
+   "que_tomo": "abrir con la cifra de inversión y contar en cuánto se recupera"
+  },
+  "caption": "Compraste 600.000 pesos de mercancía. ¿Cuándo la recuperas?\nSi cada unidad deja 4.000 pesos y vendes a 10.000 pesos, recuperas la inversión al vender 60 unidades. A 5 por día, en 12 días.\nHaz la cuenta de tu próximo lote. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Inversion",
+  "tipo": "carrusel",
+  "layout": "carrusel",
+  "n_slides": 8
+ },
+ {
+  "fecha": "2027-01-11",
+  "archivo": "05-post",
+  "pilar": "objeciones",
+  "formato": "frase fuerte sobre el precio amigo con la cuenta",
+  "gancho": "El precio amigo se paga de tu bolsillo",
+  "primera_linea": "El precio amigo se paga",
+  "estilo": "tweet, noche, frase y cuenta en una línea",
+  "modela": {
+   "referencia": "@juradonegocios en TikTok, «Nunca permitas el precio amigo»",
+   "url": "https://www.tiktok.com/@juradonegocios/video/7721525678201425165",
+   "que_tomo": "una prohibición corta sobre precio con la cuenta que la respalda"
+  },
+  "caption": "El precio amigo se paga de tu bolsillo.\nSi un producto te cuesta 17.000 pesos y lo vendes a 20.000 pesos con 15 % de descuento, cobras 17.000 pesos: ganas 0 pesos.\nSabe cuánto te queda antes de dar un descuento. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Precios",
+  "tipo": "post",
+  "layout": "tweet",
+  "n_slides": 0
+ },
+ {
+  "fecha": "2027-01-11",
+  "archivo": "03-historia",
+  "pilar": "educacion",
+  "formato": "encuesta abierta sobre subir precios en enero",
+  "gancho": "¿Cuánto le subiste al precio en enero?",
+  "primera_linea": "¿Cuánto le subiste al precio",
+  "estilo": "encuesta, claro, tres opciones",
+  "modela": {
+   "referencia": "@mister_krax en TikTok, pregunta abierta a la audiencia sobre sus ventas",
+   "url": "https://www.tiktok.com/@mister_krax/video/7721250841377656072",
+   "que_tomo": "una pregunta directa al dueño cuyas respuestas hacen el contenido"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "encuesta",
+  "n_slides": 0
+ },
+ {
+  "fecha": "2027-01-12",
+  "archivo": "01-historia",
+  "pilar": "ganancia-real",
+  "formato": "pantalla dividida: lo que dice la cabeza contra la cuenta",
+  "gancho": "Vendí 10.000.000 de pesos este mes",
+  "primera_linea": "«Vendí 10.000.000 de pesos",
+  "estilo": "split, verde, frase arriba y cuenta abajo",
+  "modela": {
+   "referencia": "@suenaencocoteo en TikTok, ingreso contra lo que queda",
+   "url": "https://www.tiktok.com/@suenaencocoteo/video/7721848951439215894",
+   "que_tomo": "pantalla dividida entre lo que se factura y lo que queda"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "split",
+  "n_slides": 0
+ },
+ {
+  "fecha": "2027-01-12",
+  "archivo": "04-post",
+  "pilar": "educacion",
+  "formato": "lista de cuentas para rehacer cuando cambia una norma",
+  "gancho": "Cambió una regla. ¿Qué cuentas rehaces?",
+  "primera_linea": "Cambió una regla.",
+  "estilo": "lista, marfil, tres cuentas y cierre",
+  "modela": {
+   "referencia": "@mal_menor en TikTok, la noticia explicada como «qué cambia para ti»",
+   "url": "https://www.tiktok.com/@mal_menor/video/7720657967921564935",
+   "que_tomo": "traducir una noticia de la semana a lo que significa para la caja del dueño"
+  },
+  "caption": "Cuando cambia una regla, la cuenta de tu negocio se mueve.\nVuelve a mirar tres cosas: el margen de cada producto, el precio mínimo al que puedes vender y lo que apartas cada mes.\nHazlo con tus cifras al día. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Pymes",
+  "tipo": "post",
+  "layout": "lista",
+  "n_slides": 0
+ },
+ {
+  "fecha": "2027-01-12",
+  "archivo": "02-carrusel",
+  "pilar": "ganancia-real",
+  "formato": "cuenta paso a paso de cuántas ventas necesitas para una meta",
+  "gancho": "¿Cuántas ventas necesitas para ganar 3.000.000 de pesos?",
+  "primera_linea": "¿Cuántas ventas necesitas para ganar",
+  "estilo": "carrusel: portada noche sin visual + valor claro/blanco + ui marfil + mascota navy",
+  "modela": {
+   "referencia": "@avicola.los.maitenes en Instagram, pregunta retórica y cuenta simple de un negocio",
+   "url": "https://www.instagram.com/reel/DhHM4jwuOnI",
+   "que_tomo": "abrir con una pregunta de negocio y resolverla con una cuenta de ingresos menos costos"
+  },
+  "caption": "¿Cuántas ventas necesitas para ganar 3.000.000 de pesos?\nSi cada venta de 25.000 pesos te deja 11.000 pesos y pagas 1.800.000 pesos de fijos, necesitas 437 ventas al mes: unas 15 por día.\nHaz la cuenta con tu precio. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Metas",
+  "tipo": "carrusel",
+  "layout": "carrusel",
+  "n_slides": 8
+ },
+ {
+  "fecha": "2027-01-12",
+  "archivo": "05-post",
+  "pilar": "marca",
+  "formato": "frase de empatía con el dueño después de diciembre",
+  "gancho": "Si diciembre fue duro, enero no se gana adivinando",
+  "primera_linea": "Si diciembre fue duro,",
+  "estilo": "cita, verde, frase y un paso concreto",
+  "modela": {
+   "referencia": "@orlandosinpermiso en Instagram, empatía con el dueño en diciembre",
+   "url": "https://www.instagram.com/reel/DhO4REKxRKB",
+   "que_tomo": "validar el cansancio del dueño en el primer segundo, sin vender"
+  },
+  "caption": "Si diciembre fue duro, enero no se gana adivinando.\nAnota esta semana lo que entra y lo que sale. En siete días ya sabes dónde estás parado.\nEmpieza hoy con tus cuentas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Enero",
+  "tipo": "post",
+  "layout": "cita",
+  "n_slides": 0
+ },
+ {
+  "fecha": "2027-01-12",
+  "archivo": "03-historia",
+  "pilar": "educacion",
+  "formato": "lista de 3 preguntas antes de subir un precio",
+  "gancho": "3 preguntas antes de subir un precio",
+  "primera_linea": "3 preguntas antes de subir",
+  "estilo": "lista, claro, tres preguntas con cierre",
+  "modela": {
+   "referencia": "@capazeroo en TikTok, tabla de precios que hace trampa",
+   "url": "https://www.tiktok.com/@capazeroo/video/7721525839736737031",
+   "que_tomo": "pocos puntos guardables sobre precios en el primer segundo"
+  },
+  "caption": "",
+  "tipo": "historia",
+  "layout": "lista",
+  "n_slides": 0
+ }
+]

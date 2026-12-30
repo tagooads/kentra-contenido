@@ -1,0 +1,35 @@
+{
+ "layout": "chat",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "KentrAI",
+ "titulo": "Pregúntale a **tu semana**",
+ "nombre": "KentrAI",
+ "chat": [
+  [
+   "yo",
+   "¿Cuánto vendí la semana pasada?",
+   "08:01"
+  ],
+  [
+   "cliente",
+   "Vendiste 4.200.000 pesos.",
+   "08:01"
+  ],
+  [
+   "yo",
+   "¿Y cuánto me quedó?",
+   "08:02"
+  ],
+  [
+   "cliente",
+   "Te quedaron 1.150.000 pesos: el 27 %.",
+   "08:02"
+  ]
+ ],
+ "cierre": "Respuestas con tus propios números.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": true
+ }
+}

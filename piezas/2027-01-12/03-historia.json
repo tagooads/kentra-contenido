@@ -1,0 +1,17 @@
+{
+ "layout": "lista",
+ "formato": "historia",
+ "tema": "claro",
+ "kicker": "Precios",
+ "titulo": "3 preguntas **antes de subir un precio**",
+ "items": [
+  "¿Cuánto me cuesta cada unidad?",
+  "¿Cuánto me queda hoy?",
+  "¿Cuánto me quedaría con 5 % más?"
+ ],
+ "cierre": "Con las tres respuestas decides sin miedo.",
+ "cta": {
+  "texto": "kentra.pro/quiz",
+  "boton": true
+ }
+}

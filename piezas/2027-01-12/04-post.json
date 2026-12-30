@@ -1,0 +1,17 @@
+{
+ "layout": "lista",
+ "formato": "post",
+ "tema": "marfil",
+ "kicker": "Cuando algo cambia",
+ "titulo": "Cambió una regla. **¿Qué cuentas rehaces?**",
+ "items": [
+  "El margen de cada producto",
+  "El precio mínimo al que vendes",
+  "Lo que apartas cada mes"
+ ],
+ "cierre": "Cuando algo cambia, vuelve a mirar tu cuenta.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

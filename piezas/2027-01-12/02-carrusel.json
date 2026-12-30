@@ -1,0 +1,146 @@
+{
+ "layout": "carrusel",
+ "formato": "post",
+ "tema": "claro",
+ "slides": [
+  {
+   "layout": "portada",
+   "tema": "noche",
+   "kicker": "Meta del mes",
+   "titulo": "¿Cuántas ventas necesitas **para ganar 3.000.000 de pesos?**",
+   "sub": "Cuatro cuentas y una cifra por día.",
+   "visual": "none",
+   "sinPildora": true
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 1,
+   "titulo": "Lo que deja cada venta",
+   "texto": "Precio de venta menos lo que cuesta producirla.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Vendes a",
+      "25.000 pesos"
+     ],
+     [
+      "Te cuesta",
+      "−14.000 pesos",
+      "rojo"
+     ],
+     [
+      "Te deja",
+      "11.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 2,
+   "titulo": "Tus gastos fijos",
+   "texto": "Lo que pagas aunque no vendas: arriendo y servicios.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Gastos fijos",
+      "1.800.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 3,
+   "titulo": "Suma tu meta",
+   "texto": "Lo que debes cubrir es gastos fijos más lo que quieres ganar.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Gastos fijos",
+      "1.800.000 pesos"
+     ],
+     [
+      "Meta",
+      "3.000.000 pesos"
+     ],
+     [
+      "Por cubrir",
+      "4.800.000 pesos"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "blanco",
+   "num": 4,
+   "titulo": "Divide entre lo que deja cada venta",
+   "texto": "4.800.000 ÷ 11.000, redondeado hacia arriba.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas del mes",
+      "437"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "valor",
+   "tema": "claro",
+   "num": 5,
+   "titulo": "Tradúcelo al día",
+   "texto": "437 ventas entre 30 días.",
+   "ejemplo": {
+    "filas": [
+     [
+      "Ventas al día",
+      "15"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "ui",
+   "tema": "marfil",
+   "kicker": "Así lo ves en Kentra",
+   "titulo": "Tu avance del mes, **sin calculadora**",
+   "sub": "Ingresos, gastos y lo que llevas ganado.",
+   "app": {
+    "negocio": "Estudio Luna",
+    "mes": "Mes",
+    "ingresos": "$10.900.000",
+    "gastos": "$7.900.000",
+    "etiqueta": "Ganancia",
+    "ganancia": "$3.000.000",
+    "barras": [
+     100,
+     72
+    ],
+    "rojo": [
+     1
+    ]
+   }
+  },
+  {
+   "layout": "mascota",
+   "tema": "navy",
+   "titulo": "Ponle número\na tu meta.",
+   "items": [
+    "Ventas por día",
+    "Gastos fijos",
+    "Tu ganancia"
+   ],
+   "mascota": "telefono",
+   "tam": "media",
+   "cta": {
+    "texto": "Entra a kentra.pro y empieza hoy",
+    "boton": true
+   }
+  }
+ ]
+}

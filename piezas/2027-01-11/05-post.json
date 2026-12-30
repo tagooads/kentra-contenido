@@ -1,0 +1,11 @@
+{
+ "layout": "tweet",
+ "formato": "post",
+ "tema": "noche",
+ "texto": "El precio amigo **se paga de tu bolsillo.**",
+ "pie": "Si te cuesta 17.000 pesos y lo vendes a 20.000 pesos con 15 % de descuento, te quedan 0 pesos.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}

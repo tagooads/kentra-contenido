@@ -1,0 +1,29 @@
+{
+ "layout": "dato",
+ "formato": "post",
+ "tema": "claro",
+ "kicker": "Domicilios",
+ "titulo": "Un domicilio de 12.000 pesos: **¿cuánto te queda?**",
+ "filas": [
+  {
+   "label": "Cobras",
+   "valor": "12.000 pesos",
+   "color": "gris"
+  },
+  {
+   "label": "Producto",
+   "valor": "−5.200 pesos",
+   "color": "rojo"
+  },
+  {
+   "label": "Envío",
+   "valor": "−3.700 pesos",
+   "color": "rojo"
+  }
+ ],
+ "cierre": "Te quedan **3.100 pesos**. El 26 %.",
+ "cta": {
+  "texto": "Entra a kentra.pro y empieza hoy",
+  "boton": false
+ }
+}
