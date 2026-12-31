@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 30 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 29 piezas agendadas.
 
 
 ## Jueves 31/12
-
-**12:00 — Carrusel** · educacion · `2026-12-31-02-carrusel`
-
-<img src="piezas/2026-12-31/02-carrusel-1.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-2.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-3.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-4.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-5.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-6.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-7.jpg" width="220"> <img src="piezas/2026-12-31/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Tu primera semana de enero en 5 pasos.
-Saldo inicial, pagos, cobros, meta del mes y revisión de los viernes, con un ejemplo en cifras de cada paso.
-Kentra lleva esas cuentas contigo desde el primer día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Enero2027
-
-</details>
 
 **18:00 — Post** · marca · `2026-12-31-05-post`
 
@@ -299,9 +286,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- jueves 31/12 · 12:00 · Carrusel `2026-12-31-02-carrusel` · IG ✓ · FB ✓
 - jueves 31/12 · 10:00 · Post `2026-12-31-04-post` · IG ✓ · FB ✓
 - jueves 31/12 · 08:00 · Historia `2026-12-31-01-historia` · IG ✓ · FB ✓
 - miércoles 30/12 · 19:00 · Historia `2026-12-30-03-historia` · IG ✓ · FB ✓
 - miércoles 30/12 · 18:00 · Post `2026-12-30-05-post` · IG ✓ · FB ✓
 - miércoles 30/12 · 12:00 · Carrusel `2026-12-30-02-carrusel` · IG ✓ · FB ✓
-- miércoles 30/12 · 10:00 · Post `2026-12-30-04-post` · IG ✓ · FB ✓
