@@ -14,16 +14,12 @@
    "−2.300.000 pesos"
   ],
   [
-   "Te deben",
-   "450.000 pesos",
+   "Te quedó",
+   "850.000 pesos",
    "res"
-  ],
-  [
-   "Debes pagar",
-   "−600.000 pesos"
   ]
  ],
- "nota": "Con estas cuatro sabes\nsi la caja aguanta el lunes.",
+ "nota": "Aparte: te deben 450.000 pesos\ny debes pagar 600.000 pesos.",
  "cta": {
   "texto": "Entra a kentra.pro y empieza hoy",
   "boton": false

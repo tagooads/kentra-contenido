@@ -10,9 +10,10 @@
   "Lo que queda"
  ],
  "mascota": "telefono",
- "tam": "media",
  "cta": {
   "texto": "Entra a kentra.pro y empieza hoy",
   "boton": true
- }
+ },
+ "tam": "media",
+ "mascotaPos": "right:40px;bottom:330px;height:520px"
 }

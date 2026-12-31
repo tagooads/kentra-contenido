@@ -91,7 +91,7 @@
    "layout": "ui",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "El saldo, **antes de que sea tarde**",
+   "titulo": "El saldo, **a tiempo**",
    "sub": "Anota el aporte y los gastos de apertura y mira cuánto falta.",
    "app": {
     "negocio": "Local 2",
@@ -101,8 +101,8 @@
     "etiqueta": "Saldo",
     "ganancia": "−$1.400.000",
     "barras": [
-     100,
-     35
+     85,
+     30
     ],
     "rojo": [
      1

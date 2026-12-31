@@ -118,8 +118,8 @@
    "layout": "ui",
    "tema": "claro",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "Tu negocio chico, **con cuentas claras**",
-   "sub": "Entró, salió y te quedó, en una sola pantalla.",
+   "titulo": "Cuentas **claras**",
+   "sub": "Entró, salió y te quedó.",
    "app": {
     "negocio": "Tienda Esquina Chica",
     "mes": "Un mes",
@@ -128,8 +128,8 @@
     "etiqueta": "Ganancia",
     "ganancia": "$260.000",
     "barras": [
-     100,
-     75
+     85,
+     64
     ],
     "rojo": [
      1

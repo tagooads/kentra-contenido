@@ -6,7 +6,7 @@
  "titulo": "Tu mes en **una pantalla**",
  "sub": "Lo que entró, lo que salió y lo que quedó.",
  "captura": "movil-resultados-dic.png",
- "recorte": "0",
+ "recorte": "150px",
  "cta": {
   "texto": "Entra a kentra.pro y empieza hoy",
   "boton": true

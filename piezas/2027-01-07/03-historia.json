@@ -17,11 +17,11 @@
   },
   {
    "label": "Mínimo",
-   "valor": "$6.842.000",
+   "valor": "$6.842.105",
    "color": "verde"
   }
  ],
- "cierre": "Fijos ÷ margen = tu mínimo para no perder.",
+ "cierre": "Fijos dividido entre margen = tu mínimo para no perder.",
  "cta": {
   "texto": "kentra.pro/quiz",
   "boton": true

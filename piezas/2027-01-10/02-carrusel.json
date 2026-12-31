@@ -87,7 +87,7 @@
    "layout": "ui",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "Tu semana, **sin sumar a mano**",
+   "titulo": "Tu semana, **en una vista**",
    "sub": "Ventas, gastos y lo que quedó en una pantalla.",
    "app": {
     "negocio": "Estudio Luna",
@@ -97,8 +97,8 @@
     "etiqueta": "Quedó",
     "ganancia": "$870.000",
     "barras": [
-     100,
-     72
+     85,
+     61
     ],
     "rojo": [
      1

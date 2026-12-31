@@ -6,7 +6,7 @@
  "titulo": "Tu saldo, lo que te deben **y lo que debes**",
  "sub": "Saldo actual, por cobrar, por pagar y proyectado.",
  "captura": "movil-analisis-dic.png",
- "recorte": "560px",
+ "recorte": "612px",
  "anchoCel": 800,
  "cta": {
   "texto": "kentra.pro/quiz",

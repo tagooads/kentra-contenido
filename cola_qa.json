@@ -399,7 +399,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-04",
    "archivo": "02-carrusel",
-   "version": 2,
+   "version": 3,
    "formato": "mito vs realidad en siete láminas: vender más no es ganar más",
    "gancho": "Vendiste el doble en diciembre. ¿Ganaste el doble?",
    "primera_linea": "Vendiste el doble en diciembre.",
@@ -409,7 +409,7 @@
     "url": "https://www.facebook.com/ads/library/?id=1327058449560599",
     "que_tomo": "la pregunta del dolor de vender y no ver la plata, resuelta con la cuenta de dos meses"
    },
-   "qa_ticket": "4ad2bbe4-bc56-44c6-9289-0ef2961ce927"
+   "qa_ticket": "882a9876-2e79-4697-9104-87fca4772153"
   },
   {
    "id": "2027-01-07-02-carrusel",
@@ -434,7 +434,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-07",
    "archivo": "carrusel",
-   "version": 1,
+   "version": 2,
    "formato": "historia de un tropiezo con cifras",
    "gancho": "Abrió un segundo local y se quedó sin caja",
    "primera_linea": "Abrió un segundo local y se quedó",
@@ -444,7 +444,7 @@
     "url": "https://www.instagram.com/reel/Dgq4sQqRtO7",
     "que_tomo": "el desglose de una inversión paso a paso hasta la cifra que faltó"
    },
-   "qa_ticket": "bab94dc3-6e00-4a6c-b613-289e3c7e6824"
+   "qa_ticket": "cde28910-5c25-4a4b-b860-1ba7f5ab8172"
   },
   {
    "id": "2027-01-07-03-historia",
@@ -463,7 +463,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-07",
    "archivo": "historia",
-   "version": 1,
+   "version": 2,
    "formato": "cuenta regresiva a fin de mes con simulación",
    "gancho": "Faltan 24 días: ¿cuánto necesitas vender?",
    "primera_linea": "Faltan 24 días: ¿cuánto necesitas",
@@ -473,7 +473,7 @@
     "url": "https://www.instagram.com/reel/Dgps4BZpiH7",
     "que_tomo": "la simulación que termina en una cifra final destacada"
    },
-   "qa_ticket": "66d9dccc-beab-4bcb-a7bc-ff9844b271aa"
+   "qa_ticket": "af6d00b7-3f49-463e-a770-34d845c376dd"
   },
   {
    "id": "2027-01-09-02-carrusel",
@@ -489,7 +489,7 @@
     "piezas/2027-01-09/02-carrusel-7.jpg",
     "piezas/2027-01-09/02-carrusel-8.jpg"
    ],
-   "caption": "5 preguntas para tu sábado de cuentas.\n¿Cuánto entró? ¿Cuánto salió? ¿Cuánto me debieron? ¿Cuánto debo? ¿Cuánto queda? Cada una con su cifra.\nResponde las cinco en menos de 15 minutos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
+   "caption": "5 preguntas para tu sábado de cuentas.\n¿Cuánto entró? ¿Cuánto salió? ¿Cuánto te deben? ¿Cuánto debo? ¿Cuánto queda? Cada una con su cifra.\nResponde las cinco en menos de 15 minutos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
    "pilar": "habitos",
    "layout": "carrusel",
    "destinos": [
@@ -499,7 +499,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-09",
    "archivo": "carrusel",
-   "version": 1,
+   "version": 2,
    "formato": "lista de 5 preguntas para el sábado",
    "gancho": "5 preguntas para tu sábado de cuentas",
    "primera_linea": "5 preguntas para tu sábado",
@@ -509,7 +509,7 @@
     "url": "https://www.facebook.com/ads/library/?id=1640530910653069",
     "que_tomo": "una línea corta que invita a volver a revisar lo pendiente"
    },
-   "qa_ticket": "ffeabebc-142b-4b7f-be00-817babb28092"
+   "qa_ticket": "2ab3b3fd-04c8-48f5-91cc-13a24ad18d74"
   },
   {
    "id": "2027-01-09-05-post",
@@ -528,7 +528,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-09",
    "archivo": "post",
-   "version": 1,
+   "version": 2,
    "formato": "meme de dos paneles: cuenta mental contra cuenta real",
    "gancho": "Cuenta mental: «me fue bien»",
    "primera_linea": "Cuenta mental: «me fue",
@@ -538,7 +538,7 @@
     "url": "https://www.instagram.com/reel/Dg99U_LxRo2",
     "que_tomo": "el contraste entre lo que se cree y lo que pasa, con una cifra"
    },
-   "qa_ticket": "6e75efe1-8cf6-4e0b-a789-7672c05e13b4"
+   "qa_ticket": "488369f7-acc1-42e9-8b6b-70ce987cd559"
   },
   {
    "id": "2027-01-09-03-historia",
@@ -557,7 +557,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-09",
    "archivo": "historia",
-   "version": 1,
+   "version": 2,
    "formato": "captura real de Análisis: saldo proyectado",
    "gancho": "Tu saldo, lo que te deben y lo que debes",
    "primera_linea": "Tu saldo, lo que te deben",
@@ -567,7 +567,7 @@
     "url": "https://www.facebook.com/ads/library/?id=1415350130672911",
     "que_tomo": "ordenar lo que importa en una sola pantalla"
    },
-   "qa_ticket": "ae80dd1d-747e-4878-8ed9-f2c62b91cd9e"
+   "qa_ticket": "65871aa3-7826-474c-81f4-8dc36136a420"
   },
   {
    "id": "2027-01-10-04-post",
@@ -576,7 +576,7 @@
    "imagenes": [
     "piezas/2027-01-10/04-post.jpg"
    ],
-   "caption": "Antes de la semana: 3 números que mirar.\nLo que vendiste (2.800.000 pesos), lo que gastaste (2.050.000 pesos) y lo que te deben (600.000 pesos).\nTe toma 10 minutos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
+   "caption": "Antes de la semana: 3 números que mirar.\nLo que vendiste (2.800.000 pesos), lo que gastaste (2.050.000 pesos) y lo que te quedó (750.000 pesos). Aparte, anota lo que te deben: 600.000 pesos.\nTe toma 10 minutos. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
    "pilar": "habitos",
    "layout": "pizarra",
    "destinos": [
@@ -586,7 +586,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-10",
    "archivo": "post",
-   "version": 1,
+   "version": 2,
    "formato": "lista del domingo con 3 números",
    "gancho": "Antes de la semana: 3 números que mirar",
    "primera_linea": "Antes de la semana: 3 números",
@@ -596,7 +596,7 @@
     "url": "https://www.tiktok.com/@elmedicodetusfinanzas/video/7719690483148147986",
     "que_tomo": "una lección en tres pasos que se puede hacer hoy"
    },
-   "qa_ticket": "76c3bd93-6fba-436c-a5ca-7e0c90b0608d"
+   "qa_ticket": "cd4ddb44-2e6d-4176-b42b-7f3504435574"
   },
   {
    "id": "2027-01-10-02-carrusel",
@@ -621,7 +621,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-10",
    "archivo": "carrusel",
-   "version": 1,
+   "version": 2,
    "formato": "balance de la primera semana del año con cifras",
    "gancho": "Tu primera semana de 2027 en una cuenta",
    "primera_linea": "Tu primera semana de 2027",
@@ -631,7 +631,7 @@
     "url": "https://www.instagram.com/reel/Dgq4sQqRtO7",
     "que_tomo": "un desglose paso a paso con cada cifra a la vista"
    },
-   "qa_ticket": "3c1254ac-ac03-4a7c-a745-e7830cfbadbc"
+   "qa_ticket": "2b0afc9e-c2fa-49bf-9511-35e1b332d9b0"
   },
   {
    "id": "urgente-2026-12-31-18",
@@ -650,7 +650,7 @@
    "qa": "pendiente",
    "carpeta": "urgente-2026-12-28",
    "archivo": "01-post",
-   "version": 1,
+   "version": 2,
    "formato": "dato con la cuenta de contratar",
    "gancho": "Una persona cuesta más que su sueldo",
    "primera_linea": "Contratar en enero cuesta más de lo que dice el sueldo.",
@@ -660,7 +660,7 @@
     "url": "https://www.tiktok.com/@libertank/video/7719680335482572039",
     "que_tomo": "mostrar cuánto de la ganancia se va en nómina"
    },
-   "qa_ticket": "e0965031-160d-42bc-8feb-20c4f1e8c2f5",
+   "qa_ticket": "501b5f38-a8d1-4960-88c8-475ed2805a6a",
    "urgente": true,
    "reemplaza_fecha": "2026-12-31T18:00"
   },
@@ -688,17 +688,17 @@
    "qa": "pendiente",
    "carpeta": "2027-01-11",
    "archivo": "carrusel",
-   "version": 1,
+   "version": 2,
    "formato": "cuenta de recuperación de una inversión en 5 pasos",
    "gancho": "Compraste 600.000 pesos de mercancía. ¿Cuándo la recuperas?",
    "primera_linea": "Compraste 600.000 pesos de mercancía.",
    "estilo": "carrusel: portada claro sin visual + valor navy/claro alternado + ui marfil + mascota verde",
    "modela": {
-    "referencia": "@mundoinexplika en Instagram, explainer con la cifra de inversión en el segundo 0",
-    "url": "https://www.instagram.com/reel/DhRTMMPhSJN",
-    "que_tomo": "abrir con la cifra de inversión y contar en cuánto se recupera"
+    "referencia": "@luisaargoteort en Instagram, «El Corral vendió 830 mil millones y perdió 7 mil»",
+    "url": "https://www.instagram.com/reel/DhjXxQGOmYl",
+    "que_tomo": "una cuenta simple de margen paso a paso con la cifra final al cierre"
    },
-   "qa_ticket": "78f3aac7-49b6-4709-b87b-d73a28acbefc"
+   "qa_ticket": "dae456a4-6410-480c-a9e2-98bd259b2634"
   },
   {
    "id": "2027-01-12-05-post",
@@ -717,17 +717,17 @@
    "qa": "pendiente",
    "carpeta": "2027-01-12",
    "archivo": "post",
-   "version": 1,
+   "version": 2,
    "formato": "frase de empatía con el dueño después de diciembre",
    "gancho": "Si diciembre fue duro, enero no se gana adivinando",
    "primera_linea": "Si diciembre fue duro,",
    "estilo": "cita, verde, frase y un paso concreto",
    "modela": {
-    "referencia": "@orlandosinpermiso en Instagram, empatía con el dueño en diciembre",
-    "url": "https://www.instagram.com/reel/DhO4REKxRKB",
-    "que_tomo": "validar el cansancio del dueño en el primer segundo, sin vender"
+    "referencia": "@juanpablogiraldoa en Instagram, «Empezar un negocio es prender una fogata con leña mojada»",
+    "url": "https://www.instagram.com/reel/DhEWXxFgodN",
+    "que_tomo": "abrir con una frase de analogía que el dueño reconoce y bajarla a un paso concreto"
    },
-   "qa_ticket": "d6e6ae6a-3991-42d6-bae2-a467235b45bf"
+   "qa_ticket": "5945cea5-338a-4f72-8fd1-ead76572c649"
   },
   {
    "id": "2027-01-13-02-carrusel",
@@ -753,17 +753,17 @@
    "qa": "pendiente",
    "carpeta": "2027-01-13",
    "archivo": "carrusel",
-   "version": 1,
+   "version": 2,
    "formato": "cinco gastos pequeños que reducen el margen de una venta",
    "gancho": "5 gastos pequeños que se comen tu margen",
    "primera_linea": "5 gastos pequeños que",
    "estilo": "carrusel: portada marfil sin visual + valor navy/claro + ui claro + mascota verde",
    "modela": {
-    "referencia": "@mundoinexplika en Instagram, cuenta apilada con la cifra visible desde el segundo 0",
-    "url": "https://www.instagram.com/reel/DhRTMMPhSJN",
-    "que_tomo": "apilar cada costo pequeño hasta la cifra que queda"
+    "referencia": "@luisaargoteort en Instagram, «El Corral vendió 830 mil millones y perdió 7 mil»",
+    "url": "https://www.instagram.com/reel/DhjXxQGOmYl",
+    "que_tomo": "restar costos pequeños hasta la cifra que de verdad queda"
    },
-   "qa_ticket": "7a01dee5-70b9-4fc7-afbe-c7c403339405"
+   "qa_ticket": "30bf2f71-8d11-4351-9d6a-eabf779e1ba1"
   },
   {
    "id": "2027-01-13-05-post",
@@ -782,17 +782,17 @@
    "qa": "pendiente",
    "carpeta": "2027-01-13",
    "archivo": "post",
-   "version": 1,
+   "version": 2,
    "formato": "meme de dos paneles: el plan de enero contra los recibos sin anotar",
    "gancho": "Lo que planeé en enero, lo que anoté",
    "primera_linea": "Yo, el 2 de enero,",
    "estilo": "meme2, navy, dos paneles billetera y bolsa",
    "modela": {
-    "referencia": "Anuncio de test de inventario de Bind México, entrada con humor de caos contra orden",
-    "url": "https://www.facebook.com/ads/library/?id=1207096221767281",
-    "que_tomo": "contrastar el plan ordenado con el caos real en dos escenas"
+    "referencia": "@josemaochoae en Instagram, reto 2027 con giro contraintuitivo",
+    "url": "https://www.instagram.com/reel/DhJPCqbTrkO",
+    "que_tomo": "el contraste entre el propósito de enero y lo que pasa a la tercera semana"
    },
-   "qa_ticket": "634adbbb-56c9-4c30-a3dd-dbd3e373b9a4"
+   "qa_ticket": "8d21717b-467b-49ea-aad0-0ade2ebd795c"
   },
   {
    "id": "2027-01-14-01-historia",
@@ -811,7 +811,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-14",
    "archivo": "historia",
-   "version": 1,
+   "version": 2,
    "formato": "pantalla real de Resultados como prueba",
    "gancho": "Tu mes en una pantalla",
    "primera_linea": "Tu mes en una",
@@ -821,7 +821,7 @@
     "url": "https://www.facebook.com/ads/library/?id=4536972789848009",
     "que_tomo": "mostrar una pantalla que resume el mes sin explicación larga"
    },
-   "qa_ticket": "e2656631-4a82-4bc1-9a76-c520c74dee36"
+   "qa_ticket": "c74339be-502d-4fe6-9314-f1b24e6ad78e"
   },
   {
    "id": "2027-01-14-04-post",
@@ -840,17 +840,17 @@
    "qa": "pendiente",
    "carpeta": "2027-01-14",
    "archivo": "post",
-   "version": 1,
+   "version": 2,
    "formato": "comparativa de tiempo en el cierre del día",
    "gancho": "Cierre del día: 40 minutos / 4 minutos",
    "primera_linea": "Cierre del día: 40",
    "estilo": "antes, blanco, dos columnas con tres puntos",
    "modela": {
-    "referencia": "@mundoinexplika en Instagram, contraste de dos escalas con tiempos visibles",
-    "url": "https://www.instagram.com/reel/DhRTMMPhSJN",
-    "que_tomo": "contrastar dos tiempos con la misma tarea"
+    "referencia": "@limpiaconmarlen en Instagram, pantalla dividida con demo de app",
+    "url": "https://www.instagram.com/reel/DhQwbPIygFL",
+    "que_tomo": "dos escenas lado a lado (libreta contra app) con una cifra de tiempo visible"
    },
-   "qa_ticket": "6861b339-dc00-4b3b-9646-11f36f30f0c3"
+   "qa_ticket": "84849af9-9e4e-4832-93d1-1c2a331e3ad8"
   },
   {
    "id": "2027-01-14-02-carrusel",
@@ -876,7 +876,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-14",
    "archivo": "carrusel",
-   "version": 1,
+   "version": 2,
    "formato": "pasos para poner precio con un porcentaje de ganancia sobre el precio",
    "gancho": "Cómo poner precio sin adivinar",
    "primera_linea": "Cómo poner precio sin",
@@ -886,7 +886,7 @@
     "url": "https://www.tiktok.com/@capazeroo/video/7721525839736737031",
     "que_tomo": "mostrar la trampa de sumar un porcentaje al costo con una tabla"
    },
-   "qa_ticket": "2c93bd44-70f0-4760-8216-556f171163f6"
+   "qa_ticket": "2963cd36-7634-48f4-b7b4-9f84244353a9"
   },
   {
    "id": "2027-01-15-04-post",
@@ -895,7 +895,7 @@
    "imagenes": [
     "piezas/2027-01-15/04-post.jpg"
    ],
-   "caption": "Antes de cerrar la semana, revisa cuánto vendiste, cuánto pagaste, cuánto te deben y cuánto debes.\nCon esas cuatro cifras sabes si el lunes empiezas con caja o con deudas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
+   "caption": "Antes de cerrar la semana, revisa cuánto vendiste, cuánto gastaste y cuánto te quedó (850.000 pesos). Aparte, anota cuánto te deben y cuánto debes.\nCon esas cuentas sabes si el lunes empiezas con caja o con deudas. {CTA}\n#Kentra #FinanzasParaNegocios #Emprendedores #Habitos",
    "pilar": "habitos",
    "layout": "pizarra",
    "destinos": [
@@ -905,7 +905,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-15",
    "archivo": "post",
-   "version": 1,
+   "version": 2,
    "formato": "lista de viernes con cuatro cuentas de cierre",
    "gancho": "4 cuentas antes de cerrar la semana",
    "primera_linea": "4 cuentas antes de",
@@ -915,7 +915,7 @@
     "url": "https://www.instagram.com/reel/Dha1oHjyVeQ",
     "que_tomo": "ordenar un hábito en pasos numerados y cortos"
    },
-   "qa_ticket": "091da461-128b-4ef3-ac1b-083ac7d0dcfe"
+   "qa_ticket": "1c540f2d-5010-4ad6-b826-d9928c93de11"
   },
   {
    "id": "2027-01-15-02-carrusel",
@@ -941,7 +941,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-15",
    "archivo": "carrusel",
-   "version": 1,
+   "version": 2,
    "formato": "mito contra realidad con una cuenta de un negocio chico",
    "gancho": "Mi negocio es muy chico para llevar cuentas",
    "primera_linea": "«Mi negocio es muy",
@@ -951,7 +951,7 @@
     "url": "https://www.tiktok.com/@eltriunfocorp/video/7722254399132912927",
     "que_tomo": "contradecir una idea común del dueño con una cuenta que lo demuestra"
    },
-   "qa_ticket": "21176447-020e-4e85-8057-f4a2d2ee102c"
+   "qa_ticket": "828e0a01-64ae-457d-bfa3-dc7b33cf82df"
   },
   {
    "id": "2027-01-17-03-historia",
@@ -970,7 +970,7 @@
    "qa": "pendiente",
    "carpeta": "2027-01-17",
    "archivo": "historia",
-   "version": 1,
+   "version": 2,
    "formato": "cierre de domingo con invitación y tres ideas",
    "gancho": "Empieza con la cuenta clara",
    "primera_linea": "Empieza con la cuenta",
@@ -980,7 +980,7 @@
     "url": "https://www.facebook.com/ads/library/?id=2185435292104119",
     "que_tomo": "decir lo que ves de golpe con una promesa corta y visible"
    },
-   "qa_ticket": "45af2034-8281-4bc0-9969-a3b1adf99e28"
+   "qa_ticket": "4dc255b4-b33c-4e94-9333-77e9393442ce"
   },
   {
    "id": "2027-01-01-04-post",

@@ -103,7 +103,7 @@
    "layout": "ui",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "Tus meses, **uno junto al otro**",
+   "titulo": "Tus meses, **lado a lado**",
    "sub": "Ingresos, gastos y lo que te quedó en una pantalla.",
    "app": {
     "negocio": "Tienda Nube Verde",
@@ -113,11 +113,11 @@
     "etiqueta": "Te quedó",
     "ganancia": "$1.500.000",
     "barras": [
-     55,
-     60,
-     48,
-     62,
-     100
+     47,
+     51,
+     41,
+     53,
+     85
     ],
     "rojo": []
    }

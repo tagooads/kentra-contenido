@@ -47,7 +47,7 @@
    "layout": "valor",
    "tema": "claro",
    "num": 3,
-   "titulo": "¿Cuánto me debieron?",
+   "titulo": "¿Cuánto te deben?",
    "texto": "Lo vendido a crédito que aún no llega.",
    "ejemplo": {
     "filas": [
@@ -102,7 +102,7 @@
    "layout": "ui",
    "tema": "marfil",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "Las 5 respuestas, **en una pantalla**",
+   "titulo": "Tu semana, **en una pantalla**",
    "sub": "Lo que entró, lo que salió y lo que queda.",
    "app": {
     "negocio": "Tienda Nube Verde",
