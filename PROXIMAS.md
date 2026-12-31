@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 31 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 30 piezas agendadas.
 
 
 ## Jueves 31/12
-
-**10:00 — Post** · funcionalidades · `2026-12-31-04-post`
-
-<img src="piezas/2026-12-31/04-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Diciembre casi cerrado, y se ve así.
-La captura es de la cuenta demo de Kentra: ingresos de 6.459.000 pesos, gastos de 3.745.000 pesos y un resultado del mes de 2.714.000 pesos.
-En Kentra la ves siempre al día. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #CierreDeAño
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2026-12-31-02-carrusel`
 
@@ -312,9 +299,9 @@ Kentra te muestra tu caja día a día. 👉 [link de la bio en Instagram / link 
 
 ## Últimas publicadas
 
+- jueves 31/12 · 10:00 · Post `2026-12-31-04-post` · IG ✓ · FB ✓
 - jueves 31/12 · 08:00 · Historia `2026-12-31-01-historia` · IG ✓ · FB ✓
 - miércoles 30/12 · 19:00 · Historia `2026-12-30-03-historia` · IG ✓ · FB ✓
 - miércoles 30/12 · 18:00 · Post `2026-12-30-05-post` · IG ✓ · FB ✓
 - miércoles 30/12 · 12:00 · Carrusel `2026-12-30-02-carrusel` · IG ✓ · FB ✓
 - miércoles 30/12 · 10:00 · Post `2026-12-30-04-post` · IG ✓ · FB ✓
-- miércoles 30/12 · 08:00 · Historia `2026-12-30-01-historia` · IG ✓ · FB ✓
