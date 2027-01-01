@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 65 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 64 piezas agendadas.
 
 
 ## Viernes 1/1
-
-**12:00 — Carrusel** · educacion · `2027-01-01-02-carrusel`
-
-<img src="piezas/2027-01-01/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-01/02-carrusel-8.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-¿Quién paga el alza de costos?
-Un proveedor sube 8 % y, si tu precio no se mueve, la diferencia sale de tu ganancia: 400.000 pesos al mes con 100 ventas. Te mostramos la cuenta paso a paso.
-Kentra te muestra tu margen cada mes para decidir a tiempo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #Precios
-
-</details>
 
 **18:00 — Post** · ganancia-real · `2027-01-01-05-post`
 
@@ -635,9 +622,9 @@ El tiempo se pierde cuando no anotas. 👉 [link de la bio en Instagram / link c
 
 ## Últimas publicadas
 
+- viernes 1/1 · 12:00 · Carrusel `2027-01-01-02-carrusel` · IG ✓ · FB ✓
 - viernes 1/1 · 10:00 · Post `urgente-2027-01-01-10` · IG ✓ · FB ✓
 - viernes 1/1 · 08:00 · Historia `2027-01-01-01-historia` · IG ✓ · FB ✓
 - jueves 31/12 · 19:00 · Historia `2026-12-31-03-historia` · IG ✓ · FB ✓
 - jueves 31/12 · 18:00 · Post `2026-12-31-05-post` · IG ✓ · FB ✓
 - jueves 31/12 · 12:00 · Carrusel `2026-12-31-02-carrusel` · IG ✓ · FB ✓
-- jueves 31/12 · 10:00 · Post `2026-12-31-04-post` · IG ✓ · FB ✓
