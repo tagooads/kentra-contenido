@@ -1,22 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 79 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 78 piezas agendadas.
 
 
 ## Viernes 1/1
-
-**18:00 — Post** · ganancia-real · `2027-01-01-05-post`
-
-<img src="piezas/2027-01-01/05-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-De $85.000 cobrados, $34.500 son tuyos.
-Resta el costo del producto, la comisión de pago y el domicilio y verás que la venta no es el número que entra, sino el que queda.
-Haz esta resta con cada venta del año. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal
-
-</details>
 
 **19:00 — Historia** · funcionalidades · `2027-01-01-03-historia`
 
@@ -778,9 +765,9 @@ El tiempo se pierde cuando no anotas. 👉 [link de la bio en Instagram / link c
 
 ## Últimas publicadas
 
+- viernes 1/1 · 18:00 · Post `2027-01-01-05-post` · IG ✓ · FB ✓
 - viernes 1/1 · 12:00 · Carrusel `2027-01-01-02-carrusel` · IG ✓ · FB ✓
 - viernes 1/1 · 10:00 · Post `urgente-2027-01-01-10` · IG ✓ · FB ✓
 - viernes 1/1 · 08:00 · Historia `2027-01-01-01-historia` · IG ✓ · FB ✓
 - jueves 31/12 · 19:00 · Historia `2026-12-31-03-historia` · IG ✓ · FB ✓
 - jueves 31/12 · 18:00 · Post `2026-12-31-05-post` · IG ✓ · FB ✓
-- jueves 31/12 · 12:00 · Carrusel `2026-12-31-02-carrusel` · IG ✓ · FB ✓
