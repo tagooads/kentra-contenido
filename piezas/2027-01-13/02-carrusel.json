@@ -109,8 +109,8 @@
    "layout": "ui",
    "tema": "claro",
    "kicker": "Así lo ves en Kentra",
-   "titulo": "Cada gasto pequeño, **a la vista**",
-   "sub": "100 ventas: lo que entró, lo que salió y lo que quedó.",
+   "titulo": "Cada gasto, **a la vista**",
+   "sub": "Lo que entró, salió y quedó.",
    "app": {
     "negocio": "Tienda Esquina Nova",
     "mes": "100 ventas",

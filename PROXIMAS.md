@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 64 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 79 piezas agendadas.
 
 
 ## Viernes 1/1
@@ -142,6 +142,19 @@ Haz esta resta con cada venta. 👉 [link de la bio en Instagram / link con UTM 
 
 </details>
 
+**12:00 — Carrusel** · educacion · `2027-01-04-02-carrusel`
+
+<img src="piezas/2027-01-04/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-04/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-04/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-04/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-04/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-04/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-04/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Vendiste el doble en diciembre. ¿Ganaste el doble?
+Ventas de 6.000.000 pesos contra 12.000.000 pesos, pero la ganancia pasó de 1.100.000 pesos a 1.500.000 pesos. Desliza y mira dónde se fue la diferencia.
+Kentra te muestra tus meses juntos. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Ventas
+
+</details>
+
 **18:00 — Post** · marca · `2027-01-04-05-post`
 
 <img src="piezas/2027-01-04/05-post.jpg" width="220">
@@ -279,6 +292,19 @@ Saber lo que deja cada servicio te dice cuáles vale la pena ofrecer. 👉 [link
 
 </details>
 
+**12:00 — Carrusel** · educacion · `2027-01-07-02-carrusel`
+
+<img src="piezas/2027-01-07/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-07/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-07/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-07/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-07/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-07/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-07/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Abrió un segundo local y se quedó sin caja.
+El arriendo y la dotación sumaron 5.400.000 pesos y tenía 4.000.000: faltaron 1.400.000. Desliza para ver la cuenta y cómo hacerla antes de abrir.
+Anota lo que sale y lo que tienes y mira el saldo a tiempo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #NegocioPropio
+
+</details>
+
 **18:00 — Post** · marca · `2027-01-07-05-post`
 
 <img src="piezas/2027-01-07/05-post.jpg" width="220">
@@ -291,6 +317,10 @@ Empieza hoy y no te toma por sorpresa el próximo cierre. 👉 [link de la bio e
 #Kentra #FinanzasParaNegocios #Emprendedores #Enero
 
 </details>
+
+**19:00 — Historia** · habitos · `2027-01-07-03-historia`
+
+<img src="piezas/2027-01-07/03-historia.jpg" width="160">
 
 
 ## Viernes 8/1
@@ -362,12 +392,67 @@ Pruébalo hoy. 👉 [link de la bio en Instagram / link con UTM en Facebook]
 
 </details>
 
+**12:00 — Carrusel** · habitos · `2027-01-09-02-carrusel`
+
+<img src="piezas/2027-01-09/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-09/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-09/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-09/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-09/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-09/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-09/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-09/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+5 preguntas para tu sábado de cuentas.
+¿Cuánto entró? ¿Cuánto salió? ¿Cuánto te deben? ¿Cuánto debo? ¿Cuánto queda? Cada una con su cifra.
+Responde las cinco en menos de 15 minutos. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Habitos
+
+</details>
+
+**18:00 — Post** · marca · `2027-01-09-05-post`
+
+<img src="piezas/2027-01-09/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Cuenta mental: «me fue bien». Cuenta real: ventas de 5.000.000 pesos y gastos de 5.300.000 pesos.
+La diferencia se ve cuando anotas todo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Humor
+
+</details>
+
+**19:00 — Historia** · funcionalidades · `2027-01-09-03-historia`
+
+<img src="piezas/2027-01-09/03-historia.jpg" width="160">
+
 
 ## Domingo 10/1
 
 **08:00 — Historia** · habitos · `2027-01-10-01-historia`
 
 <img src="piezas/2027-01-10/01-historia.jpg" width="160">
+
+**10:00 — Post** · habitos · `2027-01-10-04-post`
+
+<img src="piezas/2027-01-10/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Antes de la semana: 3 números que mirar.
+Lo que vendiste (2.800.000 pesos), lo que gastaste (2.050.000 pesos) y lo que te quedó (750.000 pesos). Aparte, anota lo que te deben: 600.000 pesos.
+Te toma 10 minutos. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Habitos
+
+</details>
+
+**12:00 — Carrusel** · ganancia-real · `2027-01-10-02-carrusel`
+
+<img src="piezas/2027-01-10/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-10/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-10/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-10/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-10/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-10/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-10/02-carrusel-7.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Tu primera semana de 2027 en una cuenta.
+Vendiste 3.100.000 pesos, el costo fue 1.650.000 pesos y los gastos 580.000 pesos: quedaron 870.000 pesos, un 28 %.
+Haz la tuya. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #GananciaReal
+
+</details>
 
 **18:00 — Post** · educacion · `2027-01-10-05-post`
 
@@ -403,6 +488,19 @@ Un domicilio de 12.000 pesos no deja 12.000 pesos.
 Cobras 12.000 pesos, el producto cuesta 5.200 pesos y el envío con el empaque 3.700 pesos: te quedan 3.100 pesos, un 26 %.
 Calcula lo que deja cada venta. 👉 [link de la bio en Instagram / link con UTM en Facebook]
 #Kentra #FinanzasParaNegocios #Emprendedores #Margen
+
+</details>
+
+**12:00 — Carrusel** · educacion · `2027-01-11-02-carrusel`
+
+<img src="piezas/2027-01-11/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-11/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-11/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-11/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-11/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-11/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-11/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-11/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Compraste 600.000 pesos de mercancía. ¿Cuándo la recuperas?
+Si cada unidad deja 4.000 pesos y vendes a 10.000 pesos, recuperas la inversión al vender 60 unidades. A 5 por día, en 12 días.
+Haz la cuenta de tu próximo lote. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Inversion
 
 </details>
 
@@ -456,6 +554,19 @@ Haz la cuenta con tu precio. 👉 [link de la bio en Instagram / link con UTM en
 
 </details>
 
+**18:00 — Post** · marca · `2027-01-12-05-post`
+
+<img src="piezas/2027-01-12/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Si diciembre fue duro, enero no se gana adivinando.
+Anota esta semana lo que entra y lo que sale. En siete días ya sabes dónde estás parado.
+Empieza hoy con tus cuentas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Enero
+
+</details>
+
 **19:00 — Historia** · educacion · `2027-01-12-03-historia`
 
 <img src="piezas/2027-01-12/03-historia.jpg" width="160">
@@ -487,6 +598,22 @@ Mira cada venta así. 👉 [link de la bio en Instagram / link con UTM en Facebo
 
 ## Jueves 14/1
 
+**08:00 — Historia** · funcionalidades · `2027-01-14-01-historia`
+
+<img src="piezas/2027-01-14/01-historia.jpg" width="160">
+
+**10:00 — Post** · ganancia-real · `2027-01-14-04-post`
+
+<img src="piezas/2027-01-14/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Cerrar el día con libreta puede tomar 40 minutos. Con las ventas anotadas en el día, el cierre toma 4 minutos.
+Mira lo que queda y sigue con tu noche. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores
+
+</details>
+
 **18:00 — Post** · educacion · `2027-01-14-05-post`
 
 <img src="piezas/2027-01-14/05-post.jpg" width="220">
@@ -509,6 +636,31 @@ Antes de dar un descuento, haz la cuenta. 👉 [link de la bio en Instagram / li
 **08:00 — Historia** · funcionalidades · `2027-01-15-01-historia`
 
 <img src="piezas/2027-01-15/01-historia.jpg" width="160">
+
+**10:00 — Post** · habitos · `2027-01-15-04-post`
+
+<img src="piezas/2027-01-15/04-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Antes de cerrar la semana, revisa cuánto vendiste, cuánto gastaste y cuánto te quedó (850.000 pesos). Aparte, anota cuánto te deben y cuánto debes.
+Con esas cuentas sabes si el lunes empiezas con caja o con deudas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Habitos
+
+</details>
+
+**12:00 — Carrusel** · objeciones · `2027-01-15-02-carrusel`
+
+<img src="piezas/2027-01-15/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-15/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-15/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-15/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-15/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-15/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-15/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-15/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Un negocio que vende 1.040.000 pesos al mes y gasta 780.000 pesos deja 260.000 pesos.
+Si olvidas 6.000 pesos de gastos cada día, pierdes 156.000 pesos: el 60 % de lo que te queda.
+No hay negocio demasiado chico para ver sus cuentas. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Pymes
+
+</details>
 
 **18:00 — Post** · marca · `2027-01-15-05-post`
 
@@ -618,6 +770,10 @@ El tiempo se pierde cuando no anotas. 👉 [link de la bio en Instagram / link c
 #Kentra #FinanzasParaNegocios #Emprendedores
 
 </details>
+
+**19:00 — Historia** · marca · `2027-01-17-03-historia`
+
+<img src="piezas/2027-01-17/03-historia.jpg" width="160">
 
 
 ## Últimas publicadas
