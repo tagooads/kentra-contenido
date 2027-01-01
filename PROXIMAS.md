@@ -1,21 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 66 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 65 piezas agendadas.
 
 
 ## Viernes 1/1
-
-**10:00 — Post** · educacion · `urgente-2027-01-01-10`
-
-<img src="piezas/urgente-2026-12-28/02-post.jpg" width="220">
-
-<details><summary>Descripción</summary>
-
-Este enero, en vez de prometer ahorrar, mira lo que sí te queda.
-Reto de 4 semanas: anota ventas y gastos, separa lo fijo, resta y aparta con ese número real. 👉 [link de la bio en Instagram / link con UTM en Facebook]
-#Kentra #FinanzasParaNegocios #Emprendedores #RetoDeEnero
-
-</details>
 
 **12:00 — Carrusel** · educacion · `2027-01-01-02-carrusel`
 
@@ -647,9 +635,9 @@ El tiempo se pierde cuando no anotas. 👉 [link de la bio en Instagram / link c
 
 ## Últimas publicadas
 
+- viernes 1/1 · 10:00 · Post `urgente-2027-01-01-10` · IG ✓ · FB ✓
 - viernes 1/1 · 08:00 · Historia `2027-01-01-01-historia` · IG ✓ · FB ✓
 - jueves 31/12 · 19:00 · Historia `2026-12-31-03-historia` · IG ✓ · FB ✓
 - jueves 31/12 · 18:00 · Post `2026-12-31-05-post` · IG ✓ · FB ✓
 - jueves 31/12 · 12:00 · Carrusel `2026-12-31-02-carrusel` · IG ✓ · FB ✓
 - jueves 31/12 · 10:00 · Post `2026-12-31-04-post` · IG ✓ · FB ✓
-- jueves 31/12 · 08:00 · Historia `2026-12-31-01-historia` · IG ✓ · FB ✓
