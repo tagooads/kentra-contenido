@@ -15421,7 +15421,13 @@
         "url": "https://www.instagram.com/reel/DgjWQ1SKbdR",
         "que_tomo": "la pregunta que lleva de cuánto vendes a cuánto te queda"
       },
-      "qa_ticket": "dbd082b7-ac5a-4bc0-ad0f-94ae103b047b"
+      "qa_ticket": "dbd082b7-ac5a-4bc0-ad0f-94ae103b047b",
+      "media_id": "18108199235052654",
+      "publicado_ig": true,
+      "fb_post_id": "1231839519798512",
+      "publicado_fb": true,
+      "publicado": true,
+      "publicado_en": "2027-01-01T00:03:22.914Z"
     },
     {
       "id": "2027-01-01-01-historia",
