@@ -1,13 +1,9 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 80 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 79 piezas agendadas.
 
 
 ## Sábado 2/1
-
-**08:00 — Historia** · ganancia-real · `2027-01-02-01-historia`
-
-<img src="piezas/2027-01-02/01-historia.jpg" width="160">
 
 **10:00 — Post** · educacion · `2027-01-02-04-post`
 
@@ -796,9 +792,9 @@ El tiempo se pierde cuando no anotas. 👉 [link de la bio en Instagram / link c
 
 ## Últimas publicadas
 
+- sábado 2/1 · 08:00 · Historia `2027-01-02-01-historia` · IG ✓ · FB ✓
 - viernes 1/1 · 19:00 · Historia `2027-01-01-03-historia` · IG ✓ · FB ✓
 - viernes 1/1 · 18:00 · Post `2027-01-01-05-post` · IG ✓ · FB ✓
 - viernes 1/1 · 12:00 · Carrusel `2027-01-01-02-carrusel` · IG ✓ · FB ✓
 - viernes 1/1 · 10:00 · Post `urgente-2027-01-01-10` · IG ✓ · FB ✓
 - viernes 1/1 · 08:00 · Historia `2027-01-01-01-historia` · IG ✓ · FB ✓
-- jueves 31/12 · 19:00 · Historia `2026-12-31-03-historia` · IG ✓ · FB ✓
