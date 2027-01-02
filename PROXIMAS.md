@@ -1,6 +1,6 @@
 # Próximas publicaciones de Kentra
 
-Se actualiza sola cada hora. Hora de Bogotá. 77 piezas agendadas.
+Se actualiza sola cada hora. Hora de Bogotá. 80 piezas agendadas.
 
 
 ## Sábado 2/1
@@ -571,6 +571,31 @@ Mira cada venta así. 👉 [link de la bio en Instagram / link con UTM en Facebo
 
 </details>
 
+**12:00 — Carrusel** · educacion · `2027-01-13-02-carrusel`
+
+<img src="piezas/2027-01-13/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-13/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-13/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-13/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-13/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-13/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-13/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-13/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Una venta de 20.000 pesos con un producto de 11.000 pesos parece dejar 9.000 pesos.
+Pero el empaque, la comisión de pago, la publicidad, las devoluciones y el transporte suman 4.200 pesos: el margen real es 4.800 pesos.
+Anota cada gasto pequeño. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Margen
+
+</details>
+
+**18:00 — Post** · marca · `2027-01-13-05-post`
+
+<img src="piezas/2027-01-13/05-post.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+El 2 de enero todos anotamos todo. En la tercera semana, la bolsa de recibos ya manda.
+Una cifra al día basta para no perder el hilo. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores
+
+</details>
+
 **19:00 — Historia** · verticales · `2027-01-13-03-historia`
 
 <img src="piezas/2027-01-13/03-historia.jpg" width="160">
@@ -591,6 +616,19 @@ Mira cada venta así. 👉 [link de la bio en Instagram / link con UTM en Facebo
 Cerrar el día con libreta puede tomar 40 minutos. Con las ventas anotadas en el día, el cierre toma 4 minutos.
 Mira lo que queda y sigue con tu noche. 👉 [link de la bio en Instagram / link con UTM en Facebook]
 #Kentra #FinanzasParaNegocios #Emprendedores
+
+</details>
+
+**12:00 — Carrusel** · educacion · `2027-01-14-02-carrusel`
+
+<img src="piezas/2027-01-14/02-carrusel-1.jpg" width="220"> <img src="piezas/2027-01-14/02-carrusel-2.jpg" width="220"> <img src="piezas/2027-01-14/02-carrusel-3.jpg" width="220"> <img src="piezas/2027-01-14/02-carrusel-4.jpg" width="220"> <img src="piezas/2027-01-14/02-carrusel-5.jpg" width="220"> <img src="piezas/2027-01-14/02-carrusel-6.jpg" width="220"> <img src="piezas/2027-01-14/02-carrusel-7.jpg" width="220"> <img src="piezas/2027-01-14/02-carrusel-8.jpg" width="220">
+
+<details><summary>Descripción</summary>
+
+Un producto de 10.000 pesos de costo no se cobra a 13.000 pesos si quieres que te quede el 30 %.
+Si divides el costo entre 0,70 el precio es 14.300 pesos y la ganancia sí queda en 30 %.
+Haz la cuenta con tus productos. 👉 [link de la bio en Instagram / link con UTM en Facebook]
+#Kentra #FinanzasParaNegocios #Emprendedores #Precios
 
 </details>
 
